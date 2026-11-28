@@ -305,6 +305,7 @@ AI_Items:
 	dbw CPU_POTION,      .CPUPotion
 	dbw SUPER_POTION,    .SuperPotion
 	dbw SPRING_WATER,    .SpringWater
+	dbw MOOMOO_MILK,     .MoomooMilk
 	dbw X_ACCURACY,      .XAccuracy
 	dbw FULL_HEAL,       .FullHeal
 	dbw FRANKENBERRY,    .Frankenberry
@@ -449,6 +450,12 @@ AI_Items:
 	call .HealItem
 	ret c ; AI_SetCarryFlag
 	call EnemyUsedCPUPotion
+	jp AI_ClearCarryFlag
+
+.MoomooMilk:
+	call .HealItem
+	ret c ; AI_SetCarryFlag
+	call EnemyUsedMoomooMilk
 	jp AI_ClearCarryFlag
 
 .HealItem:
@@ -871,6 +878,11 @@ EnemyPotionFinish:
 	call AIUsedItemSound
 	predef AnimateHPBar
 	jp AIUpdateHUD
+
+EnemyUsedMoomooMilk:
+	ld a, MOOMOO_MILK
+	ld b, 100
+	jr EnemyPotionContinue
 
 StatusHealDoubleCall:
 	call AIUsedItemSound
