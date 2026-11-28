@@ -3,7 +3,11 @@
 	db  90, 120,  75,  45,  60,  60
 	;   hp  atk  def  spd  sat  sdf
 
+if DEF(_VANILLA_TYPES)
 	db FAIRY, FAIRY ; type
+else
+	db FAIRY, NORMAL ; type
+endc
 	db 75 ; catch rate
 	db 178 ; base exp
 	db BONE, POLKADOT_BOW ; items
