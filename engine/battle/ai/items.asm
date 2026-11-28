@@ -881,7 +881,7 @@ EnemyPotionFinish:
 
 EnemyUsedMoomooMilk:
 	ld a, MOOMOO_MILK
-	ld b, 100
+	ld b, HP_HEAL_MOOMOO_MILK
 	jr EnemyPotionContinue
 
 StatusHealDoubleCall:
