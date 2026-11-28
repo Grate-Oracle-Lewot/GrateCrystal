@@ -166,6 +166,7 @@ This is an edit of the pret community's "pokecrystal" disassembly on GitHub—in
 - Slowking: Water/Psychic -> Poison/Psychic
 - Girafarig: Normal/Psychic -> Normal/Ghost
 - Dunsparce: Normal -> Dark/Fairy
+- Snubbull/Granbull: Fairy -> Fairy/Normal
 - Qwilfish: Water/Poison -> Water/Fire
 - Phanpy/Donphan: Ground -> Normal/Ground
 - Stantler: Normal -> Normal/Psychic
