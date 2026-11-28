@@ -3,7 +3,11 @@
 	db  60,  80,  50,  30,  40,  40
 	;   hp  atk  def  spd  sat  sdf
 
+if DEF(_VANILLA_TYPES)
 	db FAIRY, FAIRY ; type
+else
+	db FAIRY, NORMAL ; type
+endc
 	db 190 ; catch rate
 	db 63 ; base exp
 	db POKE_BALL, POLKADOT_BOW ; items
