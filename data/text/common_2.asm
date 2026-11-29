@@ -537,8 +537,8 @@ _AskCutText::
 	done
 
 _CanCutText::
-	text "This tree can be"
-	line "cut!"
+	text "Maybe this tree"
+	line "can be cut down."
 	done
 
 _FoundItemText::
