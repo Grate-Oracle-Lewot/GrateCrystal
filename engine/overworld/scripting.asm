@@ -1171,7 +1171,7 @@ Script_reloadmapafterbattle:
 	jp ScriptJump
 
 .notblackedout
-	bit BATTLESCRIPT_WILD_F, d
+	bit BATTLESCRIPT_TRAINER_F, d
 	jr z, .was_wild
 	farcall MomTriesToBuySomething
 	jr .done
