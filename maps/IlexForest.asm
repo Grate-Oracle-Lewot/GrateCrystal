@@ -21,7 +21,7 @@ IlexForest_MapScripts:
 	callback MAPCALLBACK_OBJECTS, .FarfetchdCallback
 
 .FarfetchdCallback:
-	checkevent EVENT_GOT_HM01_CUT
+	checkevent EVENT_GOT_HM08_ROCK_SMASH
 	iftrue .Static
 	readmem wFarfetchdPosition
 	ifequal  1, .PositionOne
@@ -348,12 +348,12 @@ IlexForestFarfetchdScript:
 IlexForestCharcoalMasterScript:
 	faceplayer
 	opentext
-	checkevent EVENT_GOT_TM08_ROCK_SMASH
+	checkevent EVENT_GOT_HM08_ROCK_SMASH
 	iftrue .AlreadyGotRockSmash
 	writetext Text_CharcoalMasterIntro
 	promptbutton
 	verbosegiveitem HM_ROCK_SMASH
-	setevent EVENT_GOT_TM08_ROCK_SMASH
+	setevent EVENT_GOT_HM08_ROCK_SMASH
 	writetext Text_CharcoalMasterOutro
 	waitbutton
 	closetext
