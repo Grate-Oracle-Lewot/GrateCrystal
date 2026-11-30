@@ -24,7 +24,9 @@ OlivineCityRivalSceneTop:
 	turnobject PLAYER, LEFT
 	showemote EMOTE_SHOCK, PLAYER, 15
 	special FadeOutMusic
-	pause 15
+	pause 10
+	variablesprite SPRITE_OLIVINE_CIANWOOD, SPRITE_SILVER
+	special LoadUsedSpritesGFX
 	playsound SFX_ENTER_DOOR
 	appear OLIVINECITY_SILVER
 	waitsfx
@@ -40,15 +42,15 @@ OlivineCityRivalSceneTop:
 	setscene SCENE_FINISHED
 	disappear OLIVINECITY_SILVER
 	special RestartMapMusic
-	variablesprite SPRITE_OLIVINE_CIANWOOD, SPRITE_EUSINE
-	special LoadUsedSpritesGFX
 	end
 
 OlivineCityRivalSceneBottom:
 	turnobject PLAYER, LEFT
 	showemote EMOTE_SHOCK, PLAYER, 15
 	special FadeOutMusic
-	pause 15
+	pause 10
+	variablesprite SPRITE_OLIVINE_CIANWOOD, SPRITE_SILVER
+	special LoadUsedSpritesGFX
 	playsound SFX_ENTER_DOOR
 	appear OLIVINECITY_SILVER
 	waitsfx
@@ -64,8 +66,6 @@ OlivineCityRivalSceneBottom:
 	disappear OLIVINECITY_SILVER
 	setscene SCENE_FINISHED
 	special RestartMapMusic
-	variablesprite SPRITE_OLIVINE_CIANWOOD, SPRITE_EUSINE
-	special LoadUsedSpritesGFX
 	end
 
 OlivineCitySailor1Script:
