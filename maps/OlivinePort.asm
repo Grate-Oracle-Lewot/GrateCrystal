@@ -2,8 +2,8 @@
 	const OLIVINEPORT_SAILOR1
 	const OLIVINEPORT_SAILOR2
 	const OLIVINEPORT_SAILOR3
-	const OLIVINEPORT_FISHING_GURU1
-	const OLIVINEPORT_FISHING_GURU2
+	const OLIVINEPORT_FISHER1
+	const OLIVINEPORT_FISHER2
 	const OLIVINEPORT_YOUNGSTER
 	const OLIVINEPORT_COOLTRAINER_F
 
@@ -191,7 +191,7 @@ OlivinePortSailorAfterHOFScript:
 OlivinePortSailorBeforeHOFScript:
 	jumptextfaceplayer OlivinePortSailorBeforeHOFText
 
-OlivinePortFishingGuru1Script:
+OlivinePortFisher1Script:
 	faceplayer
 	opentext
 	writetext OlivinePortFishingGuru1Text
@@ -200,7 +200,7 @@ OlivinePortFishingGuru1Script:
 	turnobject OLIVINEPORT_FISHING_GURU1, UP
 	end
 
-OlivinePortFishingGuru2Script:
+OlivinePortFisher2Script:
 	faceplayer
 	opentext
 	writetext OlivinePortFishingGuru2Text
@@ -326,7 +326,7 @@ OlivinePortFridayShipText:
 	line "sail next Friday."
 	done
 
-OlivinePortFishingGuru1Text:
+OlivinePortFisher1Text:
 	text "Kids often come"
 	line "here to fish off"
 
@@ -334,7 +334,7 @@ OlivinePortFishingGuru1Text:
 	line "should try it!"
 	done
 
-OlivinePortFishingGuru2Text:
+OlivinePortFisher2Text:
 	text "How many RODS do"
 	line "you have?"
 
@@ -379,7 +379,7 @@ OlivinePort_MapEvents:
 	object_event  7, 23, SPRITE_SAILOR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, OlivinePortSailorAtGangwayScript, EVENT_OLIVINE_PORT_SAILOR_AT_GANGWAY
 	object_event  7, 15, SPRITE_SAILOR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, OlivinePortSailorBeforeHOFScript, EVENT_OLIVINE_PORT_SPRITES_BEFORE_HALL_OF_FAME
 	object_event  6, 15, SPRITE_SAILOR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, OlivinePortSailorAfterHOFScript, EVENT_OLIVINE_PORT_SPRITES_AFTER_HALL_OF_FAME
-	object_event  4, 14, SPRITE_FISHING_GURU, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, OlivinePortFishingGuru1Script, EVENT_OLIVINE_PORT_SPRITES_BEFORE_HALL_OF_FAME
-	object_event 13, 14, SPRITE_FISHING_GURU, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, OlivinePortFishingGuru2Script, EVENT_OLIVINE_PORT_SPRITES_BEFORE_HALL_OF_FAME
+	object_event  4, 14, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, OlivinePortFisher1Script, EVENT_OLIVINE_PORT_SPRITES_BEFORE_HALL_OF_FAME
+	object_event 13, 14, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, OlivinePortFisher2Script, EVENT_OLIVINE_PORT_SPRITES_BEFORE_HALL_OF_FAME
 	object_event  4, 15, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, OlivinePortYoungsterScript, EVENT_OLIVINE_PORT_SPRITES_AFTER_HALL_OF_FAME
 	object_event 11, 15, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, OlivinePortCooltrainerFScript, EVENT_OLIVINE_PORT_SPRITES_AFTER_HALL_OF_FAME
