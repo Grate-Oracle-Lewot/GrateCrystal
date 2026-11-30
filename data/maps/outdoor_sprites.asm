@@ -334,12 +334,11 @@ FastShipGroupSprites:
 ; OlivinePort, VermilionPort, MountMoonSquare, TinTowerRoof
 	db SPRITE_SAILOR
 	db SPRITE_FISHER
-	db SPRITE_FISHING_GURU
-	db SPRITE_SUPER_NERD
-	db SPRITE_COOLTRAINER_F
 	db SPRITE_YOUNGSTER
+	db SPRITE_COOLTRAINER_F
+	db SPRITE_SUPER_NERD
 	db SPRITE_FAIRY
-	; 7 of max 9 walking sprites
+	; 6 of max 9 walking sprites
 	db SPRITE_ROCK
 	db SPRITE_HO_OH
 	db 0 ; end
