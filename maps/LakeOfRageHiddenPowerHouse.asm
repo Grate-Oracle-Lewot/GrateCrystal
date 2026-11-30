@@ -1,6 +1,6 @@
 	object_const_def
-	const LAKEOFRAGEHIDDENPOWERHOUSE_FISHER
-	const LAKEOFRAGEHIDDENPOWERHOUSE_SUPER_NERD
+	const LAKEOFRAGEHIDDENPOWERHOUSE_BLACK_BELT
+	const LAKEOFRAGEHIDDENPOWERHOUSE_GYM_GUIDE
 
 LakeOfRageHiddenPowerHouse_MapScripts:
 	def_scene_scripts
@@ -150,5 +150,5 @@ LakeOfRageHiddenPowerHouse_MapEvents:
 	bg_event  1,  1, BGEVENT_READ, HiddenPowerHouseBookshelf
 
 	def_object_events
-	object_event  5,  3, SPRITE_FISHER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, HiddenPowerGuy, -1
-	object_event  0,  2, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 0, TrainerSupernerdDave, -1
+	object_event  5,  3, SPRITE_BLACK_BELT, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, HiddenPowerGuy, -1
+	object_event  0,  2, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 0, TrainerSupernerdDave, -1
