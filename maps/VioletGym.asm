@@ -157,7 +157,7 @@ FalknerZephyrBadgeText:
 	line "#MON use FLASH,"
 
 	para "if they have it,"
-	line "anytime."
+	line "outside of battle."
 
 	para "#MON that you"
 	line "receive in trades"
