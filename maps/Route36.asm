@@ -432,11 +432,11 @@ Route36CutGuyText3:
 	para "When they're not"
 	line "SUDOWOODO."
 
-	para "But you'll need a"
-	line "HIVEBADGE to use"
+	para "You can also cut"
+	line "down tall grass to"
 
-	para "it outside of"
-	line "battle."
+	para "avoid encountering"
+	line "wild #MON."
 	done
 
 Route36LassText:
