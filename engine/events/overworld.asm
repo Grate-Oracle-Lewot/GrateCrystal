@@ -127,15 +127,15 @@ CutFunction:
 	dw .FailCut
 
 .CheckAble:
-	ld de, ENGINE_HIVEBADGE
+	ld de, ENGINE_PLAINBADGE
 	call CheckBadge
-	jr c, .nohivebadge
+	jr c, .nobadge
 	call CheckMapForSomethingToCut
 	jr c, .nothingtocut
 	ld a, $1
 	ret
 
-.nohivebadge
+.nobadge
 	ld a, JUMPTABLE_EXIT
 	ret
 
@@ -255,7 +255,7 @@ CutDownTreeOrGrass:
 	jp LoadStandardFont
 
 TryCutOW::
-	ld de, ENGINE_HIVEBADGE
+	ld de, ENGINE_PLAINBADGE
 	call CheckEngineFlag
 	jr c, .cant_cut
 
@@ -337,6 +337,9 @@ CantCutScript:
 CanCutText:
 	text_far _CanCutText
 	text_end
+
+CantCutScript:
+	jumptext CanCutText
 
 CheckOverworldTileArrays:
 	; Input: c contains the tile you're facing
@@ -1097,16 +1100,6 @@ TeleportFunction:
 	step_end
 
 StrengthFunction:
-	call .TryStrength
-	and JUMPTABLE_INDEX_MASK
-	ld [wFieldMoveSucceeded], a
-	ret
-
-.TryStrength:
-	ld de, ENGINE_PLAINBADGE
-	call CheckBadge
-	jr c, .Failed
-
 	ld a, [wUsingHMItem]
 	and a
 	jr z, .move
@@ -1117,10 +1110,8 @@ StrengthFunction:
 .got_script
 	call QueueScript
 	ld a, JUMPTABLE_EXIT | $1
-	ret
-
-.Failed:
-	ld a, JUMPTABLE_EXIT
+	and JUMPTABLE_INDEX_MASK
+	ld [wFieldMoveSucceeded], a
 	ret
 
 SetStrengthFlag:
@@ -1216,10 +1207,6 @@ BouldersMayMoveText:
 	text_end
 
 TryStrengthOW:
-	ld de, ENGINE_PLAINBADGE
-	call CheckEngineFlag
-	jr c, .nope
-
 	ld hl, wBikeFlags
 	bit BIKEFLAGS_STRENGTH_ACTIVE_F, [hl]
 	jr nz, .already_using
@@ -1538,6 +1525,10 @@ RockSmashFunction:
 	ret
 
 TryRockSmashFromMenu:
+	ld de, ENGINE_HIVEBADGE
+	call CheckBadge
+	jr c, .nobadge
+
 	call GetFacingObject
 	jr c, .no_rock
 	ld a, d
@@ -1558,6 +1549,7 @@ TryRockSmashFromMenu:
 
 .no_rock
 	call FieldMoveFailed
+.nobadge
 	ld a, JUMPTABLE_EXIT
 	ret
 
@@ -1601,7 +1593,6 @@ FinishRockSmashScript:
 	earthquake 84
 	applymovementlasttalked MovementData_RockSmash
 	disappear -2
-
 	callasm RockMonEncounter
 	readmem wTempWildMonSpecies
 	iffalse .no_battle
@@ -1643,7 +1634,7 @@ UsePickaxeText:
 AskRockSmashScript:
 	callasm HasRockSmash
 	iffalse .Pickaxe
-	ifequal $1, .no
+	ifequal $1, CantRockSmashScript
 	opentext
 	writetext AskRockSmashText
 	yesorno
@@ -1657,7 +1648,8 @@ AskRockSmashScript:
 	iftrue PickaxeScript
 	closetext
 	end
-.no
+
+CantRockSmashScript:
 	jumptext MaySmashText
 
 MaySmashText:
@@ -1669,6 +1661,10 @@ AskRockSmashText:
 	text_end
 
 HasRockSmash:
+	ld de, ENGINE_HIVEBADGE
+	call CheckEngineFlag
+	jr c, .no
+
 	ld a, PICKAXE
 	ld [wCurItem], a
 	ld hl, wNumItems
@@ -1685,7 +1681,7 @@ HasRockSmash:
 	ld d, ROCK_SMASH
 	call CheckPartyMove
 	jr nc, .move
-; no
+.no
 	ld a, 1
 	jr .done
 
@@ -1859,6 +1855,9 @@ Script_GotABite:
 
 .Movement_RestoreRod:
 	hide_emote
+	; fallthrough
+
+MovementData_CastRod:
 	fish_cast_rod
 	step_end
 
@@ -1869,7 +1868,6 @@ Fishing_CheckFacingUp:
 	ld a, $1
 	jr z, .up
 	xor a
-
 .up
 	ld [wScriptVar], a
 	ret
@@ -1884,10 +1882,6 @@ Script_FishCastRod:
 	applymovement PLAYER, MovementData_CastRod
 	pause 40
 	end
-
-MovementData_CastRod:
-	fish_cast_rod
-	step_end
 
 PutTheRodAway:
 	xor a
@@ -2018,7 +2012,6 @@ BikeFunction:
 	jr c, .ok
 	cp CAVE
 	jr nz, .nope
-
 .ok
 	call GetPlayerStandingTile
 	and $f ; lo nybble only
@@ -2089,6 +2082,7 @@ Script_GetOffBike:
 	loadvar VAR_MOVEMENT, PLAYER_NORMAL
 	writetext GotOffBikeText
 	waitbutton
+	; fallthrough
 
 FinishGettingOffBike:
 	closetext
