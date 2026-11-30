@@ -1,5 +1,5 @@
 	object_const_def
-	const UNDERGROUNDPATH_SUPER_NERD
+	const UNDERGROUNDPATH_GYM_GUIDE
 
 UndergroundPath_MapScripts:
 	def_scene_scripts
@@ -55,4 +55,4 @@ UndergroundPath_MapEvents:
 	bg_event  1, 19, BGEVENT_ITEM, UndergroundPathHiddenXSpecial
 
 	def_object_events
-	object_event  2, 13, SPRITE_SUPER_NERD, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 2, TrainerSupernerdRuss, -1
+	object_event  2, 13, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 2, TrainerSupernerdRuss, -1
