@@ -179,7 +179,7 @@ NewBarkGroupSprites:
 ; Route26, Route27, Route29, NewBarkTown
 CherrygroveGroupSprites:
 ; Route30, Route31, CherrygroveCity
-	db SPRITE_SILVER
+	db SPRITE_EARLY_RIVAL
 	db SPRITE_TEACHER
 	db SPRITE_BEAUTY
 	db SPRITE_FISHER
