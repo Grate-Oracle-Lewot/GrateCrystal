@@ -1,6 +1,6 @@
 	object_const_def
 	const LAVENDERTOWN_POKEFAN_M
-	const LAVENDERTOWN_TEACHER
+	const LAVENDERTOWN_POKEFAN_F
 	const LAVENDERTOWN_GRAMPS
 	const LAVENDERTOWN_YOUNGSTER
 
@@ -17,8 +17,8 @@ LavenderTown_MapScripts:
 LavenderTownPokefanMScript:
 	jumptextfaceplayer LavenderTownPokefanMText
 
-LavenderTownTeacherScript:
-	jumptextfaceplayer LavenderTownTeacherText
+LavenderTownPokefanFScript:
+	jumptextfaceplayer LavenderTownPokefanFText
 
 LavenderTownGrampsScript:
 	jumptextfaceplayer LavenderTownGrampsText
@@ -52,7 +52,7 @@ LavenderTownPokefanMText:
 	line "TOWER."
 	done
 
-LavenderTownTeacherText:
+LavenderTownPokefanFText:
 	text "In merry old"
 	line "GALAR, #MON can"
 
@@ -129,6 +129,6 @@ LavenderTown_MapEvents:
 
 	def_object_events
 	object_event 12,  7, SPRITE_POKEFAN_M, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LavenderTownPokefanMScript, -1
-	object_event  2, 15, SPRITE_TEACHER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LavenderTownTeacherScript, -1
+	object_event  2, 15, SPRITE_POKEFAN_F, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LavenderTownPokefanFScript, -1
 	object_event 14, 12, SPRITE_GRAMPS, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, LavenderTownGrampsScript, -1
 	object_event  6, 11, SPRITE_YOUNGSTER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 1, LavenderTownYoungsterScript, -1
