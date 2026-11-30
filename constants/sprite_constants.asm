@@ -184,14 +184,14 @@ SPRITE_VARS EQU const_value
 	const SPRITE_DOLL_1              ; f1
 	const SPRITE_DOLL_2              ; f2
 	const SPRITE_BIG_DOLL            ; f3
-	const SPRITE_OLIVINE_CIANWOOD    ; f4
-	const SPRITE_FUCHSIA_GYM_1       ; f5
-	const SPRITE_FUCHSIA_GYM_2       ; f6
-	const SPRITE_FUCHSIA_GYM_3       ; f7
-	const SPRITE_FUCHSIA_GYM_4       ; f8
-	const SPRITE_COPYCAT             ; f9
-	const SPRITE_JANINE_IMPERSONATOR ; fa
-	const SPRITE_LINK_TRAINER        ; fb
-	const SPRITE_TRAINER_HOUSE       ; fc
+	const SPRITE_LINK_TRAINER        ; f4
+	const SPRITE_EARLY_RIVAL         ; f5
+	const SPRITE_OLIVINE_CIANWOOD    ; f6
+	const SPRITE_COPYCAT             ; f7
+	const SPRITE_FUCHSIA_GYM_1       ; f8
+	const SPRITE_FUCHSIA_GYM_2       ; f9
+	const SPRITE_FUCHSIA_GYM_3       ; fa
+	const SPRITE_FUCHSIA_GYM_4       ; fb
+	const SPRITE_JANINE_IMPERSONATOR ; fc
 	const SPRITE_JESSIE_DISGUISE     ; fd
 	const SPRITE_JAMES_DISGUISE      ; fe
