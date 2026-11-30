@@ -673,6 +673,7 @@
 	const EVENT_ROUTE_20_SAILOR
 	const EVENT_DARK_CAVE_2F_CAKE_OF_RAGE
 	const EVENT_DARK_CAVE_2F_HIDDEN_BLACKBELT
+	const EVENT_OLIVINE_CITY_PEARL
 ; Nuzlocke area catches
 	const EVENT_NUZLOCKE_NEW_BARK_TOWN
 	const EVENT_NUZLOCKE_ROUTE_29
@@ -773,7 +774,7 @@
 	const EVENT_NUZLOCKE_TOHJO_FALLS
 	const EVENT_NUZLOCKE_ROUTE_28
 	const EVENT_NUZLOCKE_FAST_SHIP
-; Unused: next 10 events
+; Unused: next 9 events
 
 	const_next 1000
 ; Trainer flags
