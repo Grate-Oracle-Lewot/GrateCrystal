@@ -1,7 +1,7 @@
 	object_const_def
 	const FUCHSIACITY_YOUNGSTER
 	const FUCHSIACITY_POKEFAN_M
-	const FUCHSIACITY_TEACHER
+	const FUCHSIACITY_POKEFAN_F
 	const FUCHSIACITY_FRUIT_TREE
 
 FuchsiaCity_MapScripts:
@@ -20,8 +20,8 @@ FuchsiaCityYoungster:
 FuchsiaCityPokefanM:
 	jumptextfaceplayer FuchsiaCityPokefanMText
 
-FuchsiaCityTeacher:
-	jumptextfaceplayer FuchsiaCityTeacherText
+FuchsiaCityPokefanF:
+	jumptextfaceplayer FuchsiaCityPokefanFText
 
 FuchsiaCitySign:
 	jumptext FuchsiaCitySignText
@@ -73,7 +73,7 @@ FuchsiaCityPokefanMText:
 	cont "the GYM LEADER."
 	done
 
-FuchsiaCityTeacherText:
+FuchsiaCityPokefanFText:
 	text "The SAFARI ZONE is"
 	line "abandoned… You can"
 
@@ -162,5 +162,5 @@ FuchsiaCity_MapEvents:
 	def_object_events
 	object_event 23, 18, SPRITE_YOUNGSTER, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, FuchsiaCityYoungster, -1
 	object_event 13,  8, SPRITE_POKEFAN_M, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, FuchsiaCityPokefanM, -1
-	object_event 16, 14, SPRITE_TEACHER, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FuchsiaCityTeacher, -1
+	object_event 16, 14, SPRITE_POKEFAN_F, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FuchsiaCityPokefanF, -1
 	object_event  8,  1, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaCityFruitTree, -1
