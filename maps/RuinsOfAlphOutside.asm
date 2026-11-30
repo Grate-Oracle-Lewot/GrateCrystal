@@ -1,10 +1,10 @@
 	object_const_def
-	const RUINSOFALPHOUTSIDE_YOUNGSTER1
-	const RUINSOFALPHOUTSIDE_SCIENTIST
-	const RUINSOFALPHOUTSIDE_FISHER
-	const RUINSOFALPHOUTSIDE_YOUNGSTER2
-	const RUINSOFALPHOUTSIDE_YOUNGSTER3
 	const RUINSOFALPHOUTSIDE_SUPER_NERD
+	const RUINSOFALPHOUTSIDE_GYM_GUIDE
+	const RUINSOFALPHOUTSIDE_SCIENTIST
+	const RUINSOFALPHOUTSIDE_POKEFAN_M
+	const RUINSOFALPHOUTSIDE_YOUNGSTER1
+	const RUINSOFALPHOUTSIDE_YOUNGSTER2
 	const RUINSOFALPHOUTSIDE_POKE_BALL
 
 RuinsOfAlphOutside_MapScripts:
@@ -67,7 +67,7 @@ RuinsOfAlphOutsideScientistSceneContinue:
 	warpcheck
 	end
 
-RuinsOfAlphOutsideFisherScript:
+RuinsOfAlphOutsidePokefanMScript:
 	faceplayer
 	opentext
 	checknuzlocke
@@ -76,7 +76,7 @@ RuinsOfAlphOutsideFisherScript:
 	iftrue .Trade
 	setevent EVENT_TALKED_TO_RUINS_COWARD
 .Coward:
-	writetext RuinsOfAlphOutsideFisherText
+	writetext RuinsOfAlphOutsidePokefanMText
 	sjump .End
 
 .Trade:
@@ -87,12 +87,7 @@ RuinsOfAlphOutsideFisherScript:
 	end
 
 RuinsOfAlphOutsideYoungster1Script:
-	faceplayer
-	opentext
-	writetext RuinsOfAlphOutsideYoungster1Text
-	waitbutton
-	closetext
-	end
+	jumptextfaceplayer RuinsOfAlphOutsideYoungster1Text
 
 RuinsOfAlphOutsideYoungster2Script:
 	faceplayer
@@ -100,7 +95,7 @@ RuinsOfAlphOutsideYoungster2Script:
 	writetext RuinsOfAlphOutsideYoungster2Text
 	waitbutton
 	closetext
-	turnobject RUINSOFALPHOUTSIDE_YOUNGSTER3, UP
+	turnobject RUINSOFALPHOUTSIDE_YOUNGSTER2, UP
 	end
 
 TrainerPsychicNathan:
@@ -180,6 +175,20 @@ RuinsOfAlphOutsideScientistText:
 	cont "DEX. Follow me."
 	done
 
+PsychicNathanSeenText:
+	text "Hmmm… This is a"
+	line "strange place."
+	done
+
+PsychicNathanBeatenText:
+	text "…"
+	done
+
+PsychicNathanAfterBattleText:
+	text "I like thinking"
+	line "here."
+	done
+
 SuperNerdStanSeenText:
 	text "What do you want?"
 	line "I'm studying--"
@@ -213,20 +222,6 @@ SuperNerdStanAfterBattleText:
 	cont "be glimpsed…"
 	done
 
-PsychicNathanSeenText:
-	text "Hmmm… This is a"
-	line "strange place."
-	done
-
-PsychicNathanBeatenText:
-	text "…"
-	done
-
-PsychicNathanAfterBattleText:
-	text "I like thinking"
-	line "here."
-	done
-
 RuinsOfAlphOutsideMysteryChamberSignText:
 	text "MYSTERY STONE"
 	line "PANEL CHAMBER"
@@ -245,7 +240,7 @@ RuinsOfAlphResearchCenterSignText:
 	line "THE RUINS OF ALPH"
 	done
 
-RuinsOfAlphOutsideFisherText:
+RuinsOfAlphOutsidePokefanMText:
 	text "While exploring"
 	line "the RUINS, we"
 
@@ -301,10 +296,10 @@ RuinsOfAlphOutside_MapEvents:
 	bg_event 18, 12, BGEVENT_READ, RuinsOfAlphResearchCenterSign
 
 	def_object_events
-	object_event  4, 20, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 1, TrainerPsychicNathan, -1
+	object_event  4, 20, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 1, TrainerPsychicNathan, -1
+	object_event 12, 31, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 1, TrainerSuperNerdStan, -1
 	object_event 11, 15, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, RuinsOfAlphOutsideScientistScript, EVENT_RUINS_OF_ALPH_OUTSIDE_SCIENTIST
 	object_event 13, 17, SPRITE_POKEFAN_M, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, RuinsOfAlphOutsideFisherScript, EVENT_RUINS_OF_ALPH_OUTSIDE_TOURIST_FISHER
 	object_event 14, 11, SPRITE_YOUNGSTER, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, RuinsOfAlphOutsideYoungster1Script, EVENT_RUINS_OF_ALPH_OUTSIDE_TOURIST_YOUNGSTERS
 	object_event 12,  8, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, RuinsOfAlphOutsideYoungster2Script, EVENT_RUINS_OF_ALPH_OUTSIDE_TOURIST_YOUNGSTERS
-	object_event 12, 31, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 1, TrainerSuperNerdStan, -1
 	object_event  1, 11, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, RuinsOfAlphOutsideEscapeRope, EVENT_RUINS_OF_ALPH_OUTSIDE_ESCAPE_ROPE
