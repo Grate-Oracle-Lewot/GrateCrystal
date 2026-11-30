@@ -242,10 +242,10 @@ PlayerReceivedPlainBadgeText:
 
 WhitneyPlainBadgeText:
 	text "PLAINBADGE lets"
-	line "your #MON move"
+	line "your #MON use"
 
-	para "heavy boulders"
-	line "outside battle."
+	para "CUT outside of"
+	line "battle."
 
 	para "Traded #MON"
 	line "will also obey you"
