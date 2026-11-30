@@ -212,6 +212,7 @@ EcruteakGroupSprites:
 	; 9 of max 9 walking sprites
 	db SPRITE_TWIN
 	db SPRITE_OFFICER
+	db SPRITE_EUSINE
 	db SPRITE_GENTLEMAN
 	db SPRITE_ROCKET
 	db SPRITE_SUDOWOODO
