@@ -293,7 +293,8 @@ MahoganyGroupSprites:
 	db SPRITE_POKEFAN_M
 	db SPRITE_COOLTRAINER_F
 	db SPRITE_FISHER
-	; 8 of max 9 walking sprites
+	db SPRITE_GYM_GUIDE
+	; 9 of max 9 walking sprites
 	db SPRITE_FRUIT_TREE
 	db SPRITE_EKANS
 	db SPRITE_POKE_BALL
