@@ -338,9 +338,6 @@ CanCutText:
 	text_far _CanCutText
 	text_end
 
-CantCutScript:
-	jumptext CanCutText
-
 CheckOverworldTileArrays:
 	; Input: c contains the tile you're facing
 	; Output: Replacement tile in b and effect on wild encounters in c, plus carry set.
