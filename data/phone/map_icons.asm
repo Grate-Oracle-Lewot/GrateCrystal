@@ -5,8 +5,8 @@ map_icon: MACRO
 ENDM
 
 PhoneContactMapIcons:
-; Each contact's icon in the Pokegear map's and the Fly map's REMATCH and GIFTS views. Only contacts
-; with a rematch or item flag (data/phone/waiting_flags.asm) ever show; the rest are 0.
+; Each contact's icon in the Pokegear map's and the Fly map's REMATCH and GIFTS views.
+; Only contacts with a rematch or item flag (data/phone/waiting_flags.asm) ever show; the rest are 0.
 ; entries correspond to PHONE_* constants
 	table_width 2
 	db 0, 0                       ; PHONE_00
@@ -28,7 +28,7 @@ PhoneContactMapIcons:
 	map_icon POKEFAN_M,     BROWN ; PHONE_HIKER_ANTHONY
 	map_icon YOUNGSTER,     GREEN ; PHONE_CAMPER_TODD
 	map_icon LASS,          GREEN ; PHONE_PICNICKER_GINA
-	map_icon SUPER_NERD,    BLUE  ; PHONE_JUGGLER_IRWIN
+	map_icon EUSINE,        RED   ; PHONE_JUGGLER_IRWIN
 	map_icon FISHING_GURU,  BLUE  ; PHONE_BUG_CATCHER_ARNIE
 	map_icon BUG_CATCHER,   BLUE  ; PHONE_SCHOOLBOY_ALAN
 	map_icon COOLTRAINER_F, BLUE  ; PHONE_LASS_DANA
