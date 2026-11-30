@@ -3,6 +3,7 @@
 	const OLIVINECITY_YOUNGSTER
 	const OLIVINECITY_SAILOR2
 	const OLIVINECITY_SILVER
+	const OLIVINECITY_POKE_BALL
 
 OlivineCity_MapScripts:
 	def_scene_scripts
@@ -88,6 +89,9 @@ OlivineCityYoungsterScript:
 
 OlivineCitySailor2Script:
 	jumptextfaceplayer OlivineCitySailor2Text
+
+OlivineCityPearl:
+	itemball PEARL
 
 OlivineCitySign:
 	jumptext OlivineCitySignText
@@ -293,3 +297,4 @@ OlivineCity_MapEvents:
 	object_event 20, 13, SPRITE_YOUNGSTER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, OlivineCityYoungsterScript, -1
 	object_event 17, 21, SPRITE_SAILOR, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, OlivineCitySailor2Script, -1
 	object_event 10, 11, SPRITE_OLIVINE_CIANWOOD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_RIVAL_OLIVINE_CITY
+	object_event 37, 28, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, OlivineCityPearl, EVENT_OLIVINE_CITY_PEARL
