@@ -188,16 +188,10 @@ BugsyText_HiveBadgeSpeech:
 	line "the HIVEBADGE,"
 
 	para "#MON that know"
-	line "CUT will be able"
+	line "ROCK SMASH will be"
 
-	para "to use it outside"
-	line "of battle."
-
-	para "Did you know you"
-	line "can use it on tall"
-
-	para "grass as well as"
-	line "obstructive trees?"
+	para "able to use it"
+	line "outside of battle."
 
 	para "Here, I also want"
 	line "you to have these."
