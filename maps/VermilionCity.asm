@@ -1,5 +1,5 @@
 	object_const_def
-	const VERMILIONCITY_TEACHER
+	const VERMILIONCITY_POKEFAN_F
 	const VERMILIONCITY_GRAMPS
 	const VERMILIONCITY_MACHOP
 	const VERMILIONCITY_SUPER_NERD
@@ -16,8 +16,8 @@ VermilionCity_MapScripts:
 	setflag ENGINE_FLYPOINT_VERMILION
 	endcallback
 
-VermilionCityTeacherScript:
-	jumptextfaceplayer VermilionCityTeacherText
+VermilionCityPokefanFScript:
+	jumptextfaceplayer VermilionCityPokefanFText
 
 VermilionEggMoveTutor:
 	faceplayer
@@ -41,9 +41,7 @@ VermilionEggMoveTutor:
 	writemem wEggTutorBricks
 	ifequal 10, .BetterWay
 	writetext EggTutorGiveBrickText
-	waitbutton
-	closetext
-	end
+	sjump VermilionCity_EndText
 
 .BetterWay:
 	writetext EggTutorGiveBrickText
@@ -56,18 +54,15 @@ VermilionEggMoveTutor:
 
 .NoBricksInBag:
 	writetext EggTutorNoBricksText
-	waitbutton
-	closetext
-	end
+	sjump VermilionCity_EndText
 
 .RefusedToGiveBrick:
 	writetext EggTutorNoGiveBrickText
-	waitbutton
-	closetext
-	end
+	sjump VermilionCity_EndText
 
 .TeachEggMoves:
 	special EggMoveTutor
+VermilionCity_EndText:
 	waitbutton
 	closetext
 	end
@@ -83,15 +78,11 @@ VermilionMachop:
 	checkevent EVENT_UNLOCKED_EGG_MOVE_TUTOR
 	iftrue .MachopEggMoves
 	writetext VermilionMachopText2
-	waitbutton
-	closetext
-	end
+	sjump VermilionCity_EndText
 
 .MachopEggMoves:
 	writetext VermilionMachopText3
-	waitbutton
-	closetext
-	end
+	sjump VermilionCity_EndText
 
 VermilionCitySuperNerdScript:
 	jumptextfaceplayer VermilionCitySuperNerdText
@@ -101,9 +92,7 @@ VermilionSnorlax:
 	special SnorlaxAwake
 	iftrue .Awake
 	writetext VermilionCitySnorlaxSleepingText
-	waitbutton
-	closetext
-	end
+	sjump VermilionCity_EndText
 
 .Awake:
 	writetext VermilionCityRadioNearSnorlaxText
@@ -132,21 +121,15 @@ VermilionGymBadgeGuy:
 	ifgreater 13, .MostBadges
 	ifgreater 9, .SomeBadges
 	writetext VermilionCityBadgeGuyTrainerText
-	waitbutton
-	closetext
-	end
+	sjump VermilionCity_EndText
 
 .SomeBadges:
 	writetext VermilionCityBadgeGuySomeBadgesText
-	waitbutton
-	closetext
-	end
+	sjump VermilionCity_EndText
 
 .MostBadges:
 	writetext VermilionCityBadgeGuyMostBadgesText
-	waitbutton
-	closetext
-	end
+	sjump VermilionCity_EndText
 
 .AllBadges:
 	writetext VermilionCityBadgeGuyAllBadgesText
@@ -158,9 +141,7 @@ VermilionGymBadgeGuy:
 	setevent EVENT_GOT_HP_UP_FROM_VERMILION_GUY
 .AlreadyGotItem:
 	writetext VermilionCityBadgeGuyBattleEdgeText
-	waitbutton
-	closetext
-	end
+	sjump VermilionCity_EndText
 
 VermilionCitySign:
 	jumptext VermilionCitySignText
@@ -186,7 +167,7 @@ VermilionCityMartSign:
 VermilionCityHiddenFullHeal:
 	hiddenitem FULL_HEAL, EVENT_VERMILION_CITY_HIDDEN_FULL_HEAL
 
-VermilionCityTeacherText:
+VermilionCityPokefanFText:
 	text "VERMILION PORT is"
 	line "KANTO's seaside"
 	cont "gateway."
@@ -468,7 +449,7 @@ VermilionCity_MapEvents:
 	bg_event 12, 19, BGEVENT_ITEM, VermilionCityHiddenFullHeal
 
 	def_object_events
-	object_event 18,  9, SPRITE_TEACHER, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, VermilionCityTeacherScript, -1
+	object_event 18,  9, SPRITE_POKEFAN_F, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, VermilionCityPokefanFScript, -1
 	object_event 23,  6, SPRITE_GRAMPS, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, VermilionEggMoveTutor, -1
 	object_event 26,  7, SPRITE_MACHOP, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_SILVER, OBJECTTYPE_SCRIPT, 0, VermilionMachop, -1
 	object_event 14, 16, SPRITE_SUPER_NERD, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, VermilionCitySuperNerdScript, -1
