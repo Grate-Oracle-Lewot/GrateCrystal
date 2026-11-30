@@ -48,6 +48,7 @@ RocketScript_YoureBrokeSouth:
 RocketScript_BattleSouth:
 	writetext RocketText_SaidNo
 	promptbutton
+	playmusic MUSIC_JESSIE_JAMES_ENCOUNTER
 	farwritetext TeamRocketMottoText
 	waitbutton
 	closetext
@@ -99,6 +100,7 @@ RocketScript_YoureBrokeNorth:
 RocketScript_BattleNorth:
 	writetext RocketText_SaidNo
 	promptbutton
+	playmusic MUSIC_JESSIE_JAMES_ENCOUNTER
 	farwritetext TeamRocketMottoText
 	waitbutton
 	closetext
