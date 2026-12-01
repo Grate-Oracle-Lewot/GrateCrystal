@@ -45,7 +45,7 @@ RuinsOfAlphStrangePresenceText:
 	text "Ow…"
 	done
 
-RuinsOfAlphInnerChamberFisherText:
+RuinsOfAlphInnerChamberPokefanMText:
 	text "This is a big"
 	line "room, but there's"
 	cont "nothing here."
