@@ -103,20 +103,15 @@ OlivinePortWalkUpToShipScript:
 
 .NoTicket:
 	writetext OlivinePortNoTicketText
-	waitbutton
-	closetext
-	applymovement PLAYER, OlivinePortCannotEnterFastShipMovement
-	end
+	sjump .End
 
 .NextShipMonday:
 	writetext OlivinePortMondayShipText
-	waitbutton
-	closetext
-	applymovement PLAYER, OlivinePortCannotEnterFastShipMovement
-	end
+	sjump .End
 
 .NextShipFriday:
 	writetext OlivinePortFridayShipText
+.End:
 	waitbutton
 	closetext
 	applymovement PLAYER, OlivinePortCannotEnterFastShipMovement
@@ -194,19 +189,19 @@ OlivinePortSailorBeforeHOFScript:
 OlivinePortFisher1Script:
 	faceplayer
 	opentext
-	writetext OlivinePortFishingGuru1Text
+	writetext OlivinePortFisher1Text
 	waitbutton
 	closetext
-	turnobject OLIVINEPORT_FISHING_GURU1, UP
+	turnobject OLIVINEPORT_FISHER1, UP
 	end
 
 OlivinePortFisher2Script:
 	faceplayer
 	opentext
-	writetext OlivinePortFishingGuru2Text
+	writetext OlivinePortFisher2Text
 	waitbutton
 	closetext
-	turnobject OLIVINEPORT_FISHING_GURU2, UP
+	turnobject OLIVINEPORT_FISHER2, UP
 	end
 
 OlivinePortYoungsterScript:
