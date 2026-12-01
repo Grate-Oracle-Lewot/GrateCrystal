@@ -1558,13 +1558,13 @@ HitmonleeEvosAttacks:
 	db 1, DOUBLE_KICK
 	db 6, MEDITATE
 	db 11, LOW_KICK
-	db 16, JUMP_KICK
-	db 21, FOCUS_ENERGY
-	db 26, HI_JUMP_KICK
-	db 31, LOCK_ON
-	db 36, FORESIGHT
-	db 41, ROLLING_KICK
-	db 46, SUBMISSION
+	db 16, FOCUS_ENERGY
+	db 21, JUMP_KICK
+	db 26, FORESIGHT
+	db 31, ROLLING_KICK
+	db 36, SUBMISSION
+	db 41, HI_JUMP_KICK
+	db 46, LOCK_ON
 	db 51, REVERSAL
 	db 56, MEGA_KICK
 	db 0 ; no more level-up moves
