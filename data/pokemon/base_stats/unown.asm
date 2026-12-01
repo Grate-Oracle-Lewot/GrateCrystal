@@ -14,7 +14,7 @@ endc
 	db GENDER_UNKNOWN ; gender ratio
 	db 42 ; step cycles to hatch
 	INCBIN "gfx/pokemon/unown_a/front.dimensions"
-	db GROWTH_MEDIUM_FAST ; growth rate
+	db GROWTH_ERRATIC ; growth rate
 	dn EGG_NONE, EGG_NONE ; egg groups
 
 	; tm/hm learnset
