@@ -66,7 +66,7 @@ Moves:
 	move STOMP,        EFFECT_STOMP,              65, NORMAL,       PHYSICAL, 100 percent,     20,  30 percent + 1
 	move DOUBLE_KICK,  EFFECT_DOUBLE_HIT,         30, FIGHTING,     PHYSICAL, 100 percent,     20,   0
 	move MEGA_KICK,    EFFECT_NORMAL_HIT,        150, NORMAL,       PHYSICAL,  75 percent + 1,  5,   0
-	move JUMP_KICK,    EFFECT_JUMP_KICK,          80, FIGHTING,     PHYSICAL,  95 percent + 2, 25,   0
+	move JUMP_KICK,    EFFECT_JUMP_KICK,          80, FIGHTING,     PHYSICAL,  90 percent + 2, 25,   0
 	move ROLLING_KICK, EFFECT_FLAME_WHEEL,        75, FIGHTING,     PHYSICAL,  90 percent + 2, 15,   0
 	move SAND_ATTACK,  EFFECT_ACCURACY_DOWN,       0, GROUND,       STATUS,   100 percent,     15,   0
 	move HEADBUTT,     EFFECT_FLINCH_HIT,         70, NORMAL,       PHYSICAL, 100 percent,     20,  30 percent + 1
@@ -176,7 +176,7 @@ Moves:
 	move AMNESIA,      EFFECT_SP_DEF_UP_2,         0, PSYCHIC_TYPE, STATUS,   100 percent,     20,   0
 	move KINESIS,      EFFECT_SP_ATK_UP_2,         0, PSYCHIC_TYPE, STATUS,   100 percent,     15,   0
 	move SOFTBOILED,   EFFECT_HEAL,                0, FLYING,       STATUS,   100 percent,     10,   0
-	move HI_JUMP_KICK, EFFECT_JUMP_KICK,         100, FIGHTING,     PHYSICAL,  90 percent + 2, 20,   0
+	move HI_JUMP_KICK, EFFECT_JUMP_KICK,         120, FIGHTING,     PHYSICAL,  85 percent + 2, 10,   0
 	move GLARE,        EFFECT_PARALYZE,            0, NORMAL,       STATUS,    84 percent + 2, 15,   0
 	move DREAM_EATER,  EFFECT_DREAM_EATER,       100, PSYCHIC_TYPE, SPECIAL,  100 percent,     15,   0
 	move DRAGON_PULSE, EFFECT_NORMAL_HIT,         90, DRAGON,       SPECIAL,  100 percent,     10,   0
