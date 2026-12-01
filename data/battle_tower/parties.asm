@@ -458,7 +458,7 @@ BattleTowerMons:
 	db TWISTEDSPOON
 	db SUBSTITUTE, BEAT_UP, PSYCHIC_M, TRI_ATTACK
 	dw 0 ; OT ID
-	dt 1000 ; Exp
+	dt 1800 ; Exp
 	; Stat exp
 	bigdw 30000
 	bigdw 30000
@@ -6215,7 +6215,7 @@ BattleTowerExtraMons:
 	db TRIDENT
 	db SUBSTITUTE, BEAT_UP, PSYCHIC_M, TRI_ATTACK
 	dw 0 ; OT ID
-	dt 1000000 ; Exp
+	dt 600000 ; Exp
 	; Stat exp
 	bigdw 30000
 	bigdw 30000
