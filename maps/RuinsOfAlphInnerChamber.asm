@@ -1,5 +1,5 @@
 	object_const_def
-	const RUINSOFALPHINNERCHAMBER_FISHER
+	const RUINSOFALPHINNERCHAMBER_POKEFAN_M
 	const RUINSOFALPHINNERCHAMBER_TEACHER
 	const RUINSOFALPHINNERCHAMBER_GRAMPS
 
@@ -22,11 +22,11 @@ RuinsOfAlphInnerChamber_MapScripts:
 	closetext
 	setscene SCENE_RUINSOFALPHINNERCHAMBER_NOTHING
 	setevent EVENT_MADE_UNOWN_APPEAR_IN_RUINS
-	clearevent EVENT_RUINS_OF_ALPH_OUTSIDE_TOURIST_FISHER
+	clearevent EVENT_RUINS_OF_ALPH_OUTSIDE_TOURIST_POKEFAN_M
 	end
 
-RuinsOfAlphInnerChamberFisherScript:
-	jumptextfaceplayer RuinsOfAlphInnerChamberFisherText
+RuinsOfAlphInnerChamberPokefanMScript:
+	jumptextfaceplayer RuinsOfAlphInnerChamberPokefanMText
 
 RuinsOfAlphInnerChamberTeacherScript:
 	jumptextfaceplayer RuinsOfAlphInnerChamberTeacherText
@@ -112,6 +112,6 @@ RuinsOfAlphInnerChamber_MapEvents:
 	bg_event 17, 24, BGEVENT_READ, RuinsOfAlphInnerChamberStatue
 
 	def_object_events
-	object_event  3,  7, SPRITE_POKEFAN_M, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, RuinsOfAlphInnerChamberFisherScript, EVENT_RUINS_OF_ALPH_INNER_CHAMBER_TOURISTS
-	object_event 14, 13, SPRITE_TEACHER, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, RuinsOfAlphInnerChamberTeacherScript, EVENT_RUINS_OF_ALPH_INNER_CHAMBER_TOURISTS
+	object_event  3,  7, SPRITE_POKEFAN_M, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, RuinsOfAlphInnerChamberPokefanMScript, EVENT_RUINS_OF_ALPH_INNER_CHAMBER_TOURISTS
+	object_event 14, 13, SPRITE_TEACHER, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, RuinsOfAlphInnerChamberTeacherScript, EVENT_RUINS_OF_ALPH_INNER_CHAMBER_TOURISTS
 	object_event 11, 19, SPRITE_GRAMPS, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, RuinsOfAlphInnerChamberGrampsScript, EVENT_RUINS_OF_ALPH_INNER_CHAMBER_TOURISTS
