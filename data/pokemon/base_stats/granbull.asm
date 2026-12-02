@@ -6,7 +6,7 @@
 if DEF(_VANILLA_TYPES)
 	db FAIRY, FAIRY ; type
 else
-	db FAIRY, NORMAL ; type
+	db NORMAL, FAIRY ; type
 endc
 	db 75 ; catch rate
 	db 178 ; base exp
