@@ -470,8 +470,8 @@ AI_Items:
 
 .20Not50:
 	call AI_80_20
-	jr nc, AI_SetCarryFlag
-	jr AI_ClearCarryFlag
+	jp nc, AI_SetCarryFlag
+	jp AI_ClearCarryFlag
 
 .SuperPotion:
 	call .HealItem
@@ -486,18 +486,27 @@ AI_Items:
 	jr AI_ClearCarryFlag
 
 .XAccuracy:
+	ld a, [wEnemySubStatus4]
+	bit SUBSTATUS_X_ACCURACY, a
+	jr nz, .AI_SetCarryFlag
 	call .XItem
 	ret c ; AI_SetCarryFlag
 	call EnemyUsedXAccuracy
 	jr AI_ClearCarryFlag
 
 .GuardSpec:
+	ld a, [wEnemySubStatus4]
+	bit SUBSTATUS_MIST, a
+	jr nz, .AI_SetCarryFlag
 	call .XItem
 	ret c ; AI_SetCarryFlag
 	call EnemyUsedGuardSpec
 	jr AI_ClearCarryFlag
 
 .DireHit:
+	ld a, [wEnemySubStatus4]
+	bit SUBSTATUS_DIRE_HIT, a
+	jr nz, .AI_SetCarryFlag
 	call .XItem
 	ret c ; AI_SetCarryFlag
 	call EnemyUsedDireHit
