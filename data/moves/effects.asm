@@ -1575,6 +1575,7 @@ Swagger:
 	checkobedience
 	usedmovetext
 	doturn
+	swaggerfail
 	checkhit
 	switchturn
 	attackup2
