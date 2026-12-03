@@ -580,9 +580,9 @@ In both cases, the maximum number is limited by the size of a byte. (That's 256,
 
 It's a combination if it being a complicated edit, me being unreasonably paranoid about minor bugs and design issues with it, and the vanilla PC system's clunkiness deterring you from abusing the Game Boy PC for free healing.
 
-# Why no toggle for the Physical/Special split?
+# Why no toggle for the Physical/Special split, or the Pokémon type changes, or...?
 
-Movepools and enemy movesets were designed with the split in mind. Besides that, I would have to do something about the Physical/Special/Status icons on multiple move info screens, and it was enough of a headache to get those to work in the first place.
+I've spent a lot of time balancing the hack with these things in mind (movepools, enemy teams, etc.). If it's just not your style, neither of us needs to feel bad about that.
 
 # Why not unique icons for every Pokémon?
 
@@ -602,7 +602,7 @@ Because level caps can be turned off, so that would be abusable.
 
 # Why isn't Nuzlocke mode tailored to my exact specfications?
 
-Them's the breaks. I thought about making typelocke options, but the way I would want to do it, I would need separate catch flags for every type, and that's just too much.
+The details of how it works were mostly based on the natural flow of the code, so to speak. I'm not a Nuzlocker myself, so this is the best I've got.
 
 # Why no starter build for my favorite Pokémon?
 
