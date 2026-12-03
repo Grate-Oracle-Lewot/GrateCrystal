@@ -177,6 +177,7 @@ ENDM
 	command eggbomb                 ; aa
 	command doublehelditemdamage    ; ab
 	command spiderweb               ; ac
+	command swaggerfail             ; ad
 NUM_EFFECT_COMMANDS EQU const_value - 1
 
 	const_def -1, -1
