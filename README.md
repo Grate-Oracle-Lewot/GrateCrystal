@@ -570,7 +570,7 @@ make little - Normal Johto starters, but the player can only acquire first-stage
 
 make metro - Normal Johto starters, but all player and enemy Pokémon can only use Metronome, and never run out of PP for it. This is accomplished via making Struggle work like Metronome and causing it to trigger even if you still have PP left. As a result, Pokémon still learn moves as they level up, despite being unable to use them; this is done to allow them to learn HM moves for field use. Since this build is already silly and chaotic, I've allowed Metronome to call Thief in it, which it won't do in any other build; however, it can no longer call Spite, Disable, or Encore, since those would no longer do anything.
 
-make bland - Normal Johto starters, but all changes to the type chart and to Pokémon types have been reverted to modern standards. Keep in mind that no changes have been made (or unmade, as it were) to stats, learnsets, trainer parties, move types, or dialogue referring to types and matchups; at that point you're asking me to make a whole second hack that's mostly just undoing much of what I've done, which isn't happening. You can always make the rest of those edits yourself.
+make bland - Normal Johto starters, but all changes to the type chart and to Pokémon types have been reverted to modern standards. Keep in mind that no changes have been made (or unmade, as it were) to stats, learnsets, trainer parties, move types, or dialogue referring to types and matchups; at that point you're asking me to make a whole second hack that's mostly just undoing much of what I've done, and that's not happening. You can always make the rest of those edits yourself.
 
 # Why remove some Pokémon and moves?
 
