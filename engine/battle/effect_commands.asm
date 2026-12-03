@@ -2101,6 +2101,25 @@ EndMoveEffect:
 	ld [hl], a
 	ret
 
+BattleCommand_Snore:
+	ld a, BATTLE_VARS_STATUS
+	call GetBattleVar
+	and SLP
+	ret nz
+	; fallthrough
+
+ResetFail:
+	call ResetDamage
+	ld a, $1
+	ld [wAttackMissed], a
+	call FailMove
+	jr EndMoveEffect
+
+BattleCommand_SwaggerFail:
+	call CheckSubstituteOpp
+	ret z
+	jr ResetFail
+
 BattleCommand_ApplyDamage:
 	call GetOpponentItem
 	ld a, b
@@ -3348,8 +3367,6 @@ INCLUDE "data/moves/flail_reversal_power.asm"
 INCLUDE "engine/battle/move_effects/counter_mirror_coat.asm"
 
 INCLUDE "engine/battle/move_effects/encore.asm"
-
-INCLUDE "engine/battle/move_effects/snore.asm"
 
 INCLUDE "engine/battle/move_effects/lock_on.asm"
 
