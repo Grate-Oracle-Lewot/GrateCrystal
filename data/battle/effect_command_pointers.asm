@@ -177,4 +177,5 @@ BattleCommandPointers:
 	dw BattleCommand_EggBomb
 	dw BattleCommand_DoubleHeldItemDamage
 	dw BattleCommand_SpiderWeb
+	dw BattleCommand_SwaggerFail
 	assert_table_length NUM_EFFECT_COMMANDS
