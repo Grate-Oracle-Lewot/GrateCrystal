@@ -2833,7 +2833,7 @@ AI_Smart_Protect:
 	and a
 	jr nz, .greatly_discourage
 
-; 90% chance to discourage this move if the player has been locked onto.
+; 90% chance to greatly discourage this move if the player has been locked onto.
 	ld a, [wPlayerSubStatus5]
 	bit SUBSTATUS_LOCK_ON, a
 	jr nz, .discourage
@@ -2859,7 +2859,7 @@ AI_Smart_Protect:
 	bit SUBSTATUS_CURSE, a
 	jr nz, .encourage
 
-; 90% chance to discourage this move if the player's Rollout count is not boosted enough.
+; 90% chance to greatly discourage this move if the player's Rollout count is not boosted enough.
 	bit SUBSTATUS_ROLLOUT, a
 	jr z, .discourage
 	ld a, [wPlayerRolloutCount]
@@ -2886,17 +2886,17 @@ AI_Smart_Protect:
 	ret
 
 AI_Smart_Foresight:
-; 60% chance to encourage this move if the enemy's accuracy is sharply lowered.
+; 60% chance to greatly encourage this move if the enemy's accuracy is sharply lowered.
 	ld a, [wEnemyAccLevel]
 	cp BASE_STAT_LEVEL - 2
 	jr c, .encourage
 
-; 60% chance to encourage this move if the player's evasion is sharply raised.
+; 60% chance to greatly encourage this move if the player's evasion is sharply raised.
 	ld a, [wPlayerEvaLevel]
 	cp BASE_STAT_LEVEL + 3
 	jr nc, .encourage
 
-; 60% chance to encourage this move if the player is a Normal, Ghost, or Dark type.
+; 60% chance to greatly encourage this move if the player is a Normal, Ghost, or Dark type.
 	ld a, [wBattleMonType1]
 	cp NORMAL
 	jr z, .encourage
