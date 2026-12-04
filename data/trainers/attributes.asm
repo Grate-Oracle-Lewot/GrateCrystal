@@ -375,7 +375,7 @@ TrainerClassAttributes:
 	dw SWITCH_SOMETIMES | CONTEXT_USE
 
 ; Gambler
-	db DIRE_HIT, NO_ITEM ; items
+	db DIRE_HIT, STARDUST ; items
 	db 0 ; base reward (Gambler gives Coins via map script)
 	dw AI_BASIC | AI_STATUS | AI_SETUP | AI_TYPES | AI_IMMUNITIES | AI_AGGRESSIVE | AI_SMART
 	dw SWITCH_RARELY | ALWAYS_USE
