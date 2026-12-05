@@ -22,60 +22,60 @@ BugContestantPointers:
 
 BugContestant_BugCatcherDon:
 	db BUG_CATCHER, DON
-	dbw KAKUNA,     220
-	dbw METAPOD,    210
-	dbw CATERPIE,   200
+	dbw KAKUNA,     230
+	dbw METAPOD,    220
+	dbw CATERPIE,   210
 
 BugContestant_SchoolboyKipp:
 	db SCHOOLBOY, KIPP
-	dbw KRABBY,     275
-	dbw JIRK,       225
-	dbw PARAS,      185
+	dbw KRABBY,     285
+	dbw JIRK,       235
+	dbw PARAS,      195
 
 BugContestant_YoungsterSamuel:
 	db YOUNGSTER, SAMUEL
-	dbw YANMA,      330
-	dbw LEDYBA,     230
-	dbw SPINARAK,   130
+	dbw YANMA,      340
+	dbw LEDYBA,     240
+	dbw SPINARAK,   140
 
 BugContestant_PicnickerCindy:
 	db PICNICKER, CINDY
-	dbw BUTTERFREE, 380
-	dbw METAPOD,    180
-	dbw CATERPIE,   180
+	dbw BUTTERFREE, 390
+	dbw METAPOD,    190
+	dbw CATERPIE,   190
 
 BugContestant_CamperBarry:
 	db CAMPER, BARRY
-	dbw SHUCKLE,    400
-	dbw VENONAT,    310
-	dbw KAKUNA,     190
+	dbw SHUCKLE,    410
+	dbw VENONAT,    320
+	dbw KAKUNA,     200
 
 BugContestant_BugCatcherBenny:
 	db BUG_CATCHER, BUG_CATCHER_BENNY
-	dbw HERACROSS,  480
-	dbw SPINARAK,   260
-	dbw LEDYBA,     240
+	dbw HERACROSS,  490
+	dbw SPINARAK,   270
+	dbw LEDYBA,     250
 
 BugContestant_BugCatcherJosh:
 	db BUG_CATCHER, JOSH
-	dbw SCYTHER,    475
-	dbw BEEDRILL,   375
-	dbw METAPOD,    175
+	dbw SCYTHER,    485
+	dbw BEEDRILL,   385
+	dbw METAPOD,    185
 
 BugContestant_PokefanMWilliam:
 	db POKEFANM, WILLIAM
-	dbw PINSIR,     500
-	dbw BEEDRILL,   450
-	dbw VENONAT,    300
+	dbw PINSIR,     510
+	dbw BEEDRILL,   460
+	dbw VENONAT,    310
 
 BugContestant_BugCatcherEd:
 	db BUG_CATCHER, ED
-	dbw HERACROSS,  510
-	dbw BUTTERFREE, 470
-	dbw YANMA,      420
+	dbw HERACROSS,  520
+	dbw BUTTERFREE, 480
+	dbw YANMA,      430
 
 BugContestant_CooltrainerMNick:
 	db COOLTRAINERM, NICK
-	dbw PINSIR,     515
-	dbw SCYTHER,    505
-	dbw BUTTERFREE, 495
+	dbw PINSIR,     525
+	dbw SCYTHER,    515
+	dbw BUTTERFREE, 505
