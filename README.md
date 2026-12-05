@@ -206,7 +206,7 @@ Check all changes under https://github.com/Grate-Oracle-Lewot/GrateCrystal/blob/
 
 - Thief now combines its effect with that of Knock Off: it knocks off a held item if it can't steal one, and if knocked off or stolen, the damage is doubled. However, knocked off items are permanently lost.
 
-- Foresight, along with letting Normal and Fighting moves hit Ghost types, now lets Ghost moves hit Normal types and Psychic moves hit Dark types. Foresight, Mind Reader, and Lock-On also can't miss, with a few exceptions like Fly/Dig.
+- Foresight, along with letting Normal and Fighting moves hit Ghost types, now lets Ghost moves hit Normal types and Psychic moves hit Dark types. Foresight and Lock-On also can't miss, with a few exceptions like Fly/Dig.
 
 - Flame Wheel, Rolling Kick, and Rapid Spin now double in power after you've used Defense Curl. (However, Flame Wheel and Sacred Fire no longer thaw out a Frozen user.)
 
@@ -214,7 +214,7 @@ Check all changes under https://github.com/Grate-Oracle-Lewot/GrateCrystal/blob/
 
 - Psych Up no longer fails if the target has no stat changes, and now also copies the Defense Curl, Focus Energy, Dire Hit, and X Accuracy statuses.
 
-- Rage now builds twice when the Pokémon takes a critical hit (written as "[User]'s RAGE spiked!").
+- Rage now builds twice as much when the Pokémon takes a critical hit.
 
 - Moves like Earthquake that can hit while the opponent is underground with Dig can now do so even if the digger is Flying-type (or a pseudo-Levitater).
 
@@ -246,7 +246,7 @@ Check all changes under https://github.com/Grate-Oracle-Lewot/GrateCrystal/blob/
 
 - Reflect, Light Screen, Safeguard, and weather moves can be used even if they're already in effect, resetting their turn counts to 5. The computer still avoids using them if they're already up.
 
-- Metronome can now turn into moves that the user already knows.
+- Metronome can now turn into moves that the user already knows. Not really sure why those were filtered out.
 
 - Roar can now be used outside of battle, which has the same effect as using a Repel. It has no step count, but is reset whenever you change maps.
 
