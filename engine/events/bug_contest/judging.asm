@@ -286,6 +286,10 @@ ContestScore:
 
 	; Tally the following:
 
+	; Park Balls remaining
+	ld a, [wParkBallsRemaining]
+	call .AddContestStat
+
 	; Max HP
 	ld a, [wContestMonMaxHP + 1]
 	call .AddContestStat
