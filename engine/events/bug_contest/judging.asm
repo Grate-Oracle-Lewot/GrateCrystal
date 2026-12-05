@@ -270,6 +270,26 @@ ComputeAIContestantScores:
 	ld a, e
 	cp NUM_BUG_CONTESTANTS
 	jr nz, .loop
+
+; After we've perturbed the AI scores and ranked them against each other, but before we compare them to the player,
+; add 1 to the first place score and subtract 1 from third place, to prevent tied scores.
+	ld hl, wBugContestFirstPlaceScore + 1
+	ld a, 1
+	add [hl]
+	ld [hl], a
+	jr nc, .finish
+	dec hl
+	inc [hl]
+
+.finish
+	ld hl, wBugContestThirdPlaceScore + 1
+	ld a, [hl]
+	ld b, 1
+	sub b
+	ld [hl], a
+	ret nc
+	dec hl
+	dec [hl]
 	ret
 
 ContestScore:
