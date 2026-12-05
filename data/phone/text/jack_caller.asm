@@ -12,7 +12,7 @@ JackIntelligenceKeepsRisingText:
 JackDefeatedMonText:
 	text "The other day, I"
 	line "easily defeated a"
-	cont "@"
+	cont "wild @"
 	text_ram wStringBuffer4
 	text "."
 
@@ -25,7 +25,7 @@ JackLostAMonText:
 	text "Oh, and listen."
 	line "I missed catching"
 
-	para "a @"
+	para "@"
 	text_ram wStringBuffer4
 	text " by"
 	line "just a tiny bit."
