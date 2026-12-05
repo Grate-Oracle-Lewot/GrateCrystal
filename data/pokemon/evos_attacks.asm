@@ -3579,7 +3579,7 @@ StantlerEvosAttacks:
 
 SmeargleEvosAttacks:
 	db 0 ; no more evolutions
-	db 1, POUND
+	db 1, METRONOME
 	db 1, TAIL_WHIP
 	db 1, ENCORE
 	db 1, SKETCH
