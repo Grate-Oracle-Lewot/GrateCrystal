@@ -314,7 +314,7 @@ Prize TMs:
 ## Bug-Catching Contest
 
 - Old Score: (Max HP * 4) + (Remaining HP / 8) + Attack + Defense + Speed + Sp.Attack + Sp.Defense + 1pt for any held item + DV bonus favoring a shiny
-- New Score: Max HP + Remaining HP + Attack + Defense + Speed + Sp.Attack + Sp.Defense + 1pt for any held item + 5pts for no status problem + (255 - Catch Rate)
+- New Score: Max HP + Remaining HP + Attack + Defense + Speed + Sp.Attack + Sp.Defense + 1pt for any held item + 5pts for no status problem + (255 - Catch Rate) + 1pt for each remaining Park Ball
 
 - You can now fish (but not Surf) in the National Park's fountain, including during the Contest. Only Bug-types will be fished up during the Contest regardless of Rod type (though the Odd Rod does hook different ones than the other Rods), and can be entered in the Contest. However, since you can't access the Pack during the Contest, you must have a Rod registered to Select in order to do this.
 
