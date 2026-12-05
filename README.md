@@ -640,11 +640,11 @@ Seasick/Mauve Sea - female player running frames, Mary sprites
 
 FrenchOrange - walking frames for Karen, ship captain, and Safari Zone Worker (Engineer), and Kanto Nurse sprites
 
-TriteHexagon - demixes for Cynthia and Miror B. battles, Gen III contest and Dive themes, ruined Cinnabar, Ice Path remix, Cave of Origin, and multiple trainer encounter themes
+TriteHexagon - demixes for Cynthia and Miror B. battles, Gen III Contest and Dive themes, ruined Cinnabar, Ice Path remix, Cave of Origin, and multiple trainer encounter themes
 
 Mmmmmmmmmmmmmmmmm - demixes for HGSS Routes 24 and 47
 
-The3Element05 - graphics for Font #2, and some general support
+Th3Element05 - graphics for Font #2, and some general support
 
 WhoaMan - some characters in Font #4
 
