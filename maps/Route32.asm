@@ -106,7 +106,7 @@ Route32RoarTMGuyScript:
 	end
 
 Route32WannaBuyASlowpokeTailScript:
-	turnobject ROUTE32_ROCKET, DOWN
+	turnobject ROUTE32_PHARMACIST, DOWN
 	turnobject PLAYER, UP
 	sjump _OfferToSellSlowpokeTail
 
