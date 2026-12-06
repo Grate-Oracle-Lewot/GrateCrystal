@@ -160,8 +160,8 @@ OlivineLighthouseAmphy:
 	special FadeInPalettes
 	end
 
-OlivineLighthouse6FSuperPotion:
-	itemball SUPER_POTION
+OlivineLighthouse6FMoomooMilk:
+	itemball MOOMOO_MILK
 
 OlivineLighthouseJasmineLeavesUpMovement:
 	slow_step UP
@@ -318,4 +318,4 @@ OlivineLighthouse6F_MapEvents:
 	object_event  8,  8, SPRITE_JASMINE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, OlivineLighthouseJasmine, EVENT_OLIVINE_LIGHTHOUSE_JASMINE
 	object_event  9,  8, SPRITE_MONSTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_SILVER, OBJECTTYPE_SCRIPT, 0, OlivineLighthouseAmphy, EVENT_OLIVINE_LIGHTHOUSE6F_AMPHY_SICK
 	object_event  9,  8, SPRITE_MONSTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, OlivineLighthouseAmphy, EVENT_OLIVINE_LIGHTHOUSE6F_AMPHY_HEALTHY
-	object_event  3,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, OlivineLighthouse6FSuperPotion, EVENT_OLIVINE_LIGHTHOUSE_6F_SUPER_POTION
+	object_event  3,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, OlivineLighthouse6FMoomooMilk, EVENT_OLIVINE_LIGHTHOUSE_6F_MOOMOO_MILK
