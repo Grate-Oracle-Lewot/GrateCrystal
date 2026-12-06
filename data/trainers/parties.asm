@@ -3610,7 +3610,7 @@ BirdKeeperGroup:
 	; BIRD_KEEPER (1)
 	db "VANCE@", TRAINERTYPE_NORMAL
 	db 35, PIDGEOTTO
-	db 35, PIDGEOTTO
+	db 35, PIDGEOT
 	db -1 ; end
 
 	; BIRD_KEEPER (2)
