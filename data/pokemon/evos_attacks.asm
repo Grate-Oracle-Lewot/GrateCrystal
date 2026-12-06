@@ -238,7 +238,7 @@ PidgeyEvosAttacks:
 	db 0 ; no more level-up moves
 
 PidgeottoEvosAttacks:
-	db EVOLVE_LEVEL, 36, PIDGEOT
+	db EVOLVE_LEVEL, 32, PIDGEOT
 	db 0 ; no more evolutions
 	db 1, SCRATCH
 	db 5, SAND_ATTACK
@@ -246,7 +246,7 @@ PidgeottoEvosAttacks:
 	db 13, QUICK_ATTACK
 	db 17, TWISTER
 	db 23, WHIRLWIND
-	db 33, WING_ATTACK
+	db 31, WING_ATTACK
 	db 40, AGILITY
 	db 47, AIR_SLASH
 	db 54, MIRROR_MOVE
