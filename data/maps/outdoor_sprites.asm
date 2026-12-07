@@ -57,11 +57,11 @@ CinnabarGroupSprites:
 	db SPRITE_SWIMMER_GUY
 	; max 9 of 9 walking sprites
 	db SPRITE_SAILOR
-	db SPRITE_FRUIT_TREE
-	db SPRITE_ROCK
 	db SPRITE_OFFICER
 	db SPRITE_BLUE
 	db SPRITE_GENTLEMAN
+	db SPRITE_FRUIT_TREE
+	db SPRITE_ROCK
 	db SPRITE_POKE_BALL
 CableClubGroupSprites:
 ; (no outdoor maps)
@@ -83,11 +83,11 @@ SaffronOuterGroupSprites:
 	db SPRITE_GYM_GUIDE
 	db SPRITE_MISTY
 	; max 9 of 9 walking sprites
-	db SPRITE_SLOWPOKE
 	db SPRITE_PERCY
 	db SPRITE_JESSIE_DISGUISE
 	db SPRITE_JAMES_DISGUISE
 	db SPRITE_GROWLITHE
+	db SPRITE_SLOWPOKE
 	db SPRITE_POKE_BALL
 	db 0 ; end
 
@@ -110,8 +110,8 @@ FuchsiaGroupSprites:
 	; 9 of max 9 walking sprites
 	db SPRITE_FISHER
 	db SPRITE_BIG_SNORLAX
-	db SPRITE_FRUIT_TREE
 	db SPRITE_MACHOP
+	db SPRITE_FRUIT_TREE
 	db SPRITE_POKE_BALL
 	db 0 ; end
 
@@ -151,8 +151,8 @@ CeladonGroupSprites:
 	db SPRITE_GRANNY
 	db SPRITE_CHRIS_BIKE
 	; 8 of max 9 walking sprites
-	db SPRITE_FRUIT_TREE
 	db SPRITE_POLIWAG
+	db SPRITE_FRUIT_TREE
 	db SPRITE_POKE_BALL
 	db 0 ; end
 
@@ -275,11 +275,11 @@ CianwoodGroupSprites:
 	db SPRITE_POKEFAN_F
 	db SPRITE_TEACHER
 	; 9 of max 9 walking sprites
-	db SPRITE_FRUIT_TREE
 	db SPRITE_YOUNGSTER
 	db SPRITE_BUG_CATCHER
 	db SPRITE_SUPER_NERD
 	db SPRITE_TAUROS
+	db SPRITE_FRUIT_TREE
 	db SPRITE_ROCK
 	db SPRITE_POKE_BALL
 	db SPRITE_SUICUNE
@@ -296,8 +296,8 @@ MahoganyGroupSprites:
 	db SPRITE_COOLTRAINER_F
 	db SPRITE_FISHER
 	; 8 of max 9 walking sprites
-	db SPRITE_FRUIT_TREE
 	db SPRITE_EKANS
+	db SPRITE_FRUIT_TREE
 	db SPRITE_POKE_BALL
 	db SPRITE_SUICUNE
 	db 0 ; end
@@ -313,8 +313,8 @@ LakeOfRageGroupSprites:
 	db SPRITE_LASS
 	db SPRITE_YOUNGSTER
 	; 8 of max 9 walking sprites
-	db SPRITE_FRUIT_TREE
 	db SPRITE_GYARADOS
+	db SPRITE_FRUIT_TREE
 	db SPRITE_POKE_BALL
 	db 0 ; end
 
@@ -343,8 +343,8 @@ FastShipGroupSprites:
 	db SPRITE_GYM_GUIDE
 	db SPRITE_FAIRY
 	; 7 of max 9 walking sprites
-	db SPRITE_ROCK
 	db SPRITE_HO_OH
+	db SPRITE_ROCK
 	db 0 ; end
 
 NationalGroupSprites:
@@ -366,6 +366,6 @@ DungeonsGroupSprites:
 	db SPRITE_GYM_GUIDE
 	db SPRITE_GAMEBOY_KID
 	db SPRITE_GROWLITHE
-	db SPRITE_POKE_BALL
 	db SPRITE_BOULDER
+	db SPRITE_POKE_BALL
 	db 0 ; end
