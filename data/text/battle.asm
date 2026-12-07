@@ -820,7 +820,8 @@ MistText:
 
 ProtectedByMistText:
 	text "<TARGET>'s"
-	line "protected by MIST!"
+	line "protected against"
+	scroll "stat reduction!"
 	autodone
 
 GettingPumpedText:
