@@ -1214,10 +1214,10 @@ DoduoEvosAttacks:
 	db 0 ; no more evolutions
 	db 1, PECK
 	db 2, GROWL
-	db 9, PURSUIT
+	db 9, RAGE
 	db 13, DOUBLE_KICK
-	db 21, TWINEEDLE
-	db 25, RAGE
+	db 21, FURY_ATTACK
+	db 25, PURSUIT
 	db 30, JUMP_KICK
 	db 33, DRILL_PECK
 	db 37, AGILITY
@@ -1228,10 +1228,10 @@ DodrioEvosAttacks:
 	db 0 ; no more evolutions
 	db 1, PECK
 	db 3, GROWL
-	db 9, PURSUIT
+	db 9, RAGE
 	db 13, DOUBLE_KICK
-	db 21, TWINEEDLE
-	db 25, RAGE
+	db 21, FURY_ATTACK
+	db 25, PURSUIT
 	db 30, JUMP_KICK
 	db 30, TRIPLE_KICK
 	db 38, DRILL_PECK
