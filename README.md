@@ -111,9 +111,9 @@ This is an edit of the pret community's "pokecrystal" disassembly on GitHub—in
   - 200 entries: 5 Sacred Ashes
   - 250 entries: 99 Nuggets
 - Pokérus can now only be initially contracted from wild Unown found specifically in the Ruins of Alph, but with a 1/256 chance instead of 3/65536
+- Jessie and James now make several appearances throughout the game (inspiration for how to colorize their Pokémon Yellow battle sprite taken from Polished Crystal)
 - A few Pokémon have been reverted to their beta designs, a few have palette changes to reflect their type changes (see below), some shiny palettes changed for various reasons, and Butterfree and Venomoth have had their sprites swapped
 - Some unused and beta tiles added to some tilesets, but overall a mostly vanilla graphical style
-- Jessie and James now make several appearances throughout the game (inspiration for how to colorize their Pokémon Yellow battle sprite taken from Polished Crystal)
 - All of the rival's dialogue has been replaced with that from the Vietnamese Crystal bootleg
 
 ## Type chart changes
