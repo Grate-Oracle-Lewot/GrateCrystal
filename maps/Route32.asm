@@ -6,8 +6,8 @@
 	const ROUTE32_YOUNGSTER2
 	const ROUTE32_YOUNGSTER3
 	const ROUTE32_LASS1
-	const ROUTE32_COOLTRAINER_M
-	const ROUTE32_YOUNGSTER4
+	const ROUTE32_BIRD_KEEPER1
+	const ROUTE32_BIRD_KEEPER2
 	const ROUTE32_PHARMACIST
 	const ROUTE32_FISHER4
 	const ROUTE32_FRIEDA
@@ -36,9 +36,9 @@ Route32_MapScripts:
 	appear ROUTE32_FRIEDA
 	endcallback
 
-Route32CooltrainerMScript:
+Route32BlockerScript:
 	faceplayer
-Route32CooltrainerMContinueScene:
+Route32BlockerContinueScene:
 	opentext
 	checkevent EVENT_GOT_MIRACLE_SEED_IN_ROUTE_32
 	iftrue .GotMiracleSeed
@@ -46,13 +46,13 @@ Route32CooltrainerMContinueScene:
 	iffalse .DontHaveZephyrBadge
 	checkevent EVENT_GOT_TOGEPI_EGG_FROM_ELMS_AIDE
 	iftrue .GiveMiracleSeed
-	writetext Route32CooltrainerMText_AideIsWaiting
+	writetext Route32BlockerText_AideIsWaiting
 	waitbutton
 	closetext
 	end
 
 .GiveMiracleSeed:
-	writetext Route32CooltrainerMText_HaveThisSeed
+	writetext Route32BlockerText_HaveThisSeed
 	promptbutton
 	verbosegiveitem MIRACLE_SEED
 	iffalse .BagFull
@@ -60,32 +60,31 @@ Route32CooltrainerMContinueScene:
 	sjump .GotMiracleSeed
 
 .DontHaveZephyrBadge:
-	writetext Route32CooltrainerMText_VioletGym
+	writetext Route32BlockerText_VioletGym
 	waitbutton
 	closetext
 	end
 
 .GotMiracleSeed:
-	writetext Route32CooltrainerMText_ExperiencesShouldBeUseful
+	writetext Route32BlockerText_ExperiencesShouldBeUseful
 	waitbutton
 .BagFull:
 	closetext
 	end
 
-Route32CooltrainerMStopsYouScene:
-	turnobject ROUTE32_COOLTRAINER_M, LEFT
+Route32BlockerStopsYouScene:
+	turnobject ROUTE32_BIRD_KEEPER1, LEFT
 	turnobject PLAYER, RIGHT
 	opentext
-	writetext Route32CooltrainerMText_WhatsTheHurry
+	writetext Route32BlockerText_WhatsTheHurry
 	waitbutton
 	closetext
-	follow PLAYER, ROUTE32_COOLTRAINER_M
-	applymovement PLAYER, Movement_Route32CooltrainerMPushesYouBackToViolet
+	follow PLAYER, BIRD_KEEPER1
+	applymovement PLAYER, Movement_Route32BlockerPushesYouBackToViolet
 	stopfollow
 	turnobject PLAYER, DOWN
-	scall Route32CooltrainerMContinueScene
-	applymovement ROUTE32_COOLTRAINER_M, Movement_Route32CooltrainerMReset1
-	applymovement ROUTE32_COOLTRAINER_M, Movement_Route32CooltrainerMReset2
+	scall Route32BlockerContinueScene
+	applymovement BIRD_KEEPER1, Movement_Route32BlockerReset
 	end
 
 Route32RoarTMGuyScript:
@@ -430,24 +429,21 @@ Route32HiddenSuperPotion:
 Route32HiddenDuskBall:
 	hiddenitem DUSK_BALL, EVENT_ROUTE_32_HIDDEN_DUSK_BALL
 
-Movement_Route32CooltrainerMPushesYouBackToViolet:
+Movement_Route32BlockerPushesYouBackToViolet:
 	step UP
 	step UP
 	step_end
 
-Movement_Route32CooltrainerMReset1:
+Movement_Route32BlockerReset:
 	step DOWN
-	step_end
-
-Movement_Route32CooltrainerMReset2:
 	step RIGHT
 	step_end
 
-Route32CooltrainerMText_WhatsTheHurry:
+Route32BlockerText_WhatsTheHurry:
 	text "Whoa, whoa, whoa!"
 	done
 
-Route32CooltrainerMText_AideIsWaiting:
+Route32BlockerText_AideIsWaiting:
 	text "<PLAYER>, right?"
 	line "Some guy wearing"
 
@@ -462,7 +458,7 @@ Route32CooltrainerMText_AideIsWaiting:
 	cont "#MON CENTER."
 	done
 
-Route32CooltrainerMText_VioletGym:
+Route32BlockerText_VioletGym:
 	text "Sorry, kid, but"
 	line "FALKNER paid me"
 
@@ -477,7 +473,7 @@ Route32CooltrainerMText_VioletGym:
 	cont "challengers…"
 	done
 
-Route32CooltrainerMText_HaveThisSeed:
+Route32BlockerText_HaveThisSeed:
 	text "Hey, kid. Sorry"
 	line "about blocking the"
 	cont "path."
@@ -491,7 +487,7 @@ Route32CooltrainerMText_HaveThisSeed:
 	cont "type moves."
 	done
 
-Route32CooltrainerMText_ExperiencesShouldBeUseful:
+Route32BlockerText_ExperiencesShouldBeUseful:
 	text "Your experiences"
 	line "in VIOLET CITY"
 
@@ -793,8 +789,8 @@ Route32_MapEvents:
 	object_event  4, 63, SPRITE_YOUNGSTER, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerYoungsterGordon, -1
 	object_event  3, 45, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 3, TrainerCamperRoland, -1
 	object_event 10, 30, SPRITE_LASS, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 1, TrainerPicnickerLiz1, -1
-	object_event 19,  8, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, Route32CooltrainerMScript, -1
-	object_event 11, 82, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerBirdKeeperPeter, -1
+	object_event 19,  8, SPRITE_BIRD_KEEPER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, Route32BlockerScript, -1
+	object_event 11, 82, SPRITE_BIRD_KEEPER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerBirdKeeperPeter, -1
 	object_event  7, 70, SPRITE_PHARMACIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, SlowpokeTailSalesmanScript, EVENT_SLOWPOKE_WELL_ROCKETS
 	object_event 15, 13, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route32RoarTMGuyScript, -1
 	object_event  3, 16, SPRITE_TWIN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, FriedaScript, EVENT_ROUTE_32_FRIEDA_OF_FRIDAY
