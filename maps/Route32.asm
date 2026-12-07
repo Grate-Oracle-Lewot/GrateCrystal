@@ -79,12 +79,12 @@ Route32BlockerStopsYouScene:
 	writetext Route32BlockerText_WhatsTheHurry
 	waitbutton
 	closetext
-	follow PLAYER, BIRD_KEEPER1
+	follow PLAYER, ROUTE32_BIRD_KEEPER1
 	applymovement PLAYER, Movement_Route32BlockerPushesYouBackToViolet
 	stopfollow
 	turnobject PLAYER, DOWN
 	scall Route32BlockerContinueScene
-	applymovement BIRD_KEEPER1, Movement_Route32BlockerReset
+	applymovement ROUTE32_BIRD_KEEPER1, Movement_Route32BlockerReset
 	end
 
 Route32RoarTMGuyScript:
@@ -768,7 +768,7 @@ Route32_MapEvents:
 	warp_event  6, 79, UNION_CAVE_1F, 4
 
 	def_coord_events
-	coord_event 18,  8, SCENE_DEFAULT, Route32CooltrainerMStopsYouScene
+	coord_event 18,  8, SCENE_DEFAULT, Route32BlockerStopsYouScene
 	coord_event  7, 71, SCENE_ROUTE32_OFFER_SLOWPOKETAIL, Route32WannaBuyASlowpokeTailScript
 
 	def_bg_events
