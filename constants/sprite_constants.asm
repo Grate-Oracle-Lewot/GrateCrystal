@@ -113,20 +113,21 @@
 	const SPRITE_LOTUS_LADY            ; 6d
 	const SPRITE_YELLOW_PIKACHU        ; 6e
 	const SPRITE_EUSINE                ; 6f
-	const SPRITE_BIRD_KEEPER           ; 70
-	const SPRITE_SITTING_BIRD          ; 71
-	const SPRITE_MONSTER_BACK          ; 72
-	const SPRITE_CLEFAIRY_DOLL         ; 73
-	const SPRITE_JIGGLYPUFF_DOLL       ; 74
-	const SPRITE_SHELLDER_DOLL         ; 75
-	const SPRITE_TENTACOOL_DOLL        ; 76
-	const SPRITE_BULBASAUR_DOLL        ; 77
-	const SPRITE_SQUIRTLE_DOLL         ; 78
-	const SPRITE_DIGLETT_DOLL          ; 79
-	const SPRITE_ODDISH_DOLL           ; 7a
-	const SPRITE_GRIMER_DOLL           ; 7b
-	const SPRITE_GEODUDE_DOLL          ; 7c
-	const SPRITE_MACHOP_DOLL           ; 7d
+	const SPRITE_PRESIDENT             ; 70
+	const SPRITE_BIRD_KEEPER           ; 71
+	const SPRITE_SITTING_BIRD          ; 72
+	const SPRITE_MONSTER_BACK          ; 73
+	const SPRITE_CLEFAIRY_DOLL         ; 74
+	const SPRITE_JIGGLYPUFF_DOLL       ; 75
+	const SPRITE_SHELLDER_DOLL         ; 76
+	const SPRITE_TENTACOOL_DOLL        ; 77
+	const SPRITE_BULBASAUR_DOLL        ; 78
+	const SPRITE_SQUIRTLE_DOLL         ; 79
+	const SPRITE_DIGLETT_DOLL          ; 7a
+	const SPRITE_ODDISH_DOLL           ; 7b
+	const SPRITE_GRIMER_DOLL           ; 7c
+	const SPRITE_GEODUDE_DOLL          ; 7d
+	const SPRITE_MACHOP_DOLL           ; 7e
 NUM_OVERWORLD_SPRITES EQU const_value - 1
 
 ; SpriteMons indexes (see data/sprites/sprite_mons.asm)
