@@ -83,6 +83,7 @@ SaffronOuterGroupSprites:
 	db SPRITE_GYM_GUIDE
 	db SPRITE_MISTY
 	; max 9 of 9 walking sprites
+	db SPRITE_BIRD_KEEPER
 	db SPRITE_PERCY
 	db SPRITE_JESSIE_DISGUISE
 	db SPRITE_JAMES_DISGUISE
@@ -109,6 +110,7 @@ FuchsiaGroupSprites:
 	db SPRITE_BUGSY
 	; 9 of max 9 walking sprites
 	db SPRITE_FISHER
+	db SPRITE_BIRD_KEEPER
 	db SPRITE_BIG_SNORLAX
 	db SPRITE_MACHOP
 	db SPRITE_FRUIT_TREE
@@ -150,7 +152,7 @@ CeladonGroupSprites:
 	db SPRITE_OFFICER
 	db SPRITE_GRANNY
 	db SPRITE_CHRIS_BIKE
-	; 8 of max 9 walking sprites
+	; 9 of max 9 walking sprites
 	db SPRITE_POLIWAG
 	db SPRITE_FRUIT_TREE
 	db SPRITE_POKE_BALL
@@ -189,6 +191,7 @@ CherrygroveGroupSprites:
 	db SPRITE_FISHING_GURU
 	db SPRITE_LASS
 	; max 9 of 9 walking sprites
+	db SPRITE_BIRD_KEEPER
 	db SPRITE_FRUIT_TREE
 	db SPRITE_MONSTER
 	db SPRITE_MONSTER_BACK
@@ -275,7 +278,7 @@ CianwoodGroupSprites:
 	db SPRITE_POKEFAN_F
 	db SPRITE_TEACHER
 	; 9 of max 9 walking sprites
-	db SPRITE_YOUNGSTER
+	db SPRITE_BIRD_KEEPER
 	db SPRITE_BUG_CATCHER
 	db SPRITE_SUPER_NERD
 	db SPRITE_TAUROS
@@ -288,7 +291,7 @@ CianwoodGroupSprites:
 MahoganyGroupSprites:
 ; Route42, Route44, MahoganyTown
 	db SPRITE_GRAMPS
-	db SPRITE_YOUNGSTER
+	db SPRITE_BIRD_KEEPER
 	db SPRITE_LASS
 	db SPRITE_SUPER_NERD
 	db SPRITE_COOLTRAINER_M
