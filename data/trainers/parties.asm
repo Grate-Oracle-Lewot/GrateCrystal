@@ -3660,8 +3660,8 @@ BirdKeeperGroup:
 
 	; BIRD_KEEPER (10)
 	db "BRYAN@", TRAINERTYPE_NORMAL
-	db 15, PIDGEY
-	db 17, PIDGEOTTO
+	db 17, PIDGEY
+	db 15, DODUO
 	db -1 ; end
 
 	; BIRD_KEEPER (11)
