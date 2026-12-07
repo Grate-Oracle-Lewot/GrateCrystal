@@ -4,7 +4,7 @@
 	const VERMILIONCITY_MACHOP
 	const VERMILIONCITY_SUPER_NERD
 	const VERMILIONCITY_BIG_SNORLAX
-	const VERMILIONCITY_POKEFAN_M
+	const VERMILIONCITY_BIRD_KEEPER
 
 VermilionCity_MapScripts:
 	def_scene_scripts
@@ -114,7 +114,7 @@ endc
 VermilionGymBadgeGuy:
 	faceplayer
 	opentext
-	checkevent EVENT_GOT_HP_UP_FROM_VERMILION_GUY
+	checkevent EVENT_GOT_SURF_PIKA_DOLL_FROM_VERMILION_GUY
 	iftrue .AlreadyGotItem
 	readvar VAR_BADGES
 	ifgreater NUM_BADGES - 1, .AllBadges
@@ -138,7 +138,7 @@ VermilionGymBadgeGuy:
 	waitsfx
 	writetext VermilionCityBadgeGuyDecorationText
 	promptbutton
-	setevent EVENT_GOT_HP_UP_FROM_VERMILION_GUY
+	setevent EVENT_GOT_SURF_PIKA_DOLL_FROM_VERMILION_GUY
 .AlreadyGotItem:
 	writetext VermilionCityBadgeGuyBattleEdgeText
 	sjump VermilionCity_EndText
@@ -454,4 +454,4 @@ VermilionCity_MapEvents:
 	object_event 26,  7, SPRITE_MACHOP, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_SILVER, OBJECTTYPE_SCRIPT, 0, VermilionMachop, -1
 	object_event 14, 16, SPRITE_SUPER_NERD, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, VermilionCitySuperNerdScript, -1
 	object_event 34,  8, SPRITE_BIG_SNORLAX, SPRITEMOVEDATA_BIGDOLLSYM, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, VermilionSnorlax, EVENT_VERMILION_CITY_SNORLAX
-	object_event 31, 12, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, VermilionGymBadgeGuy, -1
+	object_event 31, 12, SPRITE_BIRD_KEEPER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, VermilionGymBadgeGuy, -1
