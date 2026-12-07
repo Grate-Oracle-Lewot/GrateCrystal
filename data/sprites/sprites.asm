@@ -118,6 +118,7 @@ OverworldSprites:
 	overworld_sprite LotusLadySpriteGFX, 12, STANDING_SPRITE, PAL_OW_BROWN
 	overworld_sprite YellowPikachuSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BROWN
 	overworld_sprite EusineSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
+	overworld_sprite PresidentSpriteGFX, 12, STANDING_SPRITE, PAL_OW_BLUE
 	overworld_sprite BirdKeeperSpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
 	overworld_sprite SittingBirdSpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
 	overworld_sprite MonsterBackSpriteGFX, 4, STILL_SPRITE, PAL_OW_BLUE
