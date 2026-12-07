@@ -98,10 +98,8 @@ GoldTrophySpriteGFX::          INCBIN "gfx/sprites/gold_trophy.2bpp"
 SilverTrophySpriteGFX::        INCBIN "gfx/sprites/silver_trophy.2bpp"
 KrisSpriteGFX::                INCBIN "gfx/sprites/kris.2bpp"
 KrisBikeSpriteGFX::            INCBIN "gfx/sprites/kris_bike.2bpp"
-SuicuneSpriteGFX::             INCBIN "gfx/sprites/suicune.2bpp"
-EnteiSpriteGFX::               INCBIN "gfx/sprites/entei.2bpp"
-RaikouSpriteGFX::              INCBIN "gfx/sprites/raikou.2bpp"
 KantoClerkSpriteGFX::          INCBIN "gfx/sprites/kanto_clerk.2bpp"
+BirdKeeperSpriteGFX::          INCBIN "gx/sprites/bird_keeper.2bpp"
 
 
 SECTION "Sprites 3", ROMX
