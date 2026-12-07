@@ -5778,7 +5778,7 @@ SwimmerMGroup:
 
 	; SWIMMERM (2)
 	db "RANDALL@", TRAINERTYPE_NORMAL
-	db 27, SHELLDER
+	db 27, SEEL
 	db 27, WARTORTLE
 	db 27, KRABBY
 	db -1 ; end
