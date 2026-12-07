@@ -1,5 +1,5 @@
 	object_const_def
-	const CIANWOODCITY_YOUNGSTER
+	const CIANWOODCITY_BIRD_KEEPER
 	const CIANWOODCITY_POKEFAN_M
 	const CIANWOODCITY_LASS
 	const CIANWOODCITY_POKEFAN_F
@@ -107,8 +107,8 @@ CianwoodCityChucksWife:
 	closetext
 	end
 
-CianwoodCityYoungster:
-	jumptextfaceplayer CianwoodCityYoungsterText
+CianwoodCityBirdKeeper:
+	jumptextfaceplayer CianwoodCityBirdKeeperText
 
 CianwoodCityPokefanM:
 	jumptextfaceplayer CianwoodCityPokefanMText
@@ -305,7 +305,7 @@ ChucksWifeChubbyText:
 	cont "little chubby."
 	done
 
-CianwoodCityYoungsterText:
+CianwoodCityBirdKeeperText:
 	text "I can see it!"
 	line "MIRAGE ISLAND!"
 
@@ -484,7 +484,7 @@ CianwoodCity_MapEvents:
 	bg_event 18, 15, BGEVENT_ITEM, CianwoodCityHiddenXEvade
 
 	def_object_events
-	object_event 21, 36, SPRITE_YOUNGSTER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, CianwoodCityYoungster, -1
+	object_event 21, 36, SPRITE_BIRD_KEEPER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, CianwoodCityBirdKeeper, -1
 	object_event 16, 33, SPRITE_POKEFAN_M, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, CianwoodCityPokefanM, -1
 	object_event 14, 42, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 2, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, CianwoodCityLass, -1
 	object_event 10, 46, SPRITE_POKEFAN_F, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, CianwoodCityChucksWife, -1
