@@ -284,6 +284,7 @@ DoduoEggMoves:
 	db FLAIL
 	db THRASH
 	db LOW_KICK
+	db TWINEEDLE
 	db EGG_BOMB
 	db SOFTBOILED
 	db -1 ; end
