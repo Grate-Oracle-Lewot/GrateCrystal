@@ -99,36 +99,34 @@
 	const SPRITE_SILVER_TROPHY         ; 5f
 	const SPRITE_KRIS                  ; 60
 	const SPRITE_KRIS_BIKE             ; 61
-	const SPRITE_SUICUNE               ; 62
-	const SPRITE_ENTEI                 ; 63
-	const SPRITE_RAIKOU                ; 64
-	const SPRITE_CHRIS_RUN             ; 65
-	const SPRITE_KRIS_RUN              ; 66
-	const SPRITE_KAREN                 ; 67
-	const SPRITE_KOGA                  ; 68
-	const SPRITE_JESSIE                ; 69
-	const SPRITE_JAMES                 ; 6a
-	const SPRITE_GIOVANNI              ; 6b
-	const SPRITE_OFFICER_JENNY         ; 6c
-	const SPRITE_GLITCH                ; 6d
-	const SPRITE_COOK                  ; 6e
-	const SPRITE_SITTING_BIRD          ; 6f
-	const SPRITE_MONSTER_BACK          ; 70
-	const SPRITE_CLEFAIRY_DOLL         ; 71
-	const SPRITE_JIGGLYPUFF_DOLL       ; 72
-	const SPRITE_SHELLDER_DOLL         ; 73
-	const SPRITE_TENTACOOL_DOLL        ; 74
-	const SPRITE_BULBASAUR_DOLL        ; 75
-	const SPRITE_SQUIRTLE_DOLL         ; 76
-	const SPRITE_DIGLETT_DOLL          ; 77
-	const SPRITE_ODDISH_DOLL           ; 78
-	const SPRITE_GRIMER_DOLL           ; 79
-	const SPRITE_GEODUDE_DOLL          ; 7a
-	const SPRITE_MACHOP_DOLL           ; 7b
-	const SPRITE_MARY                  ; 7c
-	const SPRITE_LOTUS_LADY            ; 7d
-	const SPRITE_YELLOW_PIKACHU        ; 7e
-	const SPRITE_EUSINE                ; 7f
+	const SPRITE_CHRIS_RUN             ; 62
+	const SPRITE_KRIS_RUN              ; 63
+	const SPRITE_KAREN                 ; 64
+	const SPRITE_KOGA                  ; 65
+	const SPRITE_JESSIE                ; 66
+	const SPRITE_JAMES                 ; 67
+	const SPRITE_GIOVANNI              ; 68
+	const SPRITE_OFFICER_JENNY         ; 69
+	const SPRITE_GLITCH                ; 6a
+	const SPRITE_COOK                  ; 6b
+	const SPRITE_MARY                  ; 6c
+	const SPRITE_LOTUS_LADY            ; 6d
+	const SPRITE_YELLOW_PIKACHU        ; 6e
+	const SPRITE_EUSINE                ; 6f
+	const SPRITE_BIRD_KEEPER           ; 70
+	const SPRITE_SITTING_BIRD          ; 71
+	const SPRITE_MONSTER_BACK          ; 72
+	const SPRITE_CLEFAIRY_DOLL         ; 73
+	const SPRITE_JIGGLYPUFF_DOLL       ; 74
+	const SPRITE_SHELLDER_DOLL         ; 75
+	const SPRITE_TENTACOOL_DOLL        ; 76
+	const SPRITE_BULBASAUR_DOLL        ; 77
+	const SPRITE_SQUIRTLE_DOLL         ; 78
+	const SPRITE_DIGLETT_DOLL          ; 79
+	const SPRITE_ODDISH_DOLL           ; 7a
+	const SPRITE_GRIMER_DOLL           ; 7b
+	const SPRITE_GEODUDE_DOLL          ; 7c
+	const SPRITE_MACHOP_DOLL           ; 7d
 NUM_OVERWORLD_SPRITES EQU const_value - 1
 
 ; SpriteMons indexes (see data/sprites/sprite_mons.asm)
@@ -171,6 +169,9 @@ SPRITE_POKEMON EQU const_value
 	const SPRITE_DRAGONITE  ; a2
 	const SPRITE_ABRA       ; a3
 	const SPRITE_SLOWPOKE   ; a4
+	const SPRITE_RAIKOU     ; a5
+	const SPRITE_ENTEI      ; a6
+	const SPRITE_SUICUNE    ; a7
 NUM_POKEMON_SPRITES EQU const_value - SPRITE_POKEMON
 
 ; special GetMonSprite values (see engine/overworld/overworld.asm)
