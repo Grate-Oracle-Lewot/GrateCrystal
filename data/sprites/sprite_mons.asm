@@ -38,4 +38,7 @@ SpriteMons:
 	db DRAGONITE
 	db ABRA
 	db SLOWPOKE
+	db RAIKOU
+	db ENTEI
+	db SUICUNE
 	assert_table_length NUM_POKEMON_SPRITES
