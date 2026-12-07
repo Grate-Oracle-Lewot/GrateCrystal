@@ -1,5 +1,5 @@
 	object_const_def
-	const BATTLETOWEROUTSIDE_YOUNGSTER
+	const BATTLETOWEROUTSIDE_BIRD_KEEPER
 	const BATTLETOWEROUTSIDE_BEAUTY
 	const BATTLETOWEROUTSIDE_SAILOR
 	const BATTLETOWEROUTSIDE_LASS
@@ -15,8 +15,8 @@ BattleTowerOutside_MapScripts:
 	setflag ENGINE_FLYPOINT_BATTLE_TOWER
 	endcallback
 
-BattleTowerOutsideYoungsterScript:
-	jumptextfaceplayer BattleTowerOutsideYoungsterText
+BattleTowerOutsideBirdKeeperScript:
+	jumptextfaceplayer BattleTowerOutsideBirdKeeperText
 
 BattleTowerOutsideBeautyScript:
 	jumptextfaceplayer BattleTowerOutsideBeautyText
@@ -30,7 +30,7 @@ BattleTowerOutsideSign:
 BattleTowerOutsideTMSubstitute:
 	itemball TM_SUBSTITUTE, 5
 
-BattleTowerOutsideYoungsterText:
+BattleTowerOutsideBirdKeeperText:
 	text "Wow, the BATTLE"
 	line "TOWER is huge! My"
 
@@ -80,8 +80,8 @@ BattleTowerOutside_MapEvents:
 	bg_event 10, 10, BGEVENT_READ, BattleTowerOutsideSign
 
 	def_object_events
-	object_event  6, 12, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, BattleTowerOutsideYoungsterScript, -1
+	object_event  6, 12, SPRITE_BIRD_KEEPER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, BattleTowerOutsideBirdKeeperScript, -1
 	object_event 13, 11, SPRITE_BEAUTY, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, BattleTowerOutsideBeautyScript, -1
-	object_event 12, 18, SPRITE_SAILOR, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, BattleTowerOutsideSailorScript, -1
+	object_event 12, 18, SPRITE_SAILOR, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, BattleTowerOutsideSailorScript, -1
 	object_event 12, 24, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, ObjectEvent, -1
 	object_event 17,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_ITEMBALL, 0, BattleTowerOutsideTMSubstitute, EVENT_BATTLE_TOWER_OUTSIDE_TM_SUBSTITUTE
