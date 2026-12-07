@@ -1,6 +1,6 @@
 	object_const_def
 	const OLIVINECITY_SAILOR1
-	const OLIVINECITY_YOUNGSTER
+	const OLIVINECITY_BIRD_KEEPER
 	const OLIVINECITY_SAILOR2
 	const OLIVINECITY_SILVER
 	const OLIVINECITY_POKE_BALL
@@ -71,18 +71,18 @@ OlivineCityRivalSceneBottom:
 OlivineCitySailor1Script:
 	jumptextfaceplayer OlivineCitySailor1Text
 
-OlivineCityYoungsterScript:
+OlivineCityBirdKeeperScript:
 	faceplayer
 	opentext
 	random 2
 	ifequal 0, .FiftyFifty
-	writetext OlivineCityYoungsterPokegearText
+	writetext OlivineCityBirdKeeperPokegearText
 	waitbutton
 	closetext
 	end
 
 .FiftyFifty:
-	writetext OlivineCityYoungsterPokedexText
+	writetext OlivineCityBirdKeeperPokedexText
 	waitbutton
 	closetext
 	end
@@ -208,14 +208,14 @@ OlivineCitySailor1Text:
 	line "ship can sail."
 	done
 
-OlivineCityYoungsterPokegearText:
+OlivineCityBirdKeeperPokegearText:
 	text "That thing you"
 	line "have--it's a #-"
 	cont "GEAR, right? Wow,"
 	cont "that's cool."
 	done
 
-OlivineCityYoungsterPokedexText:
+OlivineCityBirdKeeperPokedexText:
 	text "Wow, you have a"
 	line "#DEX!"
 
@@ -294,7 +294,7 @@ OlivineCity_MapEvents:
 
 	def_object_events
 	object_event 26, 27, SPRITE_SAILOR, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 1, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, OlivineCitySailor1Script, -1
-	object_event 20, 13, SPRITE_YOUNGSTER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, OlivineCityYoungsterScript, -1
+	object_event 20, 13, SPRITE_BIRD_KEEPER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, OlivineCityBirdKeeperScript, -1
 	object_event 17, 21, SPRITE_SAILOR, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, OlivineCitySailor2Script, -1
 	object_event 10, 11, SPRITE_OLIVINE_CIANWOOD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_RIVAL_OLIVINE_CITY
 	object_event 37, 28, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, OlivineCityPearl, EVENT_OLIVINE_CITY_PEARL
