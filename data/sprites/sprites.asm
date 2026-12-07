@@ -104,9 +104,6 @@ OverworldSprites:
 	overworld_sprite SilverTrophySpriteGFX, 4, STILL_SPRITE, PAL_OW_SILVER
 	overworld_sprite KrisSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
 	overworld_sprite KrisBikeSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
-	overworld_sprite SuicuneSpriteGFX, 4, STILL_SPRITE, PAL_OW_BLUE
-	overworld_sprite EnteiSpriteGFX, 4, STILL_SPRITE, PAL_OW_RED
-	overworld_sprite RaikouSpriteGFX, 4, STILL_SPRITE, PAL_OW_BROWN
 	overworld_sprite ChrisRunSpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
 	overworld_sprite KrisRunSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
 	overworld_sprite KarenSpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
@@ -117,6 +114,11 @@ OverworldSprites:
 	overworld_sprite OfficerJennySpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
 	overworld_sprite GlitchSpriteGFX, 12, STANDING_SPRITE, PAL_OW_SILVER
 	overworld_sprite CookSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BROWN
+	overworld_sprite MarySpriteGFX, 12, WALKING_SPRITE, PAL_OW_PINK
+	overworld_sprite LotusLadySpriteGFX, 12, STANDING_SPRITE, PAL_OW_BROWN
+	overworld_sprite YellowPikachuSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BROWN
+	overworld_sprite EusineSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
+	overworld_sprite BirdKeeperSpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
 	overworld_sprite SittingBirdSpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
 	overworld_sprite MonsterBackSpriteGFX, 4, STILL_SPRITE, PAL_OW_BLUE
 	overworld_sprite ClefairyDollSpriteGFX, 4, STILL_SPRITE, PAL_OW_PINK
@@ -130,8 +132,4 @@ OverworldSprites:
 	overworld_sprite GrimerDollSpriteGFX, 4, STILL_SPRITE, PAL_OW_BLUE
 	overworld_sprite GeodudeDollSpriteGFX, 4, STILL_SPRITE, PAL_OW_BROWN
 	overworld_sprite MachopDollSpriteGFX, 4, STILL_SPRITE, PAL_OW_SILVER
-	overworld_sprite MarySpriteGFX, 12, WALKING_SPRITE, PAL_OW_PINK
-	overworld_sprite LotusLadySpriteGFX, 12, STANDING_SPRITE, PAL_OW_BROWN
-	overworld_sprite YellowPikachuSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BROWN
-	overworld_sprite EusineSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
 	assert_table_length NUM_OVERWORLD_SPRITES
