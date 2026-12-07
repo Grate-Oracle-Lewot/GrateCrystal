@@ -70,7 +70,7 @@
 	const SPRITE_RECEPTIONIST          ; 42
 	const SPRITE_OFFICER               ; 43
 	const SPRITE_CAL                   ; 44
-	const SPRITE_SLOWPOKE              ; 45
+	const SPRITE_OLD_GYM_GUIDE         ; 45
 	const SPRITE_CAPTAIN               ; 46
 	const SPRITE_BIG_LAPRAS            ; 47
 	const SPRITE_GYM_GUIDE             ; 48
@@ -170,6 +170,7 @@ SPRITE_POKEMON EQU const_value
 	const SPRITE_FISH       ; a1
 	const SPRITE_DRAGONITE  ; a2
 	const SPRITE_ABRA       ; a3
+	const SPRITE_SLOWPOKE   ; a4
 NUM_POKEMON_SPRITES EQU const_value - SPRITE_POKEMON
 
 ; special GetMonSprite values (see engine/overworld/overworld.asm)
