@@ -2244,18 +2244,18 @@ BattleAnim_FuryAttack:
 	anim_2gfx ANIM_GFX_HORN, ANIM_GFX_HIT
 	anim_sound 0, 1, SFX_BITE
 .loop
-	anim_obj ANIM_OBJ_HORN, 72, 72, $2
+	anim_obj ANIM_OBJ_HORN, 60, 64, $2
 	anim_wait 7
-	anim_obj ANIM_OBJ_HIT, 128, 40, $0
-	anim_wait 2
-	anim_obj ANIM_OBJ_HORN, 80, 88, $2
+	anim_obj ANIM_OBJ_HIT_SMALL, 120, 40, $0
+	anim_wait 1
+	anim_obj ANIM_OBJ_HORN, 92, 96, $2
 	anim_wait 7
-	anim_obj ANIM_OBJ_HIT, 136, 56, $0
-	anim_wait 2
+	anim_obj ANIM_OBJ_HIT_SMALL, 152, 72, $0
+	anim_wait 1
 	anim_obj ANIM_OBJ_HORN, 76, 80, $2
 	anim_wait 7
-	anim_obj ANIM_OBJ_HIT, 132, 48, $0
-	anim_wait 2
+	anim_obj ANIM_OBJ_HIT_SMALL, 136, 56, $0
+	anim_wait 1
 	anim_loop 2, .loop
 	anim_ret
 
