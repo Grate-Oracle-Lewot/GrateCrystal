@@ -1,10 +1,10 @@
 	db "AXOLOTL@" ; species name
 	dw 104, 190 ; height, weight
 
-	db   "It lives in the"
-	next "mud of riverbeds"
-	next "or lakeshores."
+	db   "Its antennae func-"
+	next "tion as both gills"
+	next "and ears. It also"
 
-	page "If it doesn't"
-	next "evolve, it can"
-	next "live forever.@"
+	page "has lungs, so it"
+	next "can breathe any-"
+	next "where but space.@"
