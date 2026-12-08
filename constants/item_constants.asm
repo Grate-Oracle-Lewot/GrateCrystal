@@ -220,7 +220,7 @@ TM01 EQU const_value
 	add_tm ROAR         ; bf
 	add_tm TOXIC        ; c0
 	add_tm BLITZKRIEG   ; c1
-	add_tm SELFDESTRUCT ; c2
+	add_tm SUBSTITUTE   ; c2
 	add_tm PSYCH_UP     ; c3
 	add_tm HIDDEN_POWER ; c4
 	add_tm SUNNY_DAY    ; c5
@@ -255,7 +255,7 @@ TM01 EQU const_value
 	add_tm DEFENSE_CURL ; e2
 	add_tm THUNDERPUNCH ; e3
 	add_tm DREAM_EATER  ; e4
-	add_tm FALSE_SWIPE  ; e5
+	add_tm FAIRY_WIND   ; e5
 	add_tm REST         ; e6
 	add_tm ATTRACT      ; e7
 	add_tm THIEF        ; e8
@@ -263,15 +263,15 @@ TM01 EQU const_value
 	add_tm FIRE_PUNCH   ; ea
 	add_tm FURY_CUTTER  ; eb
 	add_tm NIGHTMARE    ; ec
-	add_tm FAIRY_WIND   ; ed
+	add_tm HAIL         ; ed
 	add_tm MOONBLAST    ; ee
-	add_tm DARK_PULSE   ; ef
-	add_tm HAIL         ; f0
-	add_tm NIGHT_TERROR ; f1
-	add_tm SUBSTITUTE   ; f2
-	add_tm SHADOW_CLAW  ; f3
-	add_tm TELEPORT     ; f4
-	add_tm SCALD        ; f5
+	add_tm TELEPORT     ; ef
+	add_tm FALSE_SWIPE  ; f0
+	add_tm SCALD        ; f1
+	add_tm SHADOW_CLAW  ; f2
+	add_tm SELFDESTRUCT ; f3
+	add_tm DARK_PULSE   ; f4
+	add_tm NIGHT_TERROR ; f5
 	add_tm U_TURN       ; f6
 NUM_TMS EQU __tmhm_value__ - 1
 
