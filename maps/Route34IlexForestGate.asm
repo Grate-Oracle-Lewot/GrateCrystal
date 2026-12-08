@@ -104,10 +104,10 @@ Route34IlexForestGateTeacher_GotSweetScent:
 	line "SCENT."
 
 	para "Use it outside of"
-	line "battle to cause a"
+	line "battle to entice a"
 
-	para "wild #MON to"
-	line "appear."
+	para "wild #MON into"
+	line "a battle."
 
 	para "The #MON will"
 	line "be around the same"
