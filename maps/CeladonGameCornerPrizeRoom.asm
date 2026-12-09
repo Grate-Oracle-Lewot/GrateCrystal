@@ -7,7 +7,7 @@ CELADONGAMECORNERPRIZEROOM_DRAGONITE_COINS  EQU 9999
 
 	object_const_def
 	const CELADONGAMECORNERPRIZEROOM_EKANS
-	const CELADONGAMECORNERPRIZEROOM_PHARMACIST
+	const CELADONGAMECORNERPRIZEROOM_BIRD_KEEPER
 
 CeladonGameCornerPrizeRoom_MapScripts:
 	def_scene_scripts
@@ -23,8 +23,8 @@ CeladonGameCornerPrizeRoomPorygonScript:
 	closetext
 	end
 
-CeladonGameCornerPrizeRoomPharmacistScript:
-	jumptextfaceplayer CeladonGameCornerPrizeRoomPharmacistText
+CeladonGameCornerPrizeRoomBirdKeeperScript:
+	jumptextfaceplayer CeladonGameCornerPrizeRoomBirdKeeperText
 
 CeladonGameCornerPrizeRoomTMVendor:
 	faceplayer
@@ -250,7 +250,7 @@ CeladonGameCornerPrizeRoomPorygonText:
 	line "00110010!"
 	done
 
-CeladonGameCornerPrizeRoomPharmacistText:
+CeladonGameCornerPrizeRoomBirdKeeperText:
 	text "Whew…"
 
 	para "I've got to stay"
@@ -318,4 +318,4 @@ CeladonGameCornerPrizeRoom_MapEvents:
 
 	def_object_events
 	object_event  0,  2, SPRITE_EKANS, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, CeladonGameCornerPrizeRoomPorygonScript, -1
-	object_event  4,  4, SPRITE_PHARMACIST, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 1, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, CeladonGameCornerPrizeRoomPharmacistScript, -1
+	object_event  4,  4, SPRITE_BIRD_KEEPER, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 1, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, CeladonGameCornerPrizeRoomBirdKeeperScript, -1
