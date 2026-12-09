@@ -336,11 +336,11 @@ BirdKeeperBryanAfterBattleText:
 	line "right away."
 
 	para "Try catching them"
-	line "with KURT's FAST"
+	line "with KURT's HASTE"
 	cont "BALL."
 
 	para "Whenever I find a"
-	line "WHT APRICORN, I"
+	line "YLW APRICORN, I"
 	cont "take it to KURT."
 
 	para "He turns it into a"
