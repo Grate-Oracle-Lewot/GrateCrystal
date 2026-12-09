@@ -1,8 +1,8 @@
 	object_const_def
 	const OLIVINEMART_CLERK
 	const OLIVINEMART_BIRD
+	const OLIVINEMART_SAILOR
 	const OLIVINEMART_COOLTRAINER_F
-	const OLIVINEMART_LASS
 
 OlivineMart_MapScripts:
 	def_scene_scripts
@@ -18,13 +18,13 @@ OlivineMartClerkScript:
 OlivineMartDelibirdScript:
 	jumpstd MartDelibirdScript
 
+OlivineMartSailorScript:
+	jumptextfaceplayer OlivineMartSailorText
+
 OlivineMartCooltrainerFScript:
 	jumptextfaceplayer OlivineMartCooltrainerFText
 
-OlivineMartLassScript:
-	jumptextfaceplayer OlivineMartLassText
-
-OlivineMartCooltrainerFText:
+OlivineMartSailorText:
 	text "Do your #MON"
 	line "already know the"
 
@@ -32,7 +32,7 @@ OlivineMartCooltrainerFText:
 	line "people on water?"
 	done
 
-OlivineMartLassText:
+OlivineMartCooltrainerFText:
 	text "My BUTTERFREE came"
 	line "from my boyfriend"
 	cont "overseas."
@@ -59,5 +59,5 @@ OlivineMart_MapEvents:
 	def_object_events
 	object_event  1,  3, SPRITE_CLERK, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, OlivineMartClerkScript, -1
 	object_event  1,  2, SPRITE_BIRD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, OlivineMartDelibirdScript, -1
+	object_event  1,  6, SPRITE_SAILOR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, OlivineMartSailorScript, -1
 	object_event  6,  2, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 2, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, OlivineMartCooltrainerFScript, -1
-	object_event  1,  6, SPRITE_LASS, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, OlivineMartLassScript, -1
