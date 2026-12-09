@@ -1,7 +1,7 @@
 	object_const_def
 	const ROUTE10POKECENTER1F_NURSE
 	const ROUTE10POKECENTER1F_CHANSEY
-	const ROUTE10POKECENTER1F_GENTLEMAN
+	const ROUTE10POKECENTER1F_ENGINEER
 	const ROUTE10POKECENTER1F_GYM_GUIDE
 	const ROUTE10POKECENTER1F_COOLTRAINER_F
 
@@ -21,8 +21,8 @@ Route10Pokecenter1FNurseScript:
 Route10Pokecenter1FChanseyScript:
 	jumpstd PokecenterChanseyScript
 
-Route10Pokecenter1FGentlemanScript:
-	jumptextfaceplayer Route10Pokecenter1FGentlemanText
+Route10Pokecenter1FEngineerScript:
+	jumptextfaceplayer Route10Pokecenter1FEngineerText
 
 Route10Pokecenter1FGymGuideScript:
 	faceplayer
@@ -43,7 +43,7 @@ Route10Pokecenter1FGymGuideScript:
 Route10Pokecenter1FCooltrainerFScript:
 	jumptextfaceplayer Route10Pokecenter1FCooltrainerFText
 
-Route10Pokecenter1FGentlemanText:
+Route10Pokecenter1FEngineerText:
 	text "A #MON CENTER"
 	line "near a cave?"
 
@@ -100,6 +100,6 @@ Route10Pokecenter1F_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_KANTO_NURSE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, Route10Pokecenter1FNurseScript, -1
 	object_event  4,  1, SPRITE_CHANSEY, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, Route10Pokecenter1FChanseyScript, -1
-	object_event  7,  7, SPRITE_GENTLEMAN, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, Route10Pokecenter1FGentlemanScript, -1
+	object_event  7,  7, SPRITE_ENGINEER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, Route10Pokecenter1FEngineerScript, -1
 	object_event  7,  3, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, Route10Pokecenter1FGymGuideScript, -1
 	object_event  1,  3, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, Route10Pokecenter1FCooltrainerFScript, -1
