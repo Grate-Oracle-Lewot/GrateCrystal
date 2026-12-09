@@ -6,5 +6,5 @@
 	next "merged it with a"
 
 	page "kung fu pupil,"
-	next "creating"
-	next "FARFETCH'D.@"
+	next "creating this"
+	next "#MON.@"
