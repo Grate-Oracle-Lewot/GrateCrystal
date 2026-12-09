@@ -14,12 +14,12 @@ GOLDENRODGAMECORNER_SKARMORY_COINS  EQU 3000
 	const GOLDENRODGAMECORNER_RECEPTIONIST2
 	const GOLDENRODGAMECORNER_PHARMACIST1
 	const GOLDENRODGAMECORNER_PHARMACIST2
-	const GOLDENRODGAMECORNER_POKEFAN_M1
+	const GOLDENRODGAMECORNER_BIRD_KEEPER
 	const GOLDENRODGAMECORNER_COOLTRAINER_M
 	const GOLDENRODGAMECORNER_POKEFAN_F
 	const GOLDENRODGAMECORNER_COOLTRAINER_F
 	const GOLDENRODGAMECORNER_GENTLEMAN
-	const GOLDENRODGAMECORNER_POKEFAN_M2
+	const GOLDENRODGAMECORNER_POKEFAN_M
 	const GOLDENRODGAMECORNER_MOVETUTOR
 
 GoldenrodGameCorner_MapScripts:
@@ -373,13 +373,13 @@ GoldenrodGameCornerPharmacistScript:
 	turnobject LAST_TALKED, LEFT
 	end
 
-GoldenrodGameCornerPokefanM1Script:
+GoldenrodGameCornerBirdKeeperScript:
 	faceplayer
 	opentext
-	writetext GoldenrodGameCornerPokefanM1Text
+	writetext GoldenrodGameCornerBirdKeeperText
 	waitbutton
 	closetext
-	turnobject GOLDENRODGAMECORNER_POKEFAN_M1, RIGHT
+	turnobject GOLDENRODGAMECORNER_BIRD_KEEPER, RIGHT
 	end
 
 GoldenrodGameCornerCooltrainerMScript:
@@ -412,8 +412,8 @@ GoldenrodGameCornerGentlemanScript:
 	turnobject GOLDENRODGAMECORNER_GENTLEMAN, RIGHT
 	end
 
-GoldenrodGameCornerPokefanM2Script:
-	jumptextfaceplayer GoldenrodGameCornerPokefanM2Text
+GoldenrodGameCornerPokefanMScript:
+	jumptextfaceplayer GoldenrodGameCornerPokefanMText
 
 GoldenrodGameCornerSlotsMachineScript:
 	random 6
@@ -512,7 +512,7 @@ GoldenrodGameCornerPharmacistText:
 	line "others, I think."
 	done
 
-GoldenrodGameCornerPokefanM1Text:
+GoldenrodGameCornerBirdKeeperText:
 	text "I taught BLIZZARD"
 	line "to my #MON."
 
@@ -563,7 +563,7 @@ GoldenrodGameCornerGentlemanText:
 	cont "others."
 	done
 
-GoldenrodGameCornerPokefanM2Text:
+GoldenrodGameCornerPokefanMText:
 	text "I couldn't win at"
 	line "the slots, and I"
 
@@ -634,10 +634,10 @@ GoldenrodGameCorner_MapEvents:
 	object_event 18,  2, SPRITE_RECEPTIONIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GoldenrodGameCornerPrizeMonVendorScript, -1
 	object_event  8,  7, SPRITE_PHARMACIST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, DAY, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GoldenrodGameCornerPharmacistScript, -1
 	object_event  8,  7, SPRITE_PHARMACIST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, NITE, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GoldenrodGameCornerPharmacistScript, -1
-	object_event 11, 10, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GoldenrodGameCornerPokefanM1Script, -1
+	object_event 11, 10, SPRITE_BIRD_KEEPER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GoldenrodGameCornerBirdKeeperScript, -1
 	object_event 14,  8, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GoldenrodGameCornerCooltrainerMScript, -1
 	object_event 17,  6, SPRITE_POKEFAN_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GoldenrodGameCornerPokefanFScript, -1
 	object_event 10,  3, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_WANDER, 2, 1, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GoldenrodGameCornerCooltrainerFScript, -1
 	object_event  5, 10, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GoldenrodGameCornerGentlemanScript, -1
-	object_event  2,  9, SPRITE_POKEFAN_M, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GoldenrodGameCornerPokefanM2Script, -1
+	object_event  2,  9, SPRITE_POKEFAN_M, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GoldenrodGameCornerPokefanMScript, -1
 	object_event 17, 10, SPRITE_BILLS_DAD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, MoveTutorInsideScript, EVENT_GOLDENROD_GAME_CORNER_MOVE_TUTOR
