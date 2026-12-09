@@ -521,6 +521,7 @@ ClefairyEvosAttacks:
 	db 19, MINIMIZE
 	db 22, LIGHT_SCREEN
 	db 26, METRONOME
+	db 31, NIGHT_SHADE
 	db 38, RECOVER
 	db 44, DAZZLY_GLEAM
 	db 53, MOONBLAST
@@ -2619,7 +2620,8 @@ LanturnEvosAttacks:
 ;	db 17, MINIMIZE
 ;	db 21, LIGHT_SCREEN
 ;	db 24, METRONOME
-;	db 30, RECOVER
+;	db 29, NIGHT_SHADE
+;	db 32, RECOVER
 ;	db 37, DAZZLY_GLEAM
 ;	db 42, MOONBLAST
 ;	db 0 ; no more level-up moves
