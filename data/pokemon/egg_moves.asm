@@ -625,10 +625,9 @@ FlogistanEggMoves:
 
 CleffaEggMoves:
 	db CONVERSION
-	db NIGHT_SHADE
+	db BELLY_DRUM
 	db POWER_GEM
 	db AMNESIA
-	db BELLY_DRUM
 	db MIST
 	db PRESENT
 	db -1 ; end
