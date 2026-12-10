@@ -67,7 +67,7 @@ GoldenrodDeptStore5FReceptionistScript:
 	opentext
 	writetext GoldenrodDeptStore5FReceptionistItLooksEvilHowAboutThisTMText
 	promptbutton
-	verbosegiveitem TM_POISON_JAB, 5
+	verbosegiveitem TM_SELFDESTRUCT, 5
 	iffalse .Done
 	setflag ENGINE_GOLDENROD_DEPT_STORE_TM27_RETURN
 	closetext
