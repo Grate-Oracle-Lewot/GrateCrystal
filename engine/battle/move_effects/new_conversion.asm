@@ -1,6 +1,6 @@
 BattleCommand_Conversion:
 ; Combines Conversion and Conversion2. The idea is to result in type 1 STAB and type 2 resistance. How they combine is not really considered.
-; CURSE_TYPE is excluded from Conversion1. CURSE_TYPE and BIRD are searched by Conversion2 but have no resistances, so should never be selected.
+; QUESTION_TYPE is excluded from Conversion1. QUESTION_TYPE and BIRD are searched by Conversion2 but have no resistances, so should never be selected.
 
 ; Conversion1, changes both types. Second type may then be changed again by Conversion2.
 ; Only plays move animation if conversion is successeful. Works in typeless battles, since STAB still exists.
@@ -50,7 +50,7 @@ BattleCommand_Conversion:
 	ld a, [hl]
 	cp -1
 	jp z, .Fail1
-	cp CURSE_TYPE
+	cp QUESTION_TYPE
 	jr z, .next
 	ld a, [de]
 	cp [hl]
@@ -74,7 +74,7 @@ BattleCommand_Conversion:
 	ld a, [hl]
 	cp -1
 	jr z, .loop3
-	cp CURSE_TYPE
+	cp QUESTION_TYPE
 	jr z, .loop3
 	ld a, [de]
 	cp [hl]
