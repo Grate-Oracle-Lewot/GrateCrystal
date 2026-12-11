@@ -528,7 +528,7 @@ EVO_place_Mon_Types:
 
 	call EVO_CheckSeenMon
 	jr nz, .seen_done_1
-	ld c, CURSE_TYPE_PALETTE
+	ld c, QUESTION_TYPE_PALETTE
 	jr .skip_to_unk_1
 .seen_done_1
 
@@ -547,7 +547,7 @@ EVO_place_Mon_Types:
 	jr nz, .seen_done_2
 	pop bc
 	pop de
-	ld c, CURSE_TYPE_PALETTE
+	ld c, QUESTION_TYPE_PALETTE
 	jr .skip_to_unk_2
 .seen_done_2
 	pop bc
@@ -566,7 +566,7 @@ EVO_place_Mon_Types:
 	call EVO_CheckSeenMon
 	jr nz, .seen_done_3
 	pop af ; unload stack
-	ld a, CURSE_TYPE_PALETTE
+	ld a, QUESTION_TYPE_PALETTE
 	jr .done_3
 .seen_done_3
 	pop af
@@ -610,7 +610,7 @@ EVO_place_Mon_Types:
 	call EVO_CheckSeenMon
 	jr nz, .seen_done_4
 	pop af
-	ld a, CURSE_TYPE_PALETTE
+	ld a, QUESTION_TYPE_PALETTE
 	jr .skip_to_unk_4
 .seen_done_4
 	pop af
