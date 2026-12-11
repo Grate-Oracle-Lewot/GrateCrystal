@@ -34,15 +34,15 @@ GetHiddenPowerType::
 GetMonTypeIndex::
 	; type in a
 	and TYPE_MASK
-	cp CURSE_TYPE
-	jr z, .handle_curse
+	cp QUESTION_TYPE
+	jr z, .handle_question
 	cp UNUSED_TYPES
 	jr c, .done
 	sub UNUSED_TYPES_END - UNUSED_TYPES
 	jr .done
 
-.handle_curse:
-	ld a, CURSE_TYPE_PALETTE
+.handle_question:
+	ld a, QUESTION_TYPE_PALETTE
 .done:
 	ld c, a
 	ret
