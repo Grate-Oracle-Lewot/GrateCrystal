@@ -6,7 +6,7 @@
 if DEF(_VANILLA_TYPES)
 	db PSYCHIC_TYPE, PSYCHIC_TYPE ; type
 else
-	db CURSE_TYPE, CURSE_TYPE ; type
+	db QUESTION_TYPE, QUESTION_TYPE ; type
 endc
 	db 42 ; catch rate
 	db 103 ; base exp
