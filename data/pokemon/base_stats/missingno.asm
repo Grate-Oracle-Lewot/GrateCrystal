@@ -3,7 +3,7 @@
 	db  33, 178,  11,  29,  06,  23
 	;   hp  atk  def  spd  sat  sdf
 
-	db CURSE_TYPE, NORMAL ; type
+	db QUESTION_TYPE, NORMAL ; type
 	db 29 ; catch rate
 	db 1 ; base exp
 	db BONE, RARE_CANDY ; items
