@@ -365,7 +365,7 @@ CheckPlayerTypeAdvantage:
 	push bc
 
 	ld a, [wBattleMonType1]
-	cp CURSE_TYPE
+	cp QUESTION_TYPE
 	jr z, .type_two
 
 	ld b, a
@@ -376,7 +376,7 @@ CheckPlayerTypeAdvantage:
 
 .type_two
 	ld a, [wBattleMonType2]
-	cp CURSE_TYPE
+	cp QUESTION_TYPE
 	jr z, AdvantageSetCarry
 
 	ld b, a
@@ -403,7 +403,7 @@ CheckEnemyTypeAdvantage:
 	push bc
 
 	ld a, [wEnemyMonType1]
-	cp CURSE_TYPE
+	cp QUESTION_TYPE
 	jr z, .type_two
 
 	ld b, a
@@ -414,7 +414,7 @@ CheckEnemyTypeAdvantage:
 
 .type_two
 	ld a, [wEnemyMonType2]
-	cp CURSE_TYPE
+	cp QUESTION_TYPE
 	jr z, AdvantageSetCarry
 
 	ld b, a
