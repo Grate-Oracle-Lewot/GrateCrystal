@@ -28,41 +28,41 @@ CategoryIconPals:
 	RGB 21, 21, 14
 
 TypeIconPals:
-; NORMAL      (0)
+; NORMAL         (0)
 	RGB 21, 21, 14
-; FIGHTING    (1)
+; FIGHTING       (1)
 	RGB 25, 05, 02
-; FLYING      (2)
+; FLYING         (2)
 	RGB 22, 17, 30
-; POISON      (3)
+; POISON         (3)
 	RGB 22, 07, 19
-; GROUND      (4)
+; GROUND         (4)
 	RGB 29, 24, 12
-; ROCK        (5)
+; ROCK           (5)
 	RGB 24, 20, 07
-; BUG         (6)
+; BUG            (6)
 	RGB 21, 23, 06
-; GHOST       (7)
+; GHOST          (7)
 	RGB 15, 11, 18
-; STEEL       (8)
+; STEEL          (8)
 	RGB 23, 23, 25
-; FIRE        (9)
+; FIRE           (9)
 	RGB 31, 15, 04
-; WATER      (10)
+; WATER         (10)
 	RGB 11, 18, 30
-; GRASS      (11)
+; GRASS         (11)
 	RGB 11, 25, 11
-; ELECTRIC   (12)
+; ELECTRIC      (12)
 	RGB 31, 24, 06
-; PSYCHIC_T  (13)
+; PSYCHIC_T     (13)
 	RGB 31, 09, 15
-; ICE        (14)
+; ICE           (14)
 	RGB 16, 27, 27
-; DRAGON     (15)
+; DRAGON        (15)
 	RGB 15, 07, 31
-; DARK       (16)
+; DARK          (16)
 	RGB 15, 11, 09
-; FAIRY      (17)
+; FAIRY         (17)
 	RGB 31, 20, 29
-; CURSE_TYPE (18)
+; QUESTION_TYPE (18)
 	RGB 13, 19, 19
