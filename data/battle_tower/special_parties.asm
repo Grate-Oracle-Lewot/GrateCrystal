@@ -2076,32 +2076,6 @@ BattleTowerEusine:
 BattleTowerLi:
 	table_width NICKNAMED_MON_STRUCT_LENGTH, BattleTowerLi
 
-	db VICTREEBEL
-	db SCOPE_LENS
-	db RAZOR_LEAF, POISON_JAB, SCALD, PROTECT
-	dw 0 ; OT ID
-	dt 949930 ; Exp
-	; Stat exp
-	bigdw 65535
-	bigdw 65535
-	bigdw 65535
-	bigdw 65535
-	bigdw 65535
-	dn 10, 9, 10, 10 ; DVs
-	db 32, 24, 24, 16 ; PP
-	db 255 ; Happiness
-	db 0, 0, 0 ; Pokerus, Caught data
-	db 100 ; Level
-	db 0, 0 ; Status
-	bigdw 341 ; HP
-	bigdw 341 ; Max HP
-	bigdw 298 ; Atk
-	bigdw 216 ; Def
-	bigdw 228 ; Spd
-	bigdw 288 ; SAtk
-	bigdw 228 ; SDef
-	db "VICTREEBEL@"
-
 	db BELLOSSOM
 	db LEFTOVERS
 	db LEECH_SEED, GIGA_DRAIN, PROTECT, FLASH
@@ -2153,5 +2127,31 @@ BattleTowerLi:
 	bigdw 260 ; SAtk
 	bigdw 280 ; SDef
 	db "NOCTOWL@@@@"
+
+	db VICTREEBEL
+	db SCOPE_LENS
+	db RAZOR_LEAF, POISON_JAB, SWAGGER, PSYCH_UP
+	dw 0 ; OT ID
+	dt 949930 ; Exp
+	; Stat exp
+	bigdw 65535
+	bigdw 65535
+	bigdw 65535
+	bigdw 65535
+	bigdw 65535
+	dn 10, 9, 10, 10 ; DVs
+	db 32, 24, 24, 16 ; PP
+	db 255 ; Happiness
+	db 0, 0, 0 ; Pokerus, Caught data
+	db 100 ; Level
+	db 0, 0 ; Status
+	bigdw 341 ; HP
+	bigdw 341 ; Max HP
+	bigdw 298 ; Atk
+	bigdw 216 ; Def
+	bigdw 228 ; Spd
+	bigdw 288 ; SAtk
+	bigdw 228 ; SDef
+	db "VICTREEBEL@"
 
 	assert_table_length BATTLETOWER_PARTY_LENGTH
