@@ -217,7 +217,9 @@ Route22HouseJessieScript:
 	reloadmapafterbattle
 	setflag ENGINE_DAILY_MOVE_TUTOR
 	opentext
-	writetext Route22HouseJessieAfterText
+	writetext Route22HouseJessieTMText
+	promptbutton
+	verbosegiveitem TM_THIEF
 	sjump Route22House_EndText
 
 .NoRematch:
@@ -240,7 +242,9 @@ Route22HouseJamesScript:
 	reloadmapafterbattle
 	setflag ENGINE_DAILY_MOVE_TUTOR
 	opentext
-	writetext Route22HouseJamesAfterText
+	writetext Route22HouseJamesTMText
+	promptbutton
+	verbosegiveitem TM_THIEF
 	sjump Route22House_EndText
 
 .NoRematch:
@@ -549,12 +553,30 @@ Route22HouseGiovanniAfterText:
 	para "But one day…"
 	done
 
+Route22HouseJessieJamesBeatenText:
+	text "We're blasting off"
+	line "again!"
+	done
+
+Route22HouseJessieTMText:
+	text "JESSIE: Ugh…"
+
+	para "Take this and"
+	line "leave us alone!"
+	done
+
 Route22HouseJessieAfterText:
 	text "Next time, we'll"
 	line "pummel you and"
 
 	para "take your #MON"
 	line "for the boss!"
+	done
+
+Route22HouseJamesTMText:
+	text "JAMES: What do you"
+	line "want, anyway?"
+	cont "This?"
 	done
 
 Route22HouseJamesAfterText:
@@ -564,11 +586,6 @@ Route22HouseJamesAfterText:
 
 	para "That's not a good"
 	line "thing."
-	done
-
-Route22HouseJessieJamesBeatenText:
-	text "We're blasting off"
-	line "again!"
 	done
 
 Route22HouseAerobonesBeatenText:
