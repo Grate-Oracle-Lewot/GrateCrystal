@@ -1393,7 +1393,7 @@ BattleTowerErika:
 	bigdw 65535
 	bigdw 65535
 	dn 11, 12, 12, 11 ; DVs
-	db 8, 8, 24, 40 ; PP
+	db 8, 8, 24, 32 ; PP
 	db 255 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 100 ; Level
@@ -2088,7 +2088,7 @@ BattleTowerLi:
 	bigdw 65535
 	bigdw 65535
 	dn 10, 9, 10, 10 ; DVs
-	db 40, 24, 24, 16 ; PP
+	db 32, 24, 24, 16 ; PP
 	db 255 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 100 ; Level
