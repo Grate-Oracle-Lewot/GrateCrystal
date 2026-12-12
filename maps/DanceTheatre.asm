@@ -281,8 +281,14 @@ SurfGuySurfExplanationText:
 	text "That's SURF."
 
 	para "It's a move that"
-	line "lets #MON swim"
-	cont "across water."
+	line "lets #MON carry"
+	cont "you across water."
+
+	para "But you'll need"
+	line "ECRUTEAK's GYM"
+
+	para "BADGE to use it"
+	line "outside of battle."
 	done
 
 SurfGuyElegantKimonoGirlsText:
