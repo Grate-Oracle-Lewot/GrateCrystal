@@ -18,8 +18,8 @@ TohjoFallsBoulder:
 TohjoFallsRock:
 	jumpstd SmashRockScript
 
-TohjoFallsMoonStone:
-	itemball MOON_STONE
+TohjoFallsThunderstone:
+	itemball THUNDERSTONE
 
 TohjoFallsHiddenXSpDefend:
 	hiddenitem X_SP_DEFEND, EVENT_TOHJO_FALLS_HIDDEN_X_SP_DEFEND
@@ -42,4 +42,4 @@ TohjoFalls_MapEvents:
 	object_event 35,  3, SPRITE_ROCK, SPRITEMOVEDATA_SMASHABLE_ROCK, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, TohjoFallsRock, -1
 	object_event 15,  3, SPRITE_ROCK, SPRITEMOVEDATA_SMASHABLE_ROCK, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, TohjoFallsRock, -1
 	object_event 18,  5, SPRITE_ROCK, SPRITEMOVEDATA_SMASHABLE_ROCK, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, TohjoFallsRock, -1
-	object_event  2, 24, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TohjoFallsMoonStone, EVENT_TOHJO_FALLS_MOON_STONE
+	object_event  2, 24, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TohjoFallsThunderstone, EVENT_TOHJO_FALLS_THUNDERSTONE
