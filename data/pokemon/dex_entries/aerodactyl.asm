@@ -1,10 +1,10 @@
 	db "TERROR SOAR@" ; species name
 	dw 511, 1300 ; height, weight
 
-	db   "Its rock-hard"
-	next "scales can't be"
-	next "pierced, but its"
+	db   "While it was an"
+	next "apex predator in"
+	next "its time, it had"
 
-	page "blood can be suck-"
-	next "ed from the gaps"
-	next "between them.@"
+	page "no natural defense"
+	next "against blood-"
+	next "sucking insects.@"
