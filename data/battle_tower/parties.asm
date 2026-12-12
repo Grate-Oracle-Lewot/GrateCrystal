@@ -506,7 +506,7 @@ BattleTowerMons:
 
 	db MR__MIME
 	db QUICK_CLAW
-	db TOXIC, PSYCH_UP, FIRE_PUNCH, HEADBUTT
+	db SWAGGER, PSYCH_UP, FIRE_PUNCH, HEADBUTT
 	dw 0 ; OT ID
 	dt 1000 ; Exp
 	; Stat exp
@@ -516,7 +516,7 @@ BattleTowerMons:
 	bigdw 30000
 	bigdw 30000
 	dn 7, 3, 6, 7 ; DVs
-	db 8, 16, 24, 24 ; PP
+	db 24, 16, 24, 24 ; PP
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 10 ; Level
@@ -1865,7 +1865,7 @@ BattleTowerMons:
 
 	db SNORLAX
 	db QUICK_CLAW
-	db ATTRACT, BODY_SLAM, PSYCH_UP, EARTHQUAKE
+	db SWAGGER, BODY_SLAM, PSYCH_UP, EARTHQUAKE
 	dw 0 ; OT ID
 	dt 64000 ; Exp
 	; Stat exp
@@ -1875,7 +1875,7 @@ BattleTowerMons:
 	bigdw 50000
 	bigdw 50000
 	dn 14, 13, 13, 13 ; DVs
-	db 16, 24, 16, 16 ; PP
+	db 24, 24, 16, 16 ; PP
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 40 ; Level
@@ -2240,7 +2240,7 @@ BattleTowerMons:
 
 	db EXEGGUTOR
 	db BRIGHTPOWDER
-	db EGG_BOMB, RAZOR_LEAF, PSYCH_UP, PSYBEAM
+	db SWAGGER, RAZOR_LEAF, PSYCH_UP, STRENGTH
 	dw 0 ; OT ID
 	dt 56660 ; Exp
 	; Stat exp
@@ -2250,7 +2250,7 @@ BattleTowerMons:
 	bigdw 50000
 	bigdw 50000
 	dn 15, 7, 14, 7 ; DVs
-	db 32, 40, 16, 32 ; PP
+	db 24, 32, 16, 24 ; PP
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 40 ; Level
