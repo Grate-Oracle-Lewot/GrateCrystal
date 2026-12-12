@@ -123,8 +123,6 @@ if DEF(_VANILLA_TYPES)
 ; Foresight removes these immunities.
 	db NORMAL,       GHOST,        NO_EFFECT
 	db FIGHTING,     GHOST,        NO_EFFECT
-
-	db -1 ; end
 else
 	db NORMAL,        ROCK,         NOT_VERY_EFFECTIVE
 	db NORMAL,        STEEL,        NOT_VERY_EFFECTIVE
@@ -256,6 +254,6 @@ else
 	db FIGHTING,      GHOST,        NO_EFFECT
 	db PSYCHIC_TYPE,  DARK,         NO_EFFECT
 	db GHOST,         NORMAL,       NO_EFFECT
+endc
 
 	db -1 ; end
-endc
