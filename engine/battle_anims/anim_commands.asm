@@ -126,7 +126,7 @@ RunBattleAnimScript:
 
 	jp BattleAnim_ClearOAM
 
-BattleAnimClearHud:
+BattleAnimClearHud::
 	call BattleAnimDelayFrame
 	call WaitTop
 	call ClearActorHud
