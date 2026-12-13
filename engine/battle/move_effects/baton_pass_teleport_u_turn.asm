@@ -227,7 +227,7 @@ BattleCommand_UTurn:
 
 	ldh a, [hBattleTurn]
 	and a
-	jp nz, .Enemy
+	jr nz, .Enemy
 
 ; Need something to switch to
 	call CheckAnyOtherAlivePartyMons
@@ -243,6 +243,7 @@ BattleCommand_UTurn:
 
 ; Return to battle scene
 	call SwitchMoveReturnToBattleScene
+	farcall BattleAnimClearHud
 
 	ld hl, PlayerUTurnSwitch
 	jr SwitchMoves_CallBattleCore
