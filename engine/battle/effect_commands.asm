@@ -2963,16 +2963,11 @@ BattleCommand_DamageCalc:
 	inc c
 .dont_selfdestruct
 
-; Variable-hit moves can have a power of 0.
-	cp EFFECT_MULTI_HIT
-	jr z, .skip_zero_damage_check
-
 ; No damage if move power is 0.
 	ld a, d
 	and a
 	ret z
 
-.skip_zero_damage_check
 	xor a ; Not confusion damage
 	ld [wIsConfusionDamage], a
 	; fallthrough
