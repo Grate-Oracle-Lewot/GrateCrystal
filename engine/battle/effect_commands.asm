@@ -323,15 +323,9 @@ CantMove:
 
 	ld a, BATTLE_VARS_MOVE_ANIM
 	call GetBattleVar
-	cp SKY_ATTACK
-	jr z, .fly_dig
-	cp FLY
-	jr z, .fly_dig
-
-	cp DIG
+	call CheckFlyDig
 	ret nz
 
-.fly_dig
 	res SUBSTATUS_UNDERGROUND, [hl]
 	res SUBSTATUS_FLYING, [hl]
 	; fallthrough
@@ -1958,13 +1952,8 @@ BattleCommand_MoveAnimNoSub:
 
 	ld a, BATTLE_VARS_MOVE_ANIM
 	call GetBattleVar
-	cp SKY_ATTACK
-	jr z, .clear_sprite
-	cp FLY
-	jr z, .clear_sprite
-	cp DIG
+	call CheckFlyDig
 	ret nz
-.clear_sprite
 	jr AppearUserLowerSub
 
 .alternate_anim
@@ -2053,12 +2042,7 @@ BattleCommand_FailureText:
 	call GetFailureResultText
 	ld a, BATTLE_VARS_MOVE_ANIM
 	call GetBattleVarAddr
-
-	cp SKY_ATTACK
-	jr z, .fly_dig
-	cp FLY
-	jr z, .fly_dig
-	cp DIG
+	call CheckFlyDig
 	jr z, .fly_dig
 
 ; Move effect:
@@ -5430,11 +5414,7 @@ BattleCommand_Charge:
 	call LoadMoveAnim
 	ld a, BATTLE_VARS_MOVE_ANIM
 	call GetBattleVar
-	cp SKY_ATTACK
-	jr z, .flying
-	cp FLY
-	jr z, .flying
-	cp DIG
+	call CheckFlyDig
 	jr z, .flying
 	call BattleCommand_RaiseSub
 	jr .not_flying
@@ -7179,3 +7159,11 @@ PaletteOptimization:
 	call SetPalettes
 	call DelayFrame
 	jp UpdateBattleHuds
+
+CheckFlyDig:
+	cp SKY_ATTACK
+	ret z
+	cp FLY
+	ret z
+	cp DIG
+	ret
