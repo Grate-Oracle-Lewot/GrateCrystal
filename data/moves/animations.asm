@@ -354,10 +354,7 @@ BattleAnim_ThrowPokeBall:
 	anim_incobj 1
 	anim_wait 32
 	anim_sound 0, 1, SFX_BALL_BOUNCE
-	anim_wait 32
-	anim_wait 32
-	anim_wait 32
-	anim_wait 8
+	anim_wait 104
 	anim_setvar $0
 .Loop:
 	anim_wait 48
@@ -778,8 +775,7 @@ BattleAnim_HyperFang:
 	anim_obj ANIM_OBJ_MIMIC, 132, 44, $28
 	anim_obj ANIM_OBJ_MIMIC, 132, 44, $30
 	anim_obj ANIM_OBJ_MIMIC, 132, 44, $38
-	anim_wait 128
-	anim_wait 48
+	anim_wait 176
 	anim_ret
 
 BattleAnim_SuperFang:
@@ -980,8 +976,7 @@ BattleAnim_Bubble:
 	anim_wait 6
 	anim_sound 32, 2, SFX_WATER_GUN
 	anim_obj ANIM_OBJ_BUBBLE, 64, 92, $d1
-	anim_wait 128
-	anim_wait 32
+	anim_wait 160
 	anim_ret
 
 BattleAnim_Bubblebeam:
@@ -1670,8 +1665,7 @@ BattleAnim_EggBomb:
 	anim_2gfx ANIM_GFX_EGG, ANIM_GFX_EXPLOSION
 	anim_sound 0, 0, SFX_SWITCH_POKEMON
 	anim_obj ANIM_OBJ_EGG, 44, 104, $1
-	anim_wait 128
-	anim_wait 96
+	anim_wait 224
 	anim_incobj 1
 	anim_bgeffect ANIM_BG_FLASH_INVERTED, $0, $8, $3
 	anim_sound 0, 1, SFX_EGG_BOMB
@@ -2359,8 +2353,7 @@ BattleAnim_PetalDance:
 	anim_obj ANIM_OBJ_PETAL_DANCE, 48, 56, $0
 	anim_wait 11
 	anim_loop 8, .loop
-	anim_wait 128
-	anim_wait 64
+	anim_wait 192
 	anim_sound 0, 1, SFX_COMET_PUNCH
 	anim_obj ANIM_OBJ_HIT_BIG_YFIX, 136, 56, $0
 	anim_wait 16
@@ -2721,16 +2714,14 @@ BattleAnim_DreamEater:
 	anim_obp0 $27
 	anim_sound 6, 3, SFX_WATER_GUN
 	anim_call BattleAnimSub_Drain
-	anim_wait 128
-	anim_wait 48
+	anim_wait 176
 	anim_ret
 
 BattleAnim_LeechLife:
 	anim_1gfx ANIM_GFX_BUBBLE
 	anim_sound 6, 3, SFX_WATER_GUN
 	anim_call BattleAnimSub_Drain
-	anim_wait 128
-	anim_wait 48
+	anim_wait 176
 	anim_ret
 
 BattleAnim_Harden:
@@ -3859,8 +3850,7 @@ BattleAnim_GigaDrain:
 	anim_bgeffect ANIM_BG_FADE_MONS_TO_BLACK_REPEATING, $0, BG_EFFECT_TARGET, $10
 	anim_sound 6, 3, SFX_GIGA_DRAIN
 	anim_call BattleAnimSub_Drain
-	anim_wait 48
-	anim_wait 128
+	anim_wait 176
 	anim_incbgeffect ANIM_BG_FADE_MONS_TO_BLACK_REPEATING
 	anim_call BattleAnim_ShowMon_0
 	anim_wait 1
@@ -4050,8 +4040,7 @@ BattleAnim_Attract:
 	anim_obj ANIM_OBJ_ATTRACT, 44, 80, $2
 	anim_wait 8
 	anim_loop 5, .loop
-	anim_wait 128
-	anim_wait 64
+	anim_wait 192
 	anim_ret
 
 BattleAnim_SleepTalk:
