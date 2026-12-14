@@ -2048,7 +2048,6 @@ BattleCommand_FailureText:
 ; Move effect:
 	inc hl
 	ld a, [hl]
-
 	call CheckMultihitEffects
 	jr z, .multihit
 	jr EndMoveEffect
