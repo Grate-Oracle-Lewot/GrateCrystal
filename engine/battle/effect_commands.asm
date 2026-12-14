@@ -2049,13 +2049,7 @@ BattleCommand_FailureText:
 	inc hl
 	ld a, [hl]
 
-	cp EFFECT_MULTI_HIT
-	jr z, .multihit
-	cp EFFECT_DOUBLE_HIT
-	jr z, .multihit
-	cp EFFECT_POISON_MULTI_HIT
-	jr z, .multihit
-	cp EFFECT_BEAT_UP
+	call CheckMultihitEffects
 	jr z, .multihit
 	jr EndMoveEffect
 
@@ -2416,18 +2410,9 @@ BattleCommand_CheckFaint:
 .no_dbond
 	ld a, BATTLE_VARS_MOVE_EFFECT
 	call GetBattleVar
-	cp EFFECT_MULTI_HIT
-	jr z, .multiple_hit_raise_sub
-	cp EFFECT_DOUBLE_HIT
-	jr z, .multiple_hit_raise_sub
-	cp EFFECT_POISON_MULTI_HIT
-	jr z, .multiple_hit_raise_sub
-	cp EFFECT_TRIPLE_KICK
-	jr z, .multiple_hit_raise_sub
-	cp EFFECT_BEAT_UP
+	call CheckMultihitEffects
 	jr nz, .finish
 
-.multiple_hit_raise_sub
 	call BattleCommand_RaiseSub
 .finish
 	ld a, [wBattleMode]
@@ -3552,15 +3537,7 @@ DoSubstituteDamage:
 
 	ld a, BATTLE_VARS_MOVE_EFFECT
 	call GetBattleVarAddr
-	cp EFFECT_MULTI_HIT
-	jr z, .ok
-	cp EFFECT_DOUBLE_HIT
-	jr z, .ok
-	cp EFFECT_POISON_MULTI_HIT
-	jr z, .ok
-	cp EFFECT_TRIPLE_KICK
-	jr z, .ok
-	cp EFFECT_BEAT_UP
+	call CheckMultihitEffects
 	jr z, .ok
 	xor a
 	ld [hl], a
@@ -7166,4 +7143,16 @@ CheckFlyDig:
 	cp FLY
 	ret z
 	cp DIG
+	ret
+
+CheckMultihitEffects:
+	cp EFFECT_MULTI_HIT
+	ret z
+	cp EFFECT_DOUBLE_HIT
+	ret z
+	cp EFFECT_POISON_MULTI_HIT
+	ret z
+	cp EFFECT_TRIPLE_KICK
+	ret z
+	cp EFFECT_BEAT_UP
 	ret
