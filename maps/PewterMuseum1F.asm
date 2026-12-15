@@ -163,8 +163,12 @@ PewterMuseum1FScientistScript:
 	playsound SFX_CAUGHT_MON
 	waitsfx
 if DEF(_LITTLE_CUP)
+	setval SPEAROW
+	special GameCornerPrizeMonCheckDex
 	givepoke SPEAROW, 1
 else
+	setval AERODACTYL
+	special GameCornerPrizeMonCheckDex
 	givepoke AERODACTYL, 1
 endc
 	closetext
@@ -185,6 +189,8 @@ endc
 	writetext PewterMuseum1FScientistReceiveText
 	playsound SFX_CAUGHT_MON
 	waitsfx
+	setval KABUTO
+	special GameCornerPrizeMonCheckDex
 	givepoke KABUTO, 1
 	closetext
 	end
@@ -198,8 +204,12 @@ endc
 	playsound SFX_CAUGHT_MON
 	waitsfx
 if DEF(_LITTLE_CUP)
+	setval KABUTO
+	special GameCornerPrizeMonCheckDex
 	givepoke KABUTO, 1
 else
+	setval KABUTOPS
+	special GameCornerPrizeMonCheckDex
 	givepoke KABUTOPS, 1
 endc
 	closetext
@@ -220,6 +230,8 @@ endc
 	writetext PewterMuseum1FScientistReceiveText
 	playsound SFX_CAUGHT_MON
 	waitsfx
+	setval OMANYTE
+	special GameCornerPrizeMonCheckDex
 	givepoke OMANYTE, 1
 	closetext
 	end
@@ -233,8 +245,12 @@ endc
 	playsound SFX_CAUGHT_MON
 	waitsfx
 if DEF(_LITTLE_CUP)
+	setval OMANYTE
+	special GameCornerPrizeMonCheckDex
 	givepoke OMANYTE, 1
 else
+	setval OMASTAR
+	special GameCornerPrizeMonCheckDex
 	givepoke OMASTAR, 1
 endc
 	closetext
