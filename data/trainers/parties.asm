@@ -3874,7 +3874,6 @@ FisherGroup:
 	; FISHER (24)
 	db "SCOTT@", TRAINERTYPE_NORMAL
 	db 42, QWILFISH
-	db 41, VAPOREON
 	db 40, SEAKING
 	db -1 ; end
 
@@ -4216,6 +4215,7 @@ PsychicGroup:
 	; PSYCHIC_T (8)
 	db "RICHARD@", TRAINERTYPE_NORMAL
 	db 44, ESPEON
+	db 40, XATU
 	db -1 ; end
 
 	; PSYCHIC_T (9)
@@ -5168,8 +5168,8 @@ BeautyGroup:
 	db -1 ; end
 
 	; BEAUTY (6)
-	db "JULIE@", TRAINERTYPE_NORMAL
-	db 47, JIGGLYPUFF
+	db "JULIE@", TRAINERTYPE_ITEM
+	db 47, JIGGLYPUFF, SOUR_BERRY
 	db -1 ; end
 
 	; BEAUTY (7)
@@ -5650,8 +5650,8 @@ PokefanFGroup:
 	db -1 ; end
 
 	; BEAUTY (5)
-	db "CAROLINE@", TRAINERTYPE_NORMAL
-	db 47, SENTRET
+	db "CAROLINE@", TRAINERTYPE_ITEM
+	db 47, SENTRET,    CAKE_OF_RAGE
 	db -1 ; end
 
 	; POKEFANF (6)
@@ -5908,8 +5908,8 @@ SwimmerFGroup:
 	db -1 ; end
 
 	; BEAUTY (8)
-	db "JACLYN@", TRAINERTYPE_NORMAL
-	db 47, SNUBBULL
+	db "JACLYN@", TRAINERTYPE_ITEM
+	db 47, SNUBBULL,   SWEET_BERRY
 	db -1 ; end
 
 	; SWIMMERF (9)
@@ -6014,8 +6014,8 @@ SkierGroup:
 	db -1 ; end
 
 	; BEAUTY (4)
-	db "THERESA@", TRAINERTYPE_NORMAL
-	db 47, MARILL
+	db "THERESA@", TRAINERTYPE_ITEM
+	db 47, MARILL,     CHEWY_BERRY
 	db -1 ; end
 
 	; SKIER (5)
