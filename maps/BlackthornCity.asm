@@ -76,14 +76,14 @@ BlackthornBlackBeltScript:
 	closetext
 	end
 
-BlackthornCooltrainerF1Script:
-	jumptextfaceplayer BlackthornCooltrainerF1Text
+BlackthornLassScript:
+	jumptextfaceplayer BlackthornLassText
 
 BlackthornYoungsterScript:
 	jumptextfaceplayer BlackthornYoungsterText
 
-BlackthornCooltrainerF2Script:
-	jumptextfaceplayer BlackthornCooltrainerF2Text
+BlackthornCooltrainerFScript:
+	jumptextfaceplayer BlackthornCooltrainerFText
 
 SantosScript:
 	faceplayer
