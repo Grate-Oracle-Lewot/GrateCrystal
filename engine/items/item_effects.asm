@@ -1971,17 +1971,17 @@ GetOneFifthMaxHP:
 
 GetHealingItemAmount:
 	ld a, [wCurItem]
-	cp HYPER_POTION ; assumes Max Potion and Full Restore come before, and all others come after
-	jr c, .FullHP
 	push bc
 	ld b, a
 	farcall GetItemHeldEffect
 	ld a, b
 	cp HELD_BERRY_JUICE
 	jr z, .Juice
+	ld a, c
+	cp -1
+	jr z, .FullHP
 	ld e, c
 	ld d, 0
-	ld a, c
 	and a
 	jr nz, .no_carry
 	scf
@@ -1990,6 +1990,7 @@ GetHealingItemAmount:
 	ret
 
 .FullHP:
+	pop bc
 	push hl
 	ld hl, .MaxStatValue
 	ld e, [hl]
