@@ -4097,7 +4097,6 @@ InitEnemyMon:
 	ld de, wEnemyStats
 	ld bc, PARTYMON_STRUCT_LENGTH - MON_ATK
 	call CopyBytes
-	call DifficultyEnemyBoosts
 	call ApplyStatusEffectOnEnemyStats
 	ld hl, wBaseType1
 	ld de, wEnemyMonType1
@@ -6647,6 +6646,7 @@ endc
 	ld de, wEnemyStats
 	ld bc, NUM_EXP_STATS * 2
 	call CopyBytes
+	call DifficultyEnemyBoosts
 	jp ApplyStatusEffectOnEnemyStats
 
 CheckSleepingTreeMon:
