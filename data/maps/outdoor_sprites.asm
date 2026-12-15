@@ -325,13 +325,12 @@ BlackthornGroupSprites:
 ; Route45, Route46, BlackthornCity
 	db SPRITE_GRAMPS
 	db SPRITE_YOUNGSTER
+	db SPRITE_BLACK_BELT
 	db SPRITE_LASS
-	db SPRITE_SUPER_NERD
+	db SPRITE_COOLTRAINER_F
 	db SPRITE_COOLTRAINER_M
 	db SPRITE_POKEFAN_M
-	db SPRITE_BLACK_BELT
-	db SPRITE_COOLTRAINER_F
-	; 8 of max 9 walking sprites
+	; 7 of max 9 walking sprites
 	db SPRITE_FRUIT_TREE
 	db SPRITE_POKE_BALL
 	db 0 ; end
