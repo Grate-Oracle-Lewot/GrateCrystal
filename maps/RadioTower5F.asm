@@ -338,9 +338,8 @@ RadioTower5FDirectorDescribeClearBellText:
 	line "down to build this"
 	cont "RADIO TOWER."
 
-	para "We dug up that"
-	line "bell during"
-	cont "construction."
+	para "That bell used to"
+	line "hang at the top."
 
 	para "It may have some"
 	line "connection to the"
