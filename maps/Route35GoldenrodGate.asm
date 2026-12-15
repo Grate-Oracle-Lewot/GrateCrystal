@@ -30,6 +30,8 @@ RandyScript:
 	writetext Route35GoldenrodGatePlayerReceivedAMonWithMailText
 	playsound SFX_KEY_ITEM
 	waitsfx
+	setval DELIBIRD
+	special GameCornerPrizeMonCheckDex
 	givepoke DELIBIRD, 10, NO_ITEM, GiftDelibirdName, GiftDelibirdOTName
 	givepokemail GiftDelibirdMail
 	setevent EVENT_GOT_KENYA
