@@ -141,7 +141,8 @@ CianwoodCitySailor:
 	writetext PlayerReceivedTentacoolText
 	playsound SFX_CAUGHT_MON
 	waitsfx
-	promptbutton
+	setval TENTACOOL
+	special GameCornerPrizeMonCheckDex
 	givepoke TENTACOOL, 10
 	sjump .Done
 
