@@ -43,6 +43,8 @@ MountMortarB1FKiyoScript:
 	writetext MountMortarB1FReceiveMonText
 	playsound SFX_CAUGHT_MON
 	waitsfx
+	setval TYROGUE
+	special GameCornerPrizeMonCheckDex
 	givepoke TYROGUE, 10
 	setevent EVENT_GOT_TYROGUE_FROM_KIYO
 	writetext MountMortarKiyoGiveDollText
