@@ -37,18 +37,18 @@ TreeMonMaps:
 
 RockMonMaps:
 	treemon_map ROUTE_3,                       ROCKMON_SET_MOUNTAIN
-	treemon_map ILEX_FOREST,                   ROCKMON_SET_FOREST
 	treemon_map ROUTE_40,                      ROCKMON_SET_BEACH
-	treemon_map BURNED_TOWER_1F,               ROCKMON_SET_HOT
-	treemon_map CIANWOOD_CITY,                 ROCKMON_SET_BEACH
 	treemon_map DARK_CAVE_VIOLET_ENTRANCE,     ROCKMON_SET_NORMAL
 	treemon_map UNION_CAVE_SLOWPOKE_WELL_LINK, ROCKMON_SET_NORMAL
+	treemon_map ILEX_FOREST,                   ROCKMON_SET_FOREST
+	treemon_map BURNED_TOWER_1F,               ROCKMON_SET_HOT
+	treemon_map CIANWOOD_CITY,                 ROCKMON_SET_BEACH
 	treemon_map ICE_PATH_B3F,                  ROCKMON_SET_COLD
 	treemon_map TOHJO_FALLS,                   ROCKMON_SET_MID
 	treemon_map MOUNT_MOON_B2F,                ROCKMON_SET_MOUNTAIN
 	treemon_map ROCK_TUNNEL_B1F,               ROCKMON_SET_MOUNTAIN
+	treemon_map SAFARI_ZONE_GATE,              ROCKMON_SET_GATE
 	treemon_map CERULEAN_CAVE_2F,              ROCKMON_SET_STRONG
 	treemon_map CERULEAN_CAVE_B1F,             ROCKMON_SET_STRONG
-	treemon_map SAFARI_ZONE_GATE,              ROCKMON_SET_GATE
 	treemon_map SILVER_CAVE_ROOM_3,            ROCKMON_SET_STRONG
 	db -1
