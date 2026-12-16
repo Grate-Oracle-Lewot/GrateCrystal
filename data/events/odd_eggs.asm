@@ -279,7 +279,7 @@ OddEggs:
 
 	db MAGMAR
 	db NO_ITEM
-	db EMBER, SCARY_FACE, DIZZY_PUNCH, EARTH_POWER
+	db EMBER, SCARY_FACE, DIZZY_PUNCH, DAZZLY_GLEAM
 	dw 0 ; OT ID
 	dt 0 ; Exp
 	; Stat exp
@@ -289,7 +289,7 @@ OddEggs:
 	bigdw 0
 	bigdw 0
 	dn 15, 15, 15, 15 ; DVs
-	db 30, 20, 15, 10 ; PP
+	db 30, 20, 15, 15 ; PP
 	db 11 ; Step cycles to hatch
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 1 ; Level
