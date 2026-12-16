@@ -3,7 +3,7 @@
 	const CELADONDEPTSTORE4F_CLERK2
 	const CELADONDEPTSTORE4F_CLERK3
 	const CELADONDEPTSTORE4F_SUPER_NERD
-	const CELADONDEPTSTORE4F_YOUNGSTER
+	const CELADONDEPTSTORE4F_BIRD_KEEPER
 
 CeladonDeptStore4F_MapScripts:
 	def_scene_scripts
@@ -34,8 +34,8 @@ CeladonDeptStore4FClerk3Script:
 CeladonDeptStore4FSuperNerdScript:
 	jumptextfaceplayer CeladonDeptStore4FSuperNerdText
 
-CeladonDeptStore4FYoungsterScript:
-	jumptextfaceplayer CeladonDeptStore4FYoungsterText
+CeladonDeptStore4FBirdKeeperScript:
+	jumptextfaceplayer CeladonDeptStore4FBirdKeeperText
 
 CeladonDeptStore4FDirectory:
 	jumptext CeladonDeptStore4FDirectoryText
@@ -91,4 +91,4 @@ CeladonDeptStore4F_MapEvents:
 	object_event 14,  5, SPRITE_KANTO_CLERK, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, CeladonDeptStore4FClerk2Script, -1
 	object_event 15,  5, SPRITE_KANTO_CLERK, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, CeladonDeptStore4FClerk3Script, -1
 	object_event  7,  6, SPRITE_SUPER_NERD, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, CeladonDeptStore4FSuperNerdScript, -1
-	object_event  8,  2, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CeladonDeptStore4FYoungsterScript, -1
+	object_event  8,  2, SPRITE_BIRD_KEEPER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, CeladonDeptStore4FBirdKeeperScript, -1
