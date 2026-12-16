@@ -1887,7 +1887,7 @@ MagmarEvosAttacks:
 	db 33, FIRE_SPIN
 	db 37, SOFTBOILED
 	db 42, FLAMETHROWER
-	db 49, CONFUSE_RAY
+	db 49, EARTH_POWER
 	db 57, FIRE_BLAST
 	db 0 ; no more level-up moves
 
@@ -3664,7 +3664,7 @@ HitmontopEvosAttacks:
 ;	db 25, SMOKESCREEN
 ;	db 31, SUNNY_DAY
 ;	db 37, FLAMETHROWER
-;	db 43, CONFUSE_RAY
+;	db 43, EARTH_POWER
 ;	db 49, FIRE_BLAST
 ;	db 54, MEGA_PUNCH
 ;	db 0 ; no more level-up moves
