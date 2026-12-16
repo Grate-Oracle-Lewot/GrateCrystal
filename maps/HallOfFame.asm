@@ -79,6 +79,8 @@ else
 	clearevent EVENT_FOUGHT_LUGIA
 	clearevent EVENT_WHIRL_ISLAND_LUGIA_CHAMBER_LUGIA
 .SkipLugia:
+	checkevent EVENT_BEAT_BLUE
+	iffalse .SkipMewtwo
 	setval MEWTWO
 	special MonCheck
 	iftrue .SkipMewtwo
