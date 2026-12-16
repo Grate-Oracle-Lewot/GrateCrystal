@@ -1,12 +1,12 @@
 	object_const_def
-	const CERULEANGYMBADGESPEECHHOUSE_POKEFAN_M
+	const CERULEANGYMBADGESPEECHHOUSE_LOTUS_LADY
 
 CeruleanGymBadgeSpeechHouse_MapScripts:
 	def_scene_scripts
 
 	def_callbacks
 
-CeruleanGymBadgeSpeechHousePokefanMScript:
+CeruleanGymBadgeSpeechHouseLotusLadyScript:
 	faceplayer
 	opentext
 	pokemart MARTTYPE_FRUIT, MART_APRICORN
@@ -23,4 +23,4 @@ CeruleanGymBadgeSpeechHouse_MapEvents:
 	def_bg_events
 
 	def_object_events
-	object_event  2,  3, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CeruleanGymBadgeSpeechHousePokefanMScript, -1
+	object_event  2,  3, SPRITE_LOTUS_LADY, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, CeruleanGymBadgeSpeechHouseLotusLadyScript, -1
