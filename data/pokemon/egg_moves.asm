@@ -970,7 +970,8 @@ MagbyEggMoves:
 	db LOW_KICK
 	db BARRIER
 	db SCREECH
-	db EARTH_POWER
+	db ROCK_SLIDE
+	db DAZZLY_GLEAM
 	db EGG_BOMB
 	db -1 ; end
 
