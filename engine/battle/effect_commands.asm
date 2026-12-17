@@ -1119,6 +1119,11 @@ EnemyHappinessPower_DamageCalc_Stab::
 	call EnemyHappinessPower
 	jr DamageCalc_Stab
 
+ConstantDamage_Stab::
+; Flail and Reversal
+	call BattleCommand_ConstantDamage
+	jr BattleCommand_Stab
+
 EnemyAttackDamage_DamageCalc_Stab::
 	call EnemyAttackDamage
 	; fallthrough
