@@ -52,7 +52,7 @@ CeladonDeptStore4FSuperNerdText:
 	cont "asleep with REST."
 	done
 
-CeladonDeptStore4FYoungsterText:
+CeladonDeptStore4FBirdKeeperText:
 	text "These held items"
 	line "that boost certain"
 	cont "types of moves…"
