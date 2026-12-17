@@ -6,7 +6,7 @@ BattleCommand_HappinessPower:
 	jr z, HappinessPowerCommon
 	; fallthrough
 
-EnemyHappinessPower::
+EnemyHappinessPower:
 	ld hl, wEnemyMonHappiness
 	; fallthrough
 
