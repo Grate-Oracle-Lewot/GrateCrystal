@@ -1046,8 +1046,8 @@ AI_Smart_EffectHandlers:
 	dbw EFFECT_SNORE,            AI_Smart_Snore_SleepTalk
 	dbw EFFECT_LOCK_ON,          AI_Smart_LockOn
 	dbw EFFECT_SLEEP_TALK,       AI_Smart_Snore_SleepTalk
-	dbw EFFECT_DESTINY_BOND,     AI_Smart_Reversal_DestinyBond
-	dbw EFFECT_REVERSAL,         AI_Smart_Reversal_DestinyBond
+	dbw EFFECT_DESTINY_BOND,     AI_Smart_DestinyBond
+	dbw EFFECT_REVERSAL,         AI_Smart_Reversal
 	dbw EFFECT_SPITE,            AI_Smart_Spite
 	dbw EFFECT_FALSE_SWIPE,      AI_Smart_FalseSwipe
 	dbw EFFECT_HEAL_BELL,        AI_Smart_HealBell
@@ -2578,7 +2578,15 @@ AI_Smart_Spite:
 	dec [hl]
 	ret
 
-AI_Smart_Reversal_DestinyBond:
+AI_Smart_Reversal:
+; Do nothing if enemy is faster than player.
+; AIDamageCalc will correctly calc the power of Flail/Reversal, knowing when to use it if the enemy goes first.
+; But if the enemy goes second and gets further damaged, the power will be underestimated, so in that case fall through to AI_Smart_DestinyBond.
+	call AICompareSpeed
+	ret c
+	; fallthrough
+
+AI_Smart_DestinyBond:
 ; Discourage this move if enemy's HP is above 25%.
 	call AICheckEnemyQuarterHP
 	ret nc
@@ -3841,10 +3849,16 @@ AIDamageCalc:
 	ld a, 1
 	ldh [hBattleTurn], a
 	ld a, [wEnemyMoveStruct + MOVE_EFFECT]
+	cp EFFECT_RETURN
+	jr z, .happiness
 	ld hl, ConstantDamageEffects
 	call IsInByteArray
 	jr nc, .notconstant
 	farcall BattleCommand_ConstantDamage
+	ret
+
+.happiness
+	farcall EnemyHappinessPower
 	ret
 
 .notconstant
