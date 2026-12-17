@@ -3,9 +3,14 @@ BattleCommand_HappinessPower:
 	ld hl, wBattleMonHappiness
 	ldh a, [hBattleTurn]
 	and a
-	jr z, .ok
+	jr z, HappinessPowerCommon
+	; fallthrough
+
+EnemyHappinessPower::
 	ld hl, wEnemyMonHappiness
-.ok
+	; fallthrough
+
+HappinessPowerCommon:
 	xor a
 	ldh [hMultiplicand + 0], a
 	ldh [hMultiplicand + 1], a
