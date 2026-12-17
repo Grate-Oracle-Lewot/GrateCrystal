@@ -1,7 +1,7 @@
 	object_const_def
 	const SAFFRONMART_CLERK
 	const SAFFRONMART_BIRD
-	const SAFFRONMART_COOLTRAINER_M
+	const SAFFRONMART_SUPER_NERD
 	const SAFFRONMART_COOLTRAINER_F
 
 SaffronMart_MapScripts:
@@ -18,13 +18,13 @@ SaffronMartClerkScript:
 SaffronMartDelibirdScript:
 	jumpstd MartDelibirdScript
 
-SaffronMartCooltrainerMScript:
-	jumptextfaceplayer SaffronMartCooltrainerMText
+SaffronMartSuperNerdScript:
+	jumptextfaceplayer SaffronMartSuperNerdText
 
 SaffronMartCooltrainerFScript:
 	jumptextfaceplayer SaffronMartCooltrainerFText
 
-SaffronMartCooltrainerMText:
+SaffronMartSuperNerdText:
 	text "There's a big"
 	line "RADIO TOWER in"
 	cont "LAVENDER."
@@ -48,5 +48,5 @@ SaffronMart_MapEvents:
 	def_object_events
 	object_event  1,  3, SPRITE_KANTO_CLERK, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, SaffronMartClerkScript, -1
 	object_event  1,  2, SPRITE_BIRD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, SaffronMartDelibirdScript, -1
-	object_event  7,  2, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, SaffronMartCooltrainerMScript, -1
+	object_event  7,  2, SPRITE_SUPER_NERD, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, SaffronMartSuperNerdScript, -1
 	object_event  7,  6, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, SaffronMartCooltrainerFScript, -1
