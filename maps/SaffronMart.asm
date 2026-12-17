@@ -2,7 +2,7 @@
 	const SAFFRONMART_CLERK
 	const SAFFRONMART_BIRD
 	const SAFFRONMART_SUPER_NERD
-	const SAFFRONMART_COOLTRAINER_F
+	const SAFFRONMART_BEAUTY
 
 SaffronMart_MapScripts:
 	def_scene_scripts
@@ -21,8 +21,8 @@ SaffronMartDelibirdScript:
 SaffronMartSuperNerdScript:
 	jumptextfaceplayer SaffronMartSuperNerdText
 
-SaffronMartCooltrainerFScript:
-	jumptextfaceplayer SaffronMartCooltrainerFText
+SaffronMartBeautyScript:
+	jumptextfaceplayer SaffronMartBeautyText
 
 SaffronMartSuperNerdText:
 	text "There's a big"
@@ -30,7 +30,7 @@ SaffronMartSuperNerdText:
 	cont "LAVENDER."
 	done
 
-SaffronMartCooltrainerFText:
+SaffronMartBeautyText:
 	text "SAFFRON's okay,"
 	line "but I like RYME"
 	cont "CITY better."
@@ -49,4 +49,4 @@ SaffronMart_MapEvents:
 	object_event  1,  3, SPRITE_KANTO_CLERK, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, SaffronMartClerkScript, -1
 	object_event  1,  2, SPRITE_BIRD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, SaffronMartDelibirdScript, -1
 	object_event  7,  2, SPRITE_SUPER_NERD, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, SaffronMartSuperNerdScript, -1
-	object_event  7,  6, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, SaffronMartCooltrainerFScript, -1
+	object_event  7,  6, SPRITE_BEAUTY, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, SaffronMartBeautyScript, -1
