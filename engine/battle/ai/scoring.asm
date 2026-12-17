@@ -3851,7 +3851,7 @@ AIDamageCalc:
 	ret
 
 .reversal
-	farcall BattleCommand_ConstantDamage_Stab
+	farcall ConstantDamage_Stab
 	ret
 
 .happiness
