@@ -3840,12 +3840,18 @@ AIDamageCalc:
 	ld a, 1
 	ldh [hBattleTurn], a
 	ld a, [wEnemyMoveStruct + MOVE_EFFECT]
+	cp EFFECT_REVERSAL
+	jr z, .reversal
 	cp EFFECT_RETURN
 	jr z, .happiness
 	ld hl, ConstantDamageEffects
 	call IsInByteArray
 	jr nc, .notconstant
 	farcall BattleCommand_ConstantDamage
+	ret
+
+.reversal
+	farcall BattleCommand_ConstantDamage_Stab
 	ret
 
 .happiness
