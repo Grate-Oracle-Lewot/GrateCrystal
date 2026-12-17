@@ -2,7 +2,7 @@
 	const PEWTERMART_CLERK
 	const PEWTERMART_BIRD
 	const PEWTERMART_YOUNGSTER
-	const PEWTERMART_SUPER_NERD
+	const PEWTERMART_POKEFAN_M
 
 PewterMart_MapScripts:
 	def_scene_scripts
@@ -21,8 +21,8 @@ PewterMartDelibirdScript:
 PewterMartYoungsterScript:
 	jumptextfaceplayer PewterMartYoungsterText
 
-PewterMartSuperNerdScript:
-	jumptextfaceplayer PewterMartSuperNerdText
+PewterMartPokefanMScript:
+	jumptextfaceplayer PewterMartPokefanMText
 
 PewterMartYoungsterText:
 	text "Hi! Check out my"
@@ -35,7 +35,7 @@ PewterMartYoungsterText:
 	line "it has become."
 	done
 
-PewterMartSuperNerdText:
+PewterMartPokefanMText:
 	text "There once was a"
 	line "weird old man who"
 	cont "sold MAGIKARP."
@@ -59,5 +59,5 @@ PewterMart_MapEvents:
 	def_object_events
 	object_event  1,  3, SPRITE_KANTO_CLERK, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_SILVER, OBJECTTYPE_SCRIPT, 0, PewterMartClerkScript, -1
 	object_event  1,  2, SPRITE_BIRD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, PewterMartDelibirdScript, -1
-	object_event  9,  2, SPRITE_YOUNGSTER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 2, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, PewterMartYoungsterScript, -1
-	object_event  6,  6, SPRITE_SUPER_NERD, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, PewterMartSuperNerdScript, -1
+	object_event  9,  2, SPRITE_YOUNGSTER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 2, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, PewterMartYoungsterScript, -1
+	object_event  6,  6, SPRITE_POKEFAN_M, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PewterMartPokefanMScript, -1
