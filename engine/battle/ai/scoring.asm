@@ -3849,7 +3849,7 @@ AIDamageCalc:
 	ret
 
 .happiness
-	farcall EnemyHappinessPower
+	farcall EnemyHappinessPower_DamageCalc_Stab
 	ret
 
 .notconstant
