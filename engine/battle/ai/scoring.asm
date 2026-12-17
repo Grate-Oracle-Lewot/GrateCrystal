@@ -1047,7 +1047,6 @@ AI_Smart_EffectHandlers:
 	dbw EFFECT_LOCK_ON,          AI_Smart_LockOn
 	dbw EFFECT_SLEEP_TALK,       AI_Smart_Snore_SleepTalk
 	dbw EFFECT_DESTINY_BOND,     AI_Smart_DestinyBond
-	dbw EFFECT_REVERSAL,         AI_Smart_Reversal
 	dbw EFFECT_SPITE,            AI_Smart_Spite
 	dbw EFFECT_FALSE_SWIPE,      AI_Smart_FalseSwipe
 	dbw EFFECT_HEAL_BELL,        AI_Smart_HealBell
@@ -2577,14 +2576,6 @@ AI_Smart_Spite:
 	dec [hl]
 	dec [hl]
 	ret
-
-AI_Smart_Reversal:
-; Do nothing if enemy is faster than player.
-; AIDamageCalc will correctly calc the power of Flail/Reversal, knowing when to use it if the enemy goes first.
-; But if the enemy goes second and gets further damaged, the power will be underestimated, so in that case fall through to AI_Smart_DestinyBond.
-	call AICompareSpeed
-	ret c
-	; fallthrough
 
 AI_Smart_DestinyBond:
 ; Discourage this move if enemy's HP is above 25%.
