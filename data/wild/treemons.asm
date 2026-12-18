@@ -110,21 +110,21 @@ if DEF(_LITTLE_CUP)
 	db 10, CATERPIE,   10
 	db 10, WEEDLE,     10
 else
-	db 10, BUTTERFREE, 10
-	db 10, BEEDRILL,   10
+	db 10, METAPOD,    10
+	db 10, KAKUNA,     10
 endc
 	db -1
 ; rare
 	db 25, HOOTHOOT,   10
-	db 20, CATERPIE,   10
-	db 20, WEEDLE,     10
+	db 20, PINECO,     10
+	db 20, PINECO,      5
 	db 15, VENONAT,    10
 if DEF(_LITTLE_CUP)
 	db 10, CATERPIE,   10
 	db 10, WEEDLE,     10
 else
-	db 10, METAPOD,    10
-	db 10, KAKUNA,     10
+	db 10, BUTTERFREE, 10
+	db 10, BEEDRILL,   10
 endc
 	db -1
 
