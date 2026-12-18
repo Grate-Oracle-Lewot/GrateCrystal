@@ -117,7 +117,7 @@ endc
 ; rare
 	db 25, HOOTHOOT,   10
 	db 20, PINECO,     10
-	db 20, PINECO,      5
+	db 20, PINECO,     15
 	db 15, VENONAT,    10
 if DEF(_LITTLE_CUP)
 	db 10, CATERPIE,   10
