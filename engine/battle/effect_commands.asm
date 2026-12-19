@@ -3301,8 +3301,11 @@ BattleCommand_ConstantDamage:
 	ld b, 4
 	call Divide
 	ldh a, [hQuotient + 3]
-	ld c, 5
+	ld c, REVERSAL_POWER_INCREMENT
 	call SimpleMultiply
+	ld b, a
+	ld a, REVERSAL_MAX_POWER + REVERSAL_POWER_INCREMENT
+	sub b
 	ld b, a
 
 	ldh a, [hBattleTurn]
