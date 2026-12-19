@@ -240,7 +240,7 @@ Check all changes under https://github.com/Grate-Oracle-Lewot/GrateCrystal/blob/
 
 - Disable is 100% accurate and lasts 2-5 turns.
 
-- Triple Kick always hits 3 times. (It may hit fewer after accuracy drops, since each hit checks accuracy separately.)
+- Triple Kick always hits 3 times.
 
 - Bide always lasts 2 turns, and has +1 priority.
 
