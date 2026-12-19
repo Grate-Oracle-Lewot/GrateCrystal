@@ -3249,8 +3249,6 @@ BattleCommand_ConstantDamage:
 	ld a, 0
 	jr nz, .got_power
 	ld b, 1
-	; fallthrough
-
 .got_power
 	ld hl, wCurDamage
 	ld [hli], a
