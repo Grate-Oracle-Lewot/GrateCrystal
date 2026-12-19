@@ -584,6 +584,10 @@ It's a combination if it being a complicated edit, me being unreasonably paranoi
 
 I've spent a lot of time balancing the hack with these things in mind (movepools, enemy teams, etc.). If it's just not your style, neither of us needs to feel bad about that.
 
+# Why no 60 FPS?
+
+I've seen it cause at least a few minor bugs, and I refuse to be held responsible for tracking down all possible issues with it when, in my opinion, it's wholly unnecessary for a game like this. Feel free to make the edit yourself.
+
 # Why not unique icons for every Pokémon?
 
 While I have added some icons, I find a limited selection of them to be rather charming. I'm particularly proud of using Chansey's icon for Kangaskhan, because of the belly pouch. That kind of choice feels artistic to me.
