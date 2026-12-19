@@ -3269,7 +3269,7 @@ BattleCommand_ConstantDamage:
 	ldh [hMultiplicand + 1], a
 	ld a, [hli]
 	ldh [hMultiplicand + 2], a
-	ld a, 48
+	ld a, HP_BAR_LENGTH_PX
 	ldh [hMultiplier], a
 	call Multiply
 	ld a, [hli]
@@ -3301,20 +3301,13 @@ BattleCommand_ConstantDamage:
 	ld b, 4
 	call Divide
 	ldh a, [hQuotient + 3]
+	ld c, 5
+	call SimpleMultiply
 	ld b, a
-	ld hl, FlailReversalPower
 
-.reversal_loop
-	ld a, [hli]
-	cp b
-	jr nc, .break_loop
-	inc hl
-	jr .reversal_loop
-
-.break_loop
 	ldh a, [hBattleTurn]
 	and a
-	ld a, [hl]
+	ld a, b
 	jr nz, .notPlayersTurn
 
 	ld hl, wPlayerMoveStructPower
@@ -3334,8 +3327,6 @@ BattleCommand_ConstantDamage:
 	pop hl
 	ld [hl], 1
 	ret
-
-INCLUDE "data/moves/flail_reversal_power.asm"
 
 INCLUDE "engine/battle/move_effects/counter_mirror_coat.asm"
 
