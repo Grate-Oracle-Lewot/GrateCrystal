@@ -200,7 +200,7 @@ Check all changes under https://github.com/Grate-Oracle-Lewot/GrateCrystal/blob/
 
 - Future Sight now calculates damage with the user's Sp.Atk at the time of use, but the target's Sp.Def when it hits. It also never misses, even against Fly, Dig, Protect, etc. (the idea being that the user foresaw those protections and worked around them). It can also score critical hits just like any other move.
 
-- Flail and Reversal now treat their base power as 245 - (5 * number of pixels left in user's HP bar), for a base power ranging from 5 to 240.
+- Flail and Reversal now treat their base power as 245 - (5 * number of pixels left in user's HP bar), for a base power ranging from 5 to 240. They also have the standard damage variation and critical hit chance.
 
 - Hidden Power always has a base power of 70; the type still changes based on DVs, but it can now be Fairy type.
 
