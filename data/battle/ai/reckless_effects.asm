@@ -3,7 +3,7 @@
 ; and given a 50% chance to not be discouraged when they otherwise would be.
 ; AI_SMART encourages these moves if they're super effective and discourages them if they're not very effective.
 
-RecklessMoves:
+RecklessEffects:
 	db EFFECT_MULTI_HIT
 	db EFFECT_DOUBLE_HIT
 	db EFFECT_POISON_MULTI_HIT
