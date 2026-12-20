@@ -839,7 +839,7 @@ AI_Aggressive:
 ; If no damaging move deals damage to the player, no move will be discouraged.
 ; Run by both AI_AGGRESSIVE and AI_OVERTHINK. Using both will do all of this twice, with separate damage rolls.
 
-; Discourage stall moves if the enemy has only one Pokemon [remaining].
+; Discourage stall moves if the enemy has only one Pokemon [remaining]. Continue regardless.
 	call AICheckLastEnemyMon
 	call c, AI_Discourage_Stall
 
@@ -869,7 +869,7 @@ AI_Aggressive:
 	pop de
 	pop hl
 
-; Update current move if damage is highest so far
+; Update current move if damage is highest so far.
 	ld a, [wCurDamage + 1]
 	cp e
 	ld a, [wCurDamage]
@@ -895,7 +895,7 @@ AI_Aggressive:
 	and a
 	ret z
 
-; Discourage moves that do less damage, unless they're reckless too.
+; Discourage moves that do less damage.
 	ld hl, wEnemyAIMoveScores - 1
 	ld de, wEnemyMonMoves
 	ld b, 0
@@ -914,13 +914,8 @@ AI_Aggressive:
 
 	call AIGetMoveAttributes
 
-; Ignore this move if its power is 0 or 1.
-; Moves such as Seismic Toss, Counter and Fissure have a base power of 1.
-	ld a, [wEnemyMoveStruct + MOVE_POWER]
-	cp 2
-	jr c, .checkmove2
-
 ; 50% chance to ignore this move if it is reckless.
+; No reckless moves have 0 or 1 power.
 	push hl
 	push de
 	push bc
@@ -930,8 +925,26 @@ AI_Aggressive:
 	pop bc
 	pop de
 	pop hl
-	jr nc, .discourage
+	jr nc, .checkweird
 	call AI_50_50
+	jr c, .checkmove2
+
+.checkweird
+; Weird moves have 1 power but get special handling in AIDamageCalc, so aren't ignored.
+	push hl
+	push de
+	push bc
+	ld a, [wEnemyMoveStruct + MOVE_EFFECT]
+	ld hl, WeirdDamageMoves
+	call IsInByteArray
+	pop bc
+	pop de
+	pop hl
+	jr c, .discourage
+
+; Now that we've filtered out weird moves, ignore this move if its power is 0 or 1.
+	ld a, [wEnemyMoveStruct + MOVE_POWER]
+	cp 2
 	jr c, .checkmove2
 
 ; If we made it this far, discourage this move.
