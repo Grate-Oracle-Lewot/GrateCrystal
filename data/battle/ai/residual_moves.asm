@@ -7,7 +7,6 @@ ResidualMoves:
 	db STUN_SPORE
 	db GLARE
 	db TRANSFORM
-	db SPIDER_WEB
 	db BELLY_DRUM
 	db MEAN_LOOK
 	db -1 ; end
