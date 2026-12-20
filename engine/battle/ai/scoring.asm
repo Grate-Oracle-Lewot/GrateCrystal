@@ -1060,6 +1060,7 @@ AI_Smart_EffectHandlers:
 	dbw EFFECT_LOCK_ON,          AI_Smart_LockOn
 	dbw EFFECT_SLEEP_TALK,       AI_Smart_Snore_SleepTalk
 	dbw EFFECT_DESTINY_BOND,     AI_Smart_DestinyBond
+	dbw EFFECT_REVERSAL,         AI_Smart_Reversal
 	dbw EFFECT_SPITE,            AI_Smart_Spite
 	dbw EFFECT_FALSE_SWIPE,      AI_Smart_FalseSwipe
 	dbw EFFECT_HEAL_BELL,        AI_Smart_HealBell
@@ -2595,6 +2596,15 @@ AI_Smart_DestinyBond:
 	call AICheckEnemyQuarterHP
 	ret nc
 	inc [hl]
+	ret
+
+AI_Smart_Reversal:
+; 50% chance to encourage this move if enemy is slower than player.
+	call AICompareSpeed
+	ret c
+	call AI_50_50
+	ret c
+	dec [hl]
 	ret
 
 AI_Smart_HealBell:
