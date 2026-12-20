@@ -1,5 +1,4 @@
 BattleCommand_HappinessPower:
-	push bc
 	ld hl, wBattleMonHappiness
 	ldh a, [hBattleTurn]
 	and a
@@ -11,6 +10,7 @@ EnemyHappinessPower:
 	; fallthrough
 
 HappinessPowerCommon:
+	push bc
 	xor a
 	ldh [hMultiplicand + 0], a
 	ldh [hMultiplicand + 1], a
