@@ -920,7 +920,7 @@ AI_Aggressive:
 	push de
 	push bc
 	ld a, [wEnemyMoveStruct + MOVE_EFFECT]
-	ld hl, RecklessMoves
+	ld hl, RecklessEffects
 	call IsInByteArray
 	pop bc
 	pop de
@@ -952,7 +952,7 @@ AI_Aggressive:
 	inc [hl]
 	jr .checkmove2
 
-INCLUDE "data/battle/ai/reckless_moves.asm"
+INCLUDE "data/battle/ai/reckless_effects.asm"
 
 
 AI_Smart:
