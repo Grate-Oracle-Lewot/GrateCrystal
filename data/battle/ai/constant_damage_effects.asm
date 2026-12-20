@@ -1,7 +1,6 @@
-; AIDamageCalc uses BattleCommand_ConstantDamage to calculate damage for these
-; instead of BattleCommand_DamageCalc and BattleCommand_Stab.
-; EFFECT_REVERSAL gets unique handling, so isn't included here.
-
+WeirdDamageEffects:
+	db EFFECT_REVERSAL
+	db EFFECT_RETURN
 ConstantDamageEffects:
 	db EFFECT_SUPER_FANG
 	db EFFECT_STATIC_DAMAGE
