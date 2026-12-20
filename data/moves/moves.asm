@@ -52,7 +52,7 @@ Moves:
 	move THUNDERPUNCH, EFFECT_PARALYZE_HIT,       75, ELECTRIC,      PHYSICAL, 100 percent,     15,  10 percent + 1
 	move SCRATCH,      EFFECT_NORMAL_HIT,         40, NORMAL,        PHYSICAL, 100 percent,     40,   0
 	move VICEGRIP,     EFFECT_NORMAL_HIT,         55, NORMAL,        PHYSICAL, 100 percent,     30,   0
-	move GUILLOTINE,   EFFECT_OHKO,                0, STEEL,         PHYSICAL,  20 percent + 1,  5,   0
+	move GUILLOTINE,   EFFECT_OHKO,                1, STEEL,         PHYSICAL,  20 percent + 1,  5,   0
 	move SIGNAL_BEAM,  EFFECT_CONFUSE_HIT,        75, BUG,           SPECIAL,  100 percent,     15,  10 percent + 1
 	move SWORDS_DANCE, EFFECT_ATTACK_UP_2,         0, FIGHTING,      STATUS,   100 percent,     15,   0
 	move CUT,          EFFECT_NORMAL_HIT,         80, BUG,           PHYSICAL, 100 percent,     15,   0
