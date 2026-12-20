@@ -935,7 +935,7 @@ AI_Aggressive:
 	push de
 	push bc
 	ld a, [wEnemyMoveStruct + MOVE_EFFECT]
-	ld hl, WeirdDamageMoves
+	ld hl, WeirdDamageEffects
 	call IsInByteArray
 	pop bc
 	pop de
