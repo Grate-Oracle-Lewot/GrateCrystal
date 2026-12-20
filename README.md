@@ -362,11 +362,13 @@ Prize TMs:
 
 (Some of the following improvements are now available [in this tutorial](https://github.com/pret/pokecrystal/wiki/Improve-the-enemy-trainer-AI).)
 
-- In addition to using items on their highest-level Pokémon, trainers will now use items on their last remaining Pokémon. They also have additional item logic that considers type matchups, Fly/Dig, Perish Song, etc. Tera Orbs are a viable enemy item, with accompanying logic. Lastly, trainers will use different types of Potions depending on the max HP of their active Pokémon.
+- In addition to using items on their highest-level Pokémon, trainers will now use items on their last remaining Pokémon. They also have additional item logic that considers type matchups, Fly/Dig, Perish Song, etc. Tera Orbs are a viable enemy item, with accompanying logic. Lastly, the same trainer class can use different types of Potions depending on the max HP of their active Pokémon.
 
 - Trainers will now switch out their Pokémon... like, ever, but also intelligently, based on factors such as remaining HP, volatile status conditions, and player and AI stat increases and decreases, with variations in this behavior depending on trainer class. This code was adapted from Lunatic Crystal by GetKosiorekt.
 
 - Move lists in https://github.com/Grate-Oracle-Lewot/GrateCrystal/blob/master/data/battle/ai updated. Most notably, "useful moves" now consists only of moves with decent base power, 100% accuracy, no type that's immune to them, and no drawbacks like (re)charge turns or recoil. Spore is also on there due to being the best status move.
+
+- AIDamageCalc can now properly predict damage for moves like Return, Flail, Seismic Toss, and Super Fang.
 
 - AI_BASIC now discourages status moves if the player has a Substitute (important since Substitute is once again a universal TM). A few similar tweaks to AI_Redundant, and lastly, if the AI is down to a Perish Count of 1, it massively favors U-Turn.
 
@@ -384,7 +386,7 @@ Prize TMs:
 
 - Many changes to AI_SMART subroutines, and new ones added. These keep the AI aware of all the other changes I've made to the game, and occasionally revise strategies for specific moves, e.g. encouraging Roar/Whirlwind if Spikes are set up.
 
-- A few more new layers: AI_TROLL encourages status moves at all times (except when they can't be used), including more obscure ones like Attract and Spite. AI_SIMPLE always encourages "useful" moves, and AI_STUBBORN always discourages "stall" moves. I've also added the ability to run AI_AGGRESSIVE twice in the same turn, with separate damage rolls. All of these are used sparingly.
+- A few more new layers: AI_TROLL encourages status moves at all times (except when they can't be used), including more obscure ones like Attract and Spite. AI_SIMPLE always encourages "useful" moves, and AI_STUBBORN always discourages "stall" moves. I've also added the ability to run AI_AGGRESSIVE twice in the same turn, with separate damage rolls (known as AI_OVERTHINK). All of these are used sparingly.
 
 ## Miscellaneous
 - If you're playing with hard level caps on, Pokémon will no longer gain any experience while in the Daycare, but they will still be able to breed. Conversely, if you turn level caps off, walk around to give Daycare Pokémon experience, and turn hard caps back on, they may exceed the current cap. This is the best I could do given the cap toggle and how Daycare experience and leveling work, so please forgive me.
