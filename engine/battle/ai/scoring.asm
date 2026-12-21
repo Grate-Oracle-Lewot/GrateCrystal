@@ -867,7 +867,7 @@ AI_Aggressive:
 	and a
 	jr z, .invalid
 	ld a, [wEnemyMoveStruct + MOVE_PP]
-	and a
+	and PP_MASK
 	jr z, .invalid
 	call AIDamageCalc
 	pop bc
