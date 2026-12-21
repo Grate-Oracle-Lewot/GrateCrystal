@@ -853,17 +853,22 @@ AI_Aggressive:
 	cp NUM_MOVES + 1
 	jr z, .gotstrongestmove
 
+; If we find NO_MOVE, we're done.
 	ld a, [hli]
 	and a
 	jr z, .gotstrongestmove
 
+; Skip moves with 0 power and moves that have 0 PP left.
 	push hl
 	push de
 	push bc
 	call AIGetMoveAttributes
 	ld a, [wEnemyMoveStruct + MOVE_POWER]
 	and a
-	jr z, .nodamage
+	jr z, .invalid
+	ld a, [wEnemyMoveStruct + MOVE_PP]
+	and a
+	jr z, .invalid
 	call AIDamageCalc
 	pop bc
 	pop de
@@ -883,7 +888,7 @@ AI_Aggressive:
 	ld c, b
 	jr .checkmove
 
-.nodamage
+.invalid
 	pop bc
 	pop de
 	pop hl
@@ -895,7 +900,7 @@ AI_Aggressive:
 	and a
 	ret z
 
-; Discourage moves that do less damage.
+; Discourage moves that aren't the one in c.
 	ld hl, wEnemyAIMoveScores - 1
 	ld de, wEnemyMonMoves
 	ld b, 0
@@ -905,7 +910,6 @@ AI_Aggressive:
 	cp NUM_MOVES + 1
 	ret z
 
-; Ignore this move if it is the highest damaging one.
 	cp c
 	ld a, [de]
 	inc de
@@ -914,7 +918,7 @@ AI_Aggressive:
 
 	call AIGetMoveAttributes
 
-; 50% chance to ignore this move if it is reckless.
+; 50% chance to skip discouraging this move if it is reckless.
 ; No reckless moves have 0 or 1 power.
 	push hl
 	push de
@@ -930,7 +934,8 @@ AI_Aggressive:
 	jr c, .checkmove2
 
 .checkweird
-; Weird moves have 1 power but get special handling in AIDamageCalc, so aren't ignored.
+; Weird moves have 1 power but get special handling in AIDamageCalc,
+; so should still be discouraged if they didn't deal the most damage.
 	push hl
 	push de
 	push bc
@@ -942,7 +947,8 @@ AI_Aggressive:
 	pop hl
 	jr c, .discourage
 
-; Now that we've filtered out weird moves, ignore this move if its power is 0 or 1.
+; Now that we've filtered out weird moves, don't discourage this move if its power is 0 or 1.
+; OHKO moves, Counter, Mirror Coat, Present, and Magnitude avoid discouragement this way.
 	ld a, [wEnemyMoveStruct + MOVE_POWER]
 	cp 2
 	jr c, .checkmove2
