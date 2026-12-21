@@ -859,10 +859,10 @@ AI_Aggressive:
 	jr z, .gotstrongestmove
 
 ; Ignore moves that have no PP left.
+	ld a, b
 	push hl
 	ld hl, wEnemyMonPP
 .pp_loop
-	ld a, b
 	dec a
 	jr z, .got_pp
 	inc hl
