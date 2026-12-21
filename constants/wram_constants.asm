@@ -231,10 +231,10 @@ PLAYERGENDER_FEMALE_F EQU 0
 
 ; wScriptMode::
 	const_def
-	const SCRIPT_OFF
-	const SCRIPT_READ
-	const SCRIPT_WAIT_MOVEMENT
-	const SCRIPT_WAIT
+	const SCRIPT_OFF           ; 0
+	const SCRIPT_READ          ; 1
+	const SCRIPT_WAIT_MOVEMENT ; 2
+	const SCRIPT_WAIT          ; 3
 
 ; wSpawnAfterChampion::
 SPAWN_LANCE EQU 1
@@ -383,10 +383,10 @@ DAYCARELADY_ACTIVE_F         EQU 7
 
 ; wUnlockedUnowns::
 	const_def
-	const UNLOCKED_UNOWNS_A_TO_K_F
-	const UNLOCKED_UNOWNS_L_TO_R_F
-	const UNLOCKED_UNOWNS_S_TO_W_F
-	const UNLOCKED_UNOWNS_X_TO_Z_F
+	const UNLOCKED_UNOWNS_A_TO_K_F ; 0
+	const UNLOCKED_UNOWNS_L_TO_R_F ; 1
+	const UNLOCKED_UNOWNS_S_TO_W_F ; 2
+	const UNLOCKED_UNOWNS_X_TO_Z_F ; 3
 NUM_UNLOCKED_UNOWN_SETS EQU const_value
 
 ; sRTCStatusFlags::
