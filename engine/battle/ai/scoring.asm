@@ -858,17 +858,29 @@ AI_Aggressive:
 	and a
 	jr z, .gotstrongestmove
 
-; Skip moves with 0 power and moves that have 0 PP left.
+; Ignore moves that have no PP left.
+	push hl
+	ld hl, wEnemyMonPP
+.pp_loop
+	ld a, b
+	dec a
+	jr z, .got_pp
+	inc hl
+	jr .pp_loop
+.got_pp
+	ld a, [hl]
+	and PP_MASK
+	pop hl
+	jr z, .checkmove
+
+; Ignore moves with 0 power. They'll be ranked by other layers.
 	push hl
 	push de
 	push bc
 	call AIGetMoveAttributes
 	ld a, [wEnemyMoveStruct + MOVE_POWER]
 	and a
-	jr z, .invalid
-	ld a, [wEnemyMoveStruct + MOVE_PP]
-	and PP_MASK
-	jr z, .invalid
+	jr z, .nodamage
 	call AIDamageCalc
 	pop bc
 	pop de
@@ -888,7 +900,7 @@ AI_Aggressive:
 	ld c, b
 	jr .checkmove
 
-.invalid
+.nodamage
 	pop bc
 	pop de
 	pop hl
