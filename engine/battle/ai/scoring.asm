@@ -3869,8 +3869,8 @@ AIDamageCalc:
 	jr z, .happiness
 	ld hl, ConstantDamageEffects
 	call IsInByteArray
-	jr nc, .notconstant
-	farcall BattleCommand_ConstantDamage
+	jr c, .constant
+	farcall EnemyAttackDamage_DamageCalc_Stab
 	ret
 
 .reversal
@@ -3881,8 +3881,8 @@ AIDamageCalc:
 	farcall EnemyHappinessPower_DamageCalc_Stab
 	ret
 
-.notconstant
-	farcall EnemyAttackDamage_DamageCalc_Stab
+.constant
+	farcall BattleCommand_ConstantDamage
 	ret
 
 INCLUDE "data/battle/ai/constant_damage_effects.asm"
