@@ -1,151 +1,151 @@
 ; MoveEffectsPointers indexes (see data/moves/effects_pointers.asm)
 	const_def
-	const EFFECT_NORMAL_HIT
-	const EFFECT_SLEEP
-	const EFFECT_POISON_HIT
-	const EFFECT_LEECH_HIT
-	const EFFECT_BURN_HIT
-	const EFFECT_FREEZE_HIT
-	const EFFECT_PARALYZE_HIT
-	const EFFECT_SELFDESTRUCT
-	const EFFECT_DREAM_EATER
-	const EFFECT_MIRROR_MOVE
-	const EFFECT_ATTACK_UP
-	const EFFECT_DEFENSE_UP
-	const EFFECT_SPEED_UP
-	const EFFECT_SP_ATK_UP
-	const EFFECT_SP_DEF_UP
-	const EFFECT_ACCURACY_UP
-	const EFFECT_EVASION_UP
-	const EFFECT_ALWAYS_HIT
-	const EFFECT_ATTACK_DOWN
-	const EFFECT_DEFENSE_DOWN
-	const EFFECT_SPEED_DOWN
-	const EFFECT_SP_ATK_DOWN
-	const EFFECT_SP_DEF_DOWN
-	const EFFECT_ACCURACY_DOWN
-	const EFFECT_EVASION_DOWN
-	const EFFECT_RESET_STATS
-	const EFFECT_BIDE
-	const EFFECT_RAMPAGE
-	const EFFECT_FORCE_SWITCH
-	const EFFECT_MULTI_HIT
-	const EFFECT_FLINCH_HIT
-	const EFFECT_HEAL
-	const EFFECT_TOXIC
-	const EFFECT_PAY_DAY
-	const EFFECT_LIGHT_SCREEN
-	const EFFECT_TRI_ATTACK
-	const EFFECT_OHKO
-	const EFFECT_SUPER_FANG
-	const EFFECT_STATIC_DAMAGE
-	const EFFECT_TRAP_TARGET
-	const EFFECT_DOUBLE_HIT
-	const EFFECT_JUMP_KICK
-	const EFFECT_MIST
-	const EFFECT_FOCUS_ENERGY
-	const EFFECT_RECOIL_HIT
-	const EFFECT_CONFUSE
-	const EFFECT_ATTACK_UP_2
-	const EFFECT_DEFENSE_UP_2
-	const EFFECT_SPEED_UP_2
-	const EFFECT_SP_ATK_UP_2
-	const EFFECT_SP_DEF_UP_2
-	const EFFECT_ACCURACY_UP_2
-	const EFFECT_EVASION_UP_2
-	const EFFECT_TRANSFORM
-	const EFFECT_ATTACK_DOWN_2
-	const EFFECT_DEFENSE_DOWN_2
-	const EFFECT_SPEED_DOWN_2
-	const EFFECT_SP_ATK_DOWN_2
-	const EFFECT_SP_DEF_DOWN_2
-	const EFFECT_ACCURACY_DOWN_2
-	const EFFECT_EVASION_DOWN_2
-	const EFFECT_REFLECT
-	const EFFECT_POISON
-	const EFFECT_PARALYZE
-	const EFFECT_ATTACK_DOWN_HIT
-	const EFFECT_DEFENSE_DOWN_HIT
-	const EFFECT_SPEED_DOWN_HIT
-	const EFFECT_SP_ATK_DOWN_HIT
-	const EFFECT_SP_DEF_DOWN_HIT
-	const EFFECT_ACCURACY_DOWN_HIT
-	const EFFECT_EVASION_DOWN_HIT
-	const EFFECT_SKY_ATTACK
-	const EFFECT_CONFUSE_HIT
-	const EFFECT_POISON_MULTI_HIT
-	const EFFECT_SUBSTITUTE
-	const EFFECT_HYPER_BEAM
-	const EFFECT_RAGE
-	const EFFECT_METRONOME
-	const EFFECT_LEECH_SEED
-	const EFFECT_DISABLE
-	const EFFECT_LEVEL_DAMAGE
-	const EFFECT_EARTH_POWER
-	const EFFECT_COUNTER
-	const EFFECT_ENCORE
-	const EFFECT_SNORE
-	const EFFECT_LOCK_ON
-	const EFFECT_SKETCH
-	const EFFECT_SLEEP_TALK
-	const EFFECT_DESTINY_BOND
-	const EFFECT_REVERSAL
-	const EFFECT_SPITE
-	const EFFECT_FALSE_SWIPE
-	const EFFECT_HEAL_BELL
-	const EFFECT_PRIORITY_HIT
-	const EFFECT_TRIPLE_KICK
-	const EFFECT_THIEF
-	const EFFECT_MEAN_LOOK
-	const EFFECT_NIGHTMARE
-	const EFFECT_FLAME_WHEEL
-	const EFFECT_CURSE
-	const EFFECT_PROTECT
-	const EFFECT_SPIKES
-	const EFFECT_FORESIGHT
-	const EFFECT_PERISH_SONG
-	const EFFECT_SANDSTORM
-	const EFFECT_ACROBATICS
-	const EFFECT_ROLLOUT
-	const EFFECT_SWAGGER
-	const EFFECT_FURY_CUTTER
-	const EFFECT_ATTRACT
-	const EFFECT_RETURN
-	const EFFECT_PRESENT
-	const EFFECT_FISSURE
-	const EFFECT_SAFEGUARD
-	const EFFECT_MAGNITUDE
-	const EFFECT_BATON_PASS
-	const EFFECT_PURSUIT
-	const EFFECT_RAPID_SPIN
-	const EFFECT_U_TURN
-	const EFFECT_SYNTHESIS
-	const EFFECT_HIDDEN_POWER
-	const EFFECT_RAIN_DANCE
-	const EFFECT_SUNNY_DAY
-	const EFFECT_DEFENSE_UP_HIT
-	const EFFECT_ATTACK_UP_HIT
-	const EFFECT_ALL_UP_HIT
-	const EFFECT_BELLY_DRUM
-	const EFFECT_PSYCH_UP
-	const EFFECT_MIRROR_COAT
-	const EFFECT_SKULL_BASH
-	const EFFECT_TWISTER
-	const EFFECT_EARTHQUAKE
-	const EFFECT_FUTURE_SIGHT
-	const EFFECT_GUST
-	const EFFECT_STOMP
-	const EFFECT_SOLARBEAM
-	const EFFECT_THUNDER
-	const EFFECT_BEAT_UP
-	const EFFECT_FLY
-	const EFFECT_DEFENSE_CURL
-	const EFFECT_BLIZZARD
-	const EFFECT_HAIL
-	const EFFECT_DIG
-	const EFFECT_AVALANCHE
-	const EFFECT_CONVERSION
-	const EFFECT_EGG_BOMB
-	const EFFECT_SPIDER_WEB
-	const EFFECT_VITAL_THROW
+	const EFFECT_NORMAL_HIT        ; 00
+	const EFFECT_SLEEP             ; 01
+	const EFFECT_POISON_HIT        ; 02
+	const EFFECT_LEECH_HIT         ; 03
+	const EFFECT_BURN_HIT          ; 04
+	const EFFECT_FREEZE_HIT        ; 05
+	const EFFECT_PARALYZE_HIT      ; 06
+	const EFFECT_SELFDESTRUCT      ; 07
+	const EFFECT_DREAM_EATER       ; 08
+	const EFFECT_MIRROR_MOVE       ; 09
+	const EFFECT_ATTACK_UP         ; 0a
+	const EFFECT_DEFENSE_UP        ; 0b
+	const EFFECT_SPEED_UP          ; 0c
+	const EFFECT_SP_ATK_UP         ; 0d
+	const EFFECT_SP_DEF_UP         ; 0e
+	const EFFECT_ACCURACY_UP       ; 0f
+	const EFFECT_EVASION_UP        ; 10
+	const EFFECT_ALWAYS_HIT        ; 11
+	const EFFECT_ATTACK_DOWN       ; 12
+	const EFFECT_DEFENSE_DOWN      ; 13
+	const EFFECT_SPEED_DOWN        ; 14
+	const EFFECT_SP_ATK_DOWN       ; 15
+	const EFFECT_SP_DEF_DOWN       ; 16
+	const EFFECT_ACCURACY_DOWN     ; 17
+	const EFFECT_EVASION_DOWN      ; 18
+	const EFFECT_RESET_STATS       ; 19
+	const EFFECT_BIDE              ; 1a
+	const EFFECT_RAMPAGE           ; 1b
+	const EFFECT_FORCE_SWITCH      ; 1c
+	const EFFECT_MULTI_HIT         ; 1d
+	const EFFECT_FLINCH_HIT        ; 1e
+	const EFFECT_HEAL              ; 1f
+	const EFFECT_TOXIC             ; 20
+	const EFFECT_PAY_DAY           ; 21
+	const EFFECT_LIGHT_SCREEN      ; 22
+	const EFFECT_TRI_ATTACK        ; 23
+	const EFFECT_OHKO              ; 24
+	const EFFECT_SUPER_FANG        ; 25
+	const EFFECT_STATIC_DAMAGE     ; 26
+	const EFFECT_TRAP_TARGET       ; 27
+	const EFFECT_DOUBLE_HIT        ; 28
+	const EFFECT_JUMP_KICK         ; 29
+	const EFFECT_MIST              ; 2a
+	const EFFECT_FOCUS_ENERGY      ; 2b
+	const EFFECT_RECOIL_HIT        ; 2c
+	const EFFECT_CONFUSE           ; 2d
+	const EFFECT_ATTACK_UP_2       ; 2e
+	const EFFECT_DEFENSE_UP_2      ; 2f
+	const EFFECT_SPEED_UP_2        ; 30
+	const EFFECT_SP_ATK_UP_2       ; 31
+	const EFFECT_SP_DEF_UP_2       ; 32
+	const EFFECT_ACCURACY_UP_2     ; 33
+	const EFFECT_EVASION_UP_2      ; 34
+	const EFFECT_TRANSFORM         ; 35
+	const EFFECT_ATTACK_DOWN_2     ; 36
+	const EFFECT_DEFENSE_DOWN_2    ; 37
+	const EFFECT_SPEED_DOWN_2      ; 38
+	const EFFECT_SP_ATK_DOWN_2     ; 39
+	const EFFECT_SP_DEF_DOWN_2     ; 3a
+	const EFFECT_ACCURACY_DOWN_2   ; 3b
+	const EFFECT_EVASION_DOWN_2    ; 3c
+	const EFFECT_REFLECT           ; 3d
+	const EFFECT_POISON            ; 3e
+	const EFFECT_PARALYZE          ; 3f
+	const EFFECT_ATTACK_DOWN_HIT   ; 40
+	const EFFECT_DEFENSE_DOWN_HIT  ; 41
+	const EFFECT_SPEED_DOWN_HIT    ; 42
+	const EFFECT_SP_ATK_DOWN_HIT   ; 43
+	const EFFECT_SP_DEF_DOWN_HIT   ; 44
+	const EFFECT_ACCURACY_DOWN_HIT ; 45
+	const EFFECT_EVASION_DOWN_HIT  ; 46
+	const EFFECT_SKY_ATTACK        ; 47
+	const EFFECT_CONFUSE_HIT       ; 48
+	const EFFECT_POISON_MULTI_HIT  ; 49
+	const EFFECT_SUBSTITUTE        ; 4a
+	const EFFECT_HYPER_BEAM        ; 4b
+	const EFFECT_RAGE              ; 4c
+	const EFFECT_METRONOME         ; 4d
+	const EFFECT_LEECH_SEED        ; 4e
+	const EFFECT_DISABLE           ; 4f
+	const EFFECT_LEVEL_DAMAGE      ; 50
+	const EFFECT_EARTH_POWER       ; 51
+	const EFFECT_COUNTER           ; 52
+	const EFFECT_ENCORE            ; 53
+	const EFFECT_SNORE             ; 54
+	const EFFECT_LOCK_ON           ; 55
+	const EFFECT_SKETCH            ; 56
+	const EFFECT_SLEEP_TALK        ; 57
+	const EFFECT_DESTINY_BOND      ; 58
+	const EFFECT_REVERSAL          ; 59
+	const EFFECT_SPITE             ; 5a
+	const EFFECT_FALSE_SWIPE       ; 5b
+	const EFFECT_HEAL_BELL         ; 5c
+	const EFFECT_PRIORITY_HIT      ; 5d
+	const EFFECT_TRIPLE_KICK       ; 5e
+	const EFFECT_THIEF             ; 5f
+	const EFFECT_MEAN_LOOK         ; 60
+	const EFFECT_NIGHTMARE         ; 61
+	const EFFECT_FLAME_WHEEL       ; 62
+	const EFFECT_CURSE             ; 63
+	const EFFECT_PROTECT           ; 64
+	const EFFECT_SPIKES            ; 65
+	const EFFECT_FORESIGHT         ; 66
+	const EFFECT_PERISH_SONG       ; 67
+	const EFFECT_SANDSTORM         ; 68
+	const EFFECT_ACROBATICS        ; 69
+	const EFFECT_ROLLOUT           ; 6a
+	const EFFECT_SWAGGER           ; 6b
+	const EFFECT_FURY_CUTTER       ; 6c
+	const EFFECT_ATTRACT           ; 6d
+	const EFFECT_RETURN            ; 6e
+	const EFFECT_PRESENT           ; 6f
+	const EFFECT_FISSURE           ; 70
+	const EFFECT_SAFEGUARD         ; 71
+	const EFFECT_MAGNITUDE         ; 72
+	const EFFECT_BATON_PASS        ; 73
+	const EFFECT_PURSUIT           ; 74
+	const EFFECT_RAPID_SPIN        ; 75
+	const EFFECT_U_TURN            ; 76
+	const EFFECT_SYNTHESIS         ; 77
+	const EFFECT_HIDDEN_POWER      ; 78
+	const EFFECT_RAIN_DANCE        ; 79
+	const EFFECT_SUNNY_DAY         ; 7a
+	const EFFECT_DEFENSE_UP_HIT    ; 7b
+	const EFFECT_ATTACK_UP_HIT     ; 7c
+	const EFFECT_ALL_UP_HIT        ; 7d
+	const EFFECT_BELLY_DRUM        ; 7e
+	const EFFECT_PSYCH_UP          ; 7f
+	const EFFECT_MIRROR_COAT       ; 80
+	const EFFECT_SKULL_BASH        ; 81
+	const EFFECT_TWISTER           ; 82
+	const EFFECT_EARTHQUAKE        ; 83
+	const EFFECT_FUTURE_SIGHT      ; 84
+	const EFFECT_GUST              ; 85
+	const EFFECT_STOMP             ; 86
+	const EFFECT_SOLARBEAM         ; 87
+	const EFFECT_THUNDER           ; 88
+	const EFFECT_BEAT_UP           ; 89
+	const EFFECT_FLY               ; 8a
+	const EFFECT_DEFENSE_CURL      ; 8b
+	const EFFECT_BLIZZARD          ; 8c
+	const EFFECT_HAIL              ; 8d
+	const EFFECT_DIG               ; 8e
+	const EFFECT_AVALANCHE         ; 8f
+	const EFFECT_CONVERSION        ; 90
+	const EFFECT_EGG_BOMB          ; 91
+	const EFFECT_SPIDER_WEB        ; 92
+	const EFFECT_VITAL_THROW       ; 93
 NUM_MOVE_EFECTS EQU const_value
