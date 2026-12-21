@@ -1,16 +1,11 @@
 BattleCommand_HappinessPower:
+	push bc
 	ld hl, wBattleMonHappiness
 	ldh a, [hBattleTurn]
 	and a
-	jr z, HappinessPowerCommon
-	; fallthrough
-
-EnemyHappinessPower:
+	jr z, .ok
 	ld hl, wEnemyMonHappiness
-	; fallthrough
-
-HappinessPowerCommon:
-	push bc
+.ok
 	xor a
 	ldh [hMultiplicand + 0], a
 	ldh [hMultiplicand + 1], a
