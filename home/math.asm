@@ -118,6 +118,8 @@ Divide::
 	push hl
 	push de
 	push bc
+	ldh a, [hROMBank]
+	push af
 
 	xor a
 	ldh [hMathBuffer + 0], a
@@ -225,6 +227,7 @@ Divide::
 	ldh a, [hMathBuffer + 1]
 	ldh [hQuotient + 0], a
 
+	pop af
 	pop bc
 	pop de
 	pop hl
