@@ -1115,8 +1115,8 @@ INCLUDE "data/battle/critical_hit_chances.asm"
 
 INCLUDE "engine/battle/move_effects/triple_kick.asm"
 
-EnemyHappinessPower_DamageCalc_Stab::
-	call EnemyHappinessPower
+HappinessPower_DamageCalc_Stab::
+	call BattleCommand_HappinessPower
 	jr DamageCalc_Stab
 
 ConstantDamage_Stab::
