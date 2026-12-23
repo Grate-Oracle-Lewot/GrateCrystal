@@ -843,7 +843,7 @@ AI_Aggressive:
 	call AICheckLastEnemyMon
 	call c, AI_Discourage_Stall
 
-; Figure out which attack does the most damage and put it in c.
+; Figure out which move does the most damage and store its moveslot (1, 2, 3, or 4) in c.
 	ld hl, wEnemyMonMoves
 	ld bc, 0
 	ld de, 0
@@ -873,7 +873,9 @@ AI_Aggressive:
 	pop hl
 	jr z, .checkmove
 
-; Ignore moves with 0 power. They'll be ranked by other layers.
+; Don't bother running damage for moves with 0 power.
+; Otherwise, calc a max damage roll for the current move.
+	ld a, [hl]
 	push hl
 	push de
 	push bc
@@ -886,7 +888,7 @@ AI_Aggressive:
 	pop de
 	pop hl
 
-; Update current move if damage is highest so far.
+; Update c if damage is highest so far.
 	ld a, [wCurDamage + 1]
 	cp e
 	ld a, [wCurDamage]
@@ -907,12 +909,12 @@ AI_Aggressive:
 	jr .checkmove
 
 .gotstrongestmove
-; Nothing we can do if no attacks did damage.
+; End here if c = 0.
 	ld a, c
 	and a
 	ret z
 
-; Discourage moves that aren't the one in c.
+; Discourage moves that aren't in the moveslot stored in c.
 	ld hl, wEnemyAIMoveScores - 1
 	ld de, wEnemyMonMoves
 	ld b, 0
