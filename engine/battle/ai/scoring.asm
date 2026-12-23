@@ -858,6 +858,9 @@ AI_Aggressive:
 	and a
 	jr z, .gotstrongestmove
 
+; Back up move id into unused byte in enemy struct.
+	ld [wEnemyMonStatus + 1], a
+
 ; Ignore moves that have no PP left.
 	ld a, b
 	push hl
@@ -873,9 +876,11 @@ AI_Aggressive:
 	pop hl
 	jr z, .checkmove
 
+; Retrive backed-up move id.
+	ld a, [wEnemyMonStatus + 1]
+
 ; Don't bother running damage for moves with 0 power.
 ; Otherwise, calc a max damage roll for the current move.
-	ld a, [hl]
 	push hl
 	push de
 	push bc
