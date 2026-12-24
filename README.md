@@ -382,7 +382,7 @@ Prize TMs:
 
 - AI_OPPORTUNIST now checks the player's HP instead of the enemy's, and now encourages moves in the "useful" list if the player's HP is low, in addition to discouraging moves in the "stall" list if the same. A new layer, AI_PRAGMATIC, checks the enemy's HP like Opportunist used to, and similarly encourages "useful" and discourages "stall" moves when it's low.
 
-- AI_AGGRESSIVE only has a 50% chance to not discourage "reckless" moves, and the reckless list now consists only of multi-hit moves, not Selfdestruct and Thrash/Outrage/Petal Dance. Additionally, it now discourages "stall" moves if it's down to its last Pokémon.
+- AI_AGGRESSIVE only has a 50% chance to not discourage "reckless" moves, and the reckless list now consists only of multi-hit moves, not Selfdestruct and Thrash/Outrage/Petal Dance. It also filters out moves that have run out of PP in its search for the best one. As an additional feature, it now discourages "stall" moves if it's down to its last Pokémon.
 
 - Many changes to AI_SMART subroutines, and new ones added. These keep the AI aware of all the other changes I've made to the game, and occasionally revise strategies for specific moves, e.g. encouraging Roar/Whirlwind if Spikes are set up.
 
