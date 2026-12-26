@@ -79,26 +79,24 @@ CheckBreedmonCompatibility:
 	ret
 
 .CheckDVs:
-; If Defense DVs match and the lower 3 bits of the Special DVs match,
-; avoid breeding
+; If Speed DVs match and the lower 3 bits of the Attack DVs match, avoid breeding.
 	ld a, [wBreedMon1DVs]
-	and %1111
+	and %01110000
 	ld b, a
 	ld a, [wBreedMon2DVs]
-	and %1111
+	and %01110000
 	cp b
 	ret nz
 	ld a, [wBreedMon1DVs + 1]
-	and %111
+	and %11110000
 	ld b, a
 	ld a, [wBreedMon2DVs + 1]
-	and %111
+	and %11110000
 	cp b
 	ret
 
 .CheckBreedingGroupCompatibility:
-; If either mon is in the No Eggs group,
-; they are not compatible.
+; If either mon is in the No Eggs group, they are not compatible.
 	ld a, [wBreedMon2Species]
 	ld [wCurSpecies], a
 	call GetBaseData
