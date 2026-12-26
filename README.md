@@ -436,6 +436,7 @@ Prize TMs:
 
 See: https://github.com/pret/pokecrystal/wiki/Tutorials
 
+- Pokémon gender formula modified for better stat equity. In light of this, to allow a chance for both male and female eggs from any breeding pair, breeding now passes down the Speed DV and the upper 3 bits of the Attack DV, instead of Defense and the lower 3 bits of Special. Likewise, those DVs determine breeding compatability (beyond gender and egg groups).
 - Unused experience growth rates given to some Pokémon, and a few other rates changed
 - A Pokémon being shiny now indicates perfect or near-perfect DVs
 - Tiles animate even when textboxes are open
@@ -464,7 +465,6 @@ See: https://github.com/pret/pokecrystal/wiki/Tutorials
 - Artificial save delays removed
 - Press Select to view shiny colors in the Pokédex
 - Lucky Number daily instead of weekly
-- Pokémon gender formula modified for stat equity; breeding now passes on Attack and Speed DVs instead of Defense and Special, in order to prevent all eggs from being the same gender
 - Kurt finishes Apricorn balls quickly
 - Metal Coat and Dragon Scale can evolve Pokémon by leveling up while holding them, in addition to trading while holding them
 - Accuracy, effect chance, and physicality shown on move menu, and move menu accessible in battle
