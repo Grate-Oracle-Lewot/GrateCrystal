@@ -601,14 +601,14 @@ DayCare_InitBreeding:
 	ld d, b
 	ld e, c
 .GotDVs:
-; Inherit ATK & 3 and SPD from the above-determined parent. DEF and SPC are completely random.
-; Originally DEF and SPC were inherited, but this works better with new gender formula.
+; Inherit SPD and the upper 3 bits of ATK from the above-determined parent. DEF and SPC are completely random.
+; Originally DEF and the lower 3 bits of SPC were inherited, but this way allows both male and female eggs with the new gender formula.
 	ld a, [de]
 	inc de
-	and %01110000
+	and %11100000
 	ld b, a
 	ld a, [hl]
-	and %10001111
+	and %00011111
 	add b
 	ld [hli], a
 	ld a, [de]
