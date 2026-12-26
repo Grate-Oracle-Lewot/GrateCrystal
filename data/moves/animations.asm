@@ -2239,11 +2239,11 @@ BattleAnim_FuryAttack:
 	anim_2gfx ANIM_GFX_HORN, ANIM_GFX_HIT
 	anim_sound 0, 1, SFX_BITE
 .loop
-	anim_obj ANIM_OBJ_HORN, 64, 64, $2
+	anim_obj ANIM_OBJ_HORN, 68, 68, $2
 	anim_wait 7
 	anim_obj ANIM_OBJ_HIT_SMALL, 124, 40, $0
 	anim_wait 1
-	anim_obj ANIM_OBJ_HORN, 88, 96, $2
+	anim_obj ANIM_OBJ_HORN, 84, 92, $2
 	anim_wait 7
 	anim_obj ANIM_OBJ_HIT_SMALL, 148, 72, $0
 	anim_wait 1
