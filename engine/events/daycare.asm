@@ -591,31 +591,31 @@ DayCare_InitBreeding:
 	ld a, [wBreedMotherOrNonDitto]
 	and a
 	jr z, .GotDVs
-	ld d, b
-	ld e, c
-	jr .GotDVs
+	jr .de_bc
 
 .ParentCheck2:
 	ld a, [wBreedMotherOrNonDitto]
 	and a
 	jr nz, .GotDVs
+.de_bc:
 	ld d, b
 	ld e, c
-
 .GotDVs:
+; Inherit ATK & 3 and SPD from the above-determined parent. DEF and SPC are completely random.
+; Originally DEF and SPC were inherited, but this works better with new gender formula.
 	ld a, [de]
 	inc de
-	and $f
+	and %01110000
 	ld b, a
 	ld a, [hl]
-	and $f0
+	and %10001111
 	add b
 	ld [hli], a
 	ld a, [de]
-	and $7
+	and %11110000
 	ld b, a
 	ld a, [hl]
-	and $f8
+	and %00001111
 	add b
 	ld [hl], a
 
