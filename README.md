@@ -464,7 +464,7 @@ See: https://github.com/pret/pokecrystal/wiki/Tutorials
 - Artificial save delays removed
 - Press Select to view shiny colors in the Pokédex
 - Lucky Number daily instead of weekly
-- Pokémon gender formula modified for stat equity
+- Pokémon gender formula modified for stat equity; breeding now passes on Attack and Speed DVs instead of Defense and Special, in order to prevent all eggs from being the same gender
 - Kurt finishes Apricorn balls quickly
 - Metal Coat and Dragon Scale can evolve Pokémon by leveling up while holding them, in addition to trading while holding them
 - Accuracy, effect chance, and physicality shown on move menu, and move menu accessible in battle
