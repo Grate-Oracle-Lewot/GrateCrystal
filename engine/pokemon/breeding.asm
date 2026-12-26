@@ -79,12 +79,13 @@ CheckBreedmonCompatibility:
 	ret
 
 .CheckDVs:
-; If Speed DVs match and the lower 3 bits of the Attack DVs match, avoid breeding.
+; If Speed DVs match and the upper 3 bits of Attack DVs match, avoid breeding.
+; These are the bits that are passed down, so equality suggests relatedness.
 	ld a, [wBreedMon1DVs]
-	and %01110000
+	and %11100000
 	ld b, a
 	ld a, [wBreedMon2DVs]
-	and %01110000
+	and %11100000
 	cp b
 	ret nz
 	ld a, [wBreedMon1DVs + 1]
