@@ -265,14 +265,18 @@ endc
 
 RockMonSet_Hot:
 	db 40, GEODUDE,    15
-	db 40, SLUGMA,     15
+	db 39, SLUGMA,     15
 if DEF(_LITTLE_CUP)
 	db 10, EKANS,      20
-else
-	db 10, ARBOK,      20
-endc
 	db  5, CHARMANDER, 10
 	db  5, CYNDAQUIL,  10
+	db  1, SLUGMA,     30
+else
+	db 10, ARBOK,      20
+	db  5, CHARMANDER, 10
+	db  5, CYNDAQUIL,  10
+	db  1, MAGCARGO,   30
+endc
 	db -1
 
 RockMonSet_Cold:
