@@ -14,7 +14,7 @@ NPCTRADE_STRUCT_LENGTH EQU _RS
 
 ; NPCTrades indexes (see data/events/npc_trades.asm)
 	const_def
-	const NPC_TRADE_INSIDER ;  0
+	const NPC_TRADE_INSIDER ;  0, dummy
 	const NPC_TRADE_KYLE    ;  1
 	const NPC_TRADE_MIKE    ;  2
 	const NPC_TRADE_FLORIA  ;  3
