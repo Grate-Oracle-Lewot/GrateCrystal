@@ -345,9 +345,9 @@ AzaleaGymGuideText:
 	line "fire are all good"
 	cont "against bug."
 
-	para "Grass will strug-"
-	line "gle, and dark or"
-	cont "psychic may too."
+	para "Grass and psychic"
+	line "will struggle, and"
+	cont "dark may too."
 
 	para "Bug and fighting"
 	line "are both bad agai-"
