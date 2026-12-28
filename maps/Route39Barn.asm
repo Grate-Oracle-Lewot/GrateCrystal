@@ -179,13 +179,9 @@ Route39BarnGaveBerryText:
 	done
 
 Route39BarnLittleHealthierText:
+Route39BarnQuiteHealthyText:
 	text "MILTANK became a"
 	line "little healthier!"
-	done
-
-Route39BarnQuiteHealthyText:
-	text "MILTANK became"
-	line "quite healthy!"
 	done
 
 Route39BarnTotallyHealthyText:
