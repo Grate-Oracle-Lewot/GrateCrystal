@@ -40,8 +40,8 @@ GoldenrodDeptStore2FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodDeptStore2FYoungsterText:
-	text "If your #MON"
-	line "holds a CATCH"
+	text "If your #MON is"
+	line "holding a CATCH"
 	cont "CHARM, it'll be"
 
 	para "easier to catch"
