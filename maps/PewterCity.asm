@@ -2,10 +2,9 @@
 	const PEWTERCITY_COOLTRAINER_F
 	const PEWTERCITY_BUG_CATCHER
 	const PEWTERCITY_GRAMPS
-	const PEWTERCITY_FRUIT_TREE1
-	const PEWTERCITY_FRUIT_TREE2
 	const PEWTERCITY_YOUNGSTER
 	const PEWTERCITY_OFFICER
+	const PEWTERCITY_FRUIT_TREE
 
 PewterCity_MapScripts:
 	def_scene_scripts
@@ -59,11 +58,8 @@ PewterCityPokecenterSign:
 PewterCityMartSign:
 	jumpstd MartSignScript
 
-PewterCityFruitTree1:
-	fruittree FRUITTREE_PEWTER_CITY_1
-
-PewterCityFruitTree2:
-	fruittree FRUITTREE_PEWTER_CITY_2
+PewterCityFruitTree:
+	fruittree FRUITTREE_PEWTER_CITY
 
 PewterCityCooltrainerFText:
 	text "Have you visited"
@@ -187,7 +183,6 @@ PewterCity_MapEvents:
 	object_event 19, 11, SPRITE_LASS, SPRITEMOVEDATA_WANDER, 2, 2, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, PewterCityCooltrainerFScript, -1
 	object_event 14, 29, SPRITE_BUG_CATCHER, SPRITEMOVEDATA_WANDER, 2, 2, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, PewterCityBugCatcherScript, -1
 	object_event 29, 17, SPRITE_GRAMPS, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 2, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PewterCityGrampsScript, -1
-	object_event 32,  3, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, PewterCityFruitTree1, -1
-	object_event 30,  3, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, PewterCityFruitTree2, -1
 	object_event 16, 18, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, PewterCityYoungsterScript, EVENT_BROCK_IN_PEWTER_MUSEUM
 	object_event 19,  6, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, PewterCityOfficerScript, EVENT_BROCK_IN_PEWTER_MUSEUM
+	object_event 29,  3, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, PewterCityFruitTree, -1
