@@ -1,6 +1,6 @@
-; Fun fact, the 'trade' part of a trade isn't checked to evolve a Pokémon.
+; Fun fact, the "trade" part of a trade isn't checked to evolve a Pokémon.
 ; It seems that just the trade animation and the link state are enough.
-; No Pokémon is actualy ever moved to or from your party because of that fact.
+; No Pokémon is actually ever moved to or from your party because of that.
 
 TradebackGuy::
 	ld hl, TradebackGuyText
@@ -95,7 +95,7 @@ TradeWithTradebackGuy:
 	ld a, 1
 	ld [wForceEvolution], a
 
-; Run the trade animation/ evolves the mon if applicable.
+; Run the trade animation/evolves the mon if applicable.
 	call DisableSpriteUpdates
 ; wTradeDialog aliases wFrameCounter, which TradeAnimation uses.
 	ld a, [wTradeDialog]
