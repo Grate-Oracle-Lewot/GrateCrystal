@@ -126,9 +126,9 @@ PewterCityOfficerText:
 	cont "inside…"
 	done
 
-PewterCitySignText:
-	text "PEWTER CITY"
-	line "A Stone Gray City"
+PewterCityGardenSignText:
+	text "PLEASE DON'T STEP"
+	line "ON THE FLOWERS"
 	done
 
 PewterGymSignText:
@@ -154,8 +154,8 @@ PewterCityMtMoonGiftShopSignText:
 	done
 
 PewterCityWelcomeSignText:
-	text "WELCOME TO"
-	line "PEWTER CITY!"
+	text "PEWTER CITY"
+	line "A Stone Gray City"
 	done
 
 PewterCity_MapEvents:
@@ -171,7 +171,7 @@ PewterCity_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 25, 23, BGEVENT_READ, PewterCitySign
+	bg_event 25, 23, BGEVENT_READ, PewterCityGardenSign
 	bg_event 11, 17, BGEVENT_READ, PewterGymSign
 	bg_event 15,  9, BGEVENT_READ, PewterMuseumSign
 	bg_event 33, 19, BGEVENT_READ, PewterCityMtMoonGiftShopSign
@@ -185,4 +185,4 @@ PewterCity_MapEvents:
 	object_event 29, 17, SPRITE_GRAMPS, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 2, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PewterCityGrampsScript, -1
 	object_event 16, 18, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, PewterCityYoungsterScript, EVENT_BROCK_IN_PEWTER_MUSEUM
 	object_event 19,  6, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, PewterCityOfficerScript, EVENT_BROCK_IN_PEWTER_MUSEUM
-	object_event 29,  3, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, PewterCityFruitTree, -1
+	object_event  7,  4, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, PewterCityFruitTree, -1
