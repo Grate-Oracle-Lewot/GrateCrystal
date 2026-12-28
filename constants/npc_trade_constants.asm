@@ -14,17 +14,18 @@ NPCTRADE_STRUCT_LENGTH EQU _RS
 
 ; NPCTrades indexes (see data/events/npc_trades.asm)
 	const_def
-	const NPC_TRADE_KYLE    ;  0
-	const NPC_TRADE_MIKE    ;  1
-	const NPC_TRADE_FLORIA  ;  2
-	const NPC_TRADE_TIM     ;  3
-	const NPC_TRADE_KOJI    ;  4
-	const NPC_TRADE_LIAM    ;  5
-	const NPC_TRADE_EMY     ;  6
-	const NPC_TRADE_FOREST  ;  7
-	const NPC_TRADE_COPYCAT ;  8
-	const NPC_TRADE_KIM     ;  9
-	const NPC_TRADE_JUAN    ; 10
+	const NPC_TRADE_INSIDER ;  0
+	const NPC_TRADE_KYLE    ;  1
+	const NPC_TRADE_MIKE    ;  2
+	const NPC_TRADE_FLORIA  ;  3
+	const NPC_TRADE_TIM     ;  4
+	const NPC_TRADE_KOJI    ;  5
+	const NPC_TRADE_LIAM    ;  6
+	const NPC_TRADE_EMY     ;  7
+	const NPC_TRADE_FOREST  ;  8
+	const NPC_TRADE_COPYCAT ;  9
+	const NPC_TRADE_KIM     ; 10
+	const NPC_TRADE_JUAN    ; 11
 NUM_NPC_TRADES EQU const_value
 
 ; trade gender limits
