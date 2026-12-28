@@ -154,7 +154,7 @@ FarmerFText_InTrouble:
 	text "Our milk even goes"
 	line "out to KANTO."
 
-	para "So if our own"
+	para "So if'n our own"
 	line "MILTANK won't give"
 
 	para "us no milk, we're"
