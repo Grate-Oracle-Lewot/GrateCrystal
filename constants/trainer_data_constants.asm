@@ -21,11 +21,10 @@ NUM_TRAINER_ATTRIBUTES EQU _RS
 	shift_const AI_OPPORTUNIST ; 0
 	shift_const AI_PRAGMATIC   ; 1
 	shift_const AI_AGGRESSIVE  ; 2
-	shift_const AI_ACCURACY    ; 3
-	shift_const AI_SMART       ; 4
-	shift_const AI_SIMPLE      ; 5
-	shift_const AI_STUBBORN    ; 6
-	shift_const AI_TROLL       ; 7
+	shift_const AI_SMART       ; 3
+	shift_const AI_SIMPLE      ; 4
+	shift_const AI_STUBBORN    ; 5
+	shift_const AI_TROLL       ; 6
 NO_AI EQU 0
 
 ; TRNATTR_AI_ITEM_SWITCH bit flags
