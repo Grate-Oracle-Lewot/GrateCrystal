@@ -37,8 +37,8 @@ PewterCityOfficerScript:
 	turnobject PEWTERCITY_OFFICER, UP
 	end
 
-PewterCitySign:
-	jumptext PewterCitySignText
+PewterCityGardenSign:
+	jumptext PewterCityGardenSignText
 
 PewterGymSign:
 	jumptext PewterGymSignText
