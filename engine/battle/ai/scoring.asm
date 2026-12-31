@@ -3886,7 +3886,8 @@ AI_Smart_EvasionDown:
 
 
 AIAccuracyCalc:
-Run a test accuracy roll for the current move and only calc damage if it hits.
+; Run a test accuracy roll for the current move and only calc damage if it hits.
+; This is independent of whether it will hit when actually used.
 	ld a, 1
 	ldh [hBattleTurn], a
 	farcall BattleCommand_CheckHit
