@@ -936,22 +936,6 @@ AI_Aggressive:
 
 	call AIGetMoveAttributes
 
-; 50% chance to skip discouraging this move if it is reckless.
-; No reckless moves have 0 or 1 power.
-	push hl
-	push de
-	push bc
-	ld a, [wEnemyMoveStruct + MOVE_EFFECT]
-	ld hl, RecklessEffects
-	call IsInByteArray
-	pop bc
-	pop de
-	pop hl
-	jr nc, .checkweird
-	call AI_50_50
-	jr c, .checkmove2
-
-.checkweird
 ; Weird moves have 1 power but get special handling in AIDamageCalc,
 ; so should still be discouraged if they didn't deal the most damage.
 	push hl
@@ -963,12 +947,27 @@ AI_Aggressive:
 	pop bc
 	pop de
 	pop hl
-	jr c, .discourage
+	jr c, .reckless
 
 ; Now that we've filtered out weird moves, don't discourage this move if its power is 0 or 1.
 ; OHKO moves, Counter, Mirror Coat, Present, and Magnitude avoid discouragement this way.
 	ld a, [wEnemyMoveStruct + MOVE_POWER]
 	cp 2
+	jr c, .checkmove2
+
+.reckless
+; 50% chance to skip discouraging this move if it is reckless.
+	push hl
+	push de
+	push bc
+	ld a, [wEnemyMoveStruct + MOVE_EFFECT]
+	ld hl, RecklessEffects
+	call IsInByteArray
+	pop bc
+	pop de
+	pop hl
+	jr nc, .discourage
+	call AI_50_50
 	jr c, .checkmove2
 
 ; If we made it this far, discourage this move.
