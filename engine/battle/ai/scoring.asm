@@ -852,7 +852,7 @@ AI_Aggressive:
 	cp NUM_MOVES + 1
 	jr z, .gotstrongestmove
 
-; If we find NO_MOVE, we're done.
+; If we find NO_MOVE, we've reached the end of the list.
 	ld a, [hli]
 	and a
 	jr z, .gotstrongestmove
