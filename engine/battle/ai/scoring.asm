@@ -710,7 +710,7 @@ AI_Offensive:
 
 
 AI_Risky:
-; Hugely encourage any move that will KO the player.
+; Hugely encourage any move that will KO the player, assuming it hits and rolls max damage.
 ; Selfdestruct will often be an exception (see below).
 ; This will out-encourage status moves if the player is Biding.
 
@@ -878,8 +878,9 @@ AI_Aggressive:
 ; Retrive backed-up move id.
 	ld a, [wEnemyMonStatus + 1]
 
-; Don't bother running damage for moves with 0 power.
-; Otherwise, calc a max damage roll for the current move.
+; Don't bother running calcs for moves with 0 power.
+; Otherwise, test accuracy, and if the move hits, calc its max damage.
+; A miss is treated as 0 damage for this turn, but will be rerolled next turn.
 	push hl
 	push de
 	push bc
@@ -887,7 +888,7 @@ AI_Aggressive:
 	ld a, [wEnemyMoveStruct + MOVE_POWER]
 	and a
 	jr z, .nodamage
-	call AIDamageCalc
+	call AIAccuracyCalc
 	pop bc
 	pop de
 	pop hl
@@ -976,6 +977,8 @@ AI_Aggressive:
 	jr .checkmove2
 
 INCLUDE "data/battle/ai/reckless_effects.asm"
+
+INCLUDE "data/battle/ai/constant_damage_effects.asm"
 
 
 AI_Smart:
@@ -3882,9 +3885,22 @@ AI_Smart_EvasionDown:
 	jr AI_Smart_StatDown
 
 
+AIAccuracyCalc:
+Run a test accuracy roll for the current move and only calc damage if it hits.
+	ld a, 1
+	ldh [hBattleTurn], a
+	farcall BattleCommand_CheckHit
+	ld a, [wAttackMissed]
+	and a
+	ret nz
+	jr AICalcCommon
+
 AIDamageCalc:
 	ld a, 1
 	ldh [hBattleTurn], a
+	; fallthrough
+
+AICalcCommon:
 	ld a, [wEnemyMoveStruct + MOVE_EFFECT]
 	cp EFFECT_REVERSAL
 	jr z, .reversal
@@ -3908,7 +3924,6 @@ AIDamageCalc:
 	farcall BattleCommand_ConstantDamage
 	ret
 
-INCLUDE "data/battle/ai/constant_damage_effects.asm"
 
 AICompareSpeed:
 ; Return carry if enemy is faster than player.
