@@ -593,7 +593,7 @@ AI_Types:
 	cp WEATHER_HAIL
 	ret nz
 
-	ld hl, GoodHailMoves
+	ld hl, HailMoves
 	; fallthrough
 
 AI_EncourageIfInArray:
@@ -635,10 +635,7 @@ AI_EncourageIfInArray:
 	dec [hl]
 	jr .loop
 
-GoodHailMoves:
-; Used by AI_Types and AI_Smart_Hail.
-	db BLIZZARD
-	db -1 ; end
+INCLUDE "data/battle/ai/hail_moves.asm"
 
 
 AI_Immunities:
@@ -3180,7 +3177,7 @@ AI_Smart_Hail:
 
 ; Encourage this move if AI has good Hail moves.
 	push hl
-	ld hl, GoodHailMoves
+	ld hl, HailMoves
 	call AIHasMoveInArray
 	pop hl
 	jr c, .encourage
