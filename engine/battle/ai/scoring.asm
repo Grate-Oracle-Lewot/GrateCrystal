@@ -3935,6 +3935,8 @@ AICalcCommon:
 	jr z, .reversal
 	cp EFFECT_RETURN
 	jr z, .happiness
+	cp EFFECT_FUTURE_SIGHT
+	jr z, .future_sight
 	ld hl, ConstantDamageEffects
 	call IsInByteArray
 	jr c, .constant
@@ -3947,6 +3949,10 @@ AICalcCommon:
 
 .happiness
 	farcall HappinessPower_DamageCalc_Stab
+	ret
+
+.future_sight
+	farcall EnemyAttackDamage_DamageCalc
 	ret
 
 .constant
