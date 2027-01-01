@@ -3915,6 +3915,9 @@ AIAccuracyCalc:
 ; This is independent of whether it will hit when actually used.
 	ld a, 1
 	ldh [hBattleTurn], a
+	ld a, [wEnemyMoveStruct + MOVE_EFFECT]
+	cp EFFECT_FUTURE_SIGHT
+	jr z, AICalcCommon
 	farcall BattleCommand_CheckHit
 	ld a, [wAttackMissed]
 	and a
