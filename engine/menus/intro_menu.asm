@@ -1238,7 +1238,6 @@ GameInit::
 	jp IntroSequence
 
 GeneratePlayerID:
-.reroll
 	ldh a, [rLY]
 	ldh [hUnusedBackup], a
 	call DelayFrame
@@ -1265,7 +1264,9 @@ GeneratePlayerID:
 	jr nz, .loop
 	ld a, [wPlayerID + 1]
 	cp c
-	jr z, .reroll
-	jr .loop
+	jr nz, .loop
+
+	call DelayFrame
+	jr GeneratePlayerID
 
 INCLUDE "data/events/invalid_player_ids.asm"
