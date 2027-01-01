@@ -281,7 +281,7 @@ TrainerClassAttributes:
 ; Fisher
 	db NO_ITEM, NO_ITEM ; items
 	db 15 ; base reward
-	dw AI_BASIC | AI_STATUS | AI_CAUTIOUS | AI_TYPES | AI_IMMUNITIES | AI_OPPORTUNIST
+	dw AI_BASIC | AI_STATUS | AI_CAUTIOUS | AI_TYPES | AI_IMMUNITIES | AI_OPPORTUNIST | AI_JUGGLE
 	dw SWITCH_SOMETIMES | CONTEXT_USE
 
 ; Hiker
@@ -323,7 +323,7 @@ TrainerClassAttributes:
 ; Juggler
 	db NO_ITEM, NO_ITEM ; items
 	db 15 ; base reward
-	dw AI_BASIC | AI_STATUS | AI_TYPES | AI_IMMUNITIES | AI_SMART | AI_TROLL
+	dw AI_BASIC | AI_STATUS | AI_TYPES | AI_IMMUNITIES | AI_SMART | AI_TROLL | AI_JUGGLE
 	dw SWITCH_OFTEN | SWITCH_STATUS | CONTEXT_USE
 
 ; Scientist
@@ -389,7 +389,7 @@ TrainerClassAttributes:
 ; Twins
 	db NO_ITEM, NO_ITEM ; items
 	db 10 ; base reward
-	dw AI_BASIC
+	dw AI_BASIC | AI_JUGGLE
 	dw SWITCH_OFTEN | SWITCH_RARELY | CONTEXT_USE
 
 ; Beauty
