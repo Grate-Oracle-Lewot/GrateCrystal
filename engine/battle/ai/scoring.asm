@@ -55,13 +55,12 @@ AI_Basic:
 	jr nz, .dismiss
 
 ; Dismiss status-only moves if the player can't be statused.
-	ld a, [wEnemyMoveStruct + MOVE_EFFECT]
+	ld a, c ; [wEnemyMoveStruct + MOVE_EFFECT]
 	push hl
 	push de
 	push bc
 	ld hl, StatusOnlyEffects
 	call IsInByteArray
-
 	pop bc
 	pop de
 	pop hl
@@ -217,13 +216,14 @@ AI_Troll:
 	and a
 	ret z
 
-	ld a, [wEnemyMoveStruct + MOVE_EFFECT]
+	call AIGetMoveAttributes
+
 	push hl
 	push de
 	push bc
+	ld a, [wEnemyMoveStruct + MOVE_EFFECT]
 	ld hl, StatusBideEffects
 	call IsInByteArray
-
 	pop bc
 	pop de
 	pop hl
@@ -468,7 +468,6 @@ AI_Cautious:
 	push bc
 	ld hl, ResidualMoves
 	call IsInByteArray
-
 	pop bc
 	pop de
 	pop hl
@@ -626,7 +625,6 @@ AI_EncourageIfInArray:
 	ld a, [de]
 	ld h, a
 	call IsInByteArray
-
 	pop bc
 	pop de
 	pop hl
@@ -819,7 +817,6 @@ AI_Discourage_Stall:
 	push bc
 	ld hl, StallMoves
 	call IsInByteArray
-
 	pop bc
 	pop de
 	pop hl
@@ -976,6 +973,41 @@ AI_Aggressive:
 INCLUDE "data/battle/ai/reckless_effects.asm"
 
 INCLUDE "data/battle/ai/constant_damage_effects.asm"
+
+
+AI_Juggle:
+; Discourage all moves but those in the SwitchEffects list.
+
+	ld hl, wEnemyAIMoveScores - 1
+	ld de, wEnemyMonMoves
+	ld c, NUM_MOVES + 1
+.checkmove
+	inc hl
+	dec c
+	ret z
+
+	ld a, [de]
+	inc de
+	and a
+	ret z
+
+	call AIGetMoveAttributes
+
+	push hl
+	push de
+	push bc
+	ld a, [wEnemyMoveStruct + MOVE_EFFECT]
+	ld hl, SwitchEffects
+	call IsInByteArray
+	pop bc
+	pop de
+	pop hl
+	jr c, .checkmove
+
+	inc [hl]
+	jr .checkmove
+
+INCLUDE "data/batte/ai/switch_effects.asm"
 
 
 AI_Smart:
@@ -3127,14 +3159,14 @@ AI_Smart_Sandstorm:
 ; Greatly discourage this move if the player is immune to Sandstorm damage.
 	ld a, [wBattleMonType1]
 	push hl
-	ld hl, .SandstormImmuneTypes
+	ld hl, SandstormImmuneTypes
 	call IsInByteArray
 	pop hl
 	jr c, .greatly_discourage
 
 	ld a, [wBattleMonType2]
 	push hl
-	ld hl, .SandstormImmuneTypes
+	ld hl, SandstormImmuneTypes
 	call IsInByteArray
 	pop hl
 	jr c, .greatly_discourage
@@ -3156,11 +3188,7 @@ AI_Smart_Sandstorm:
 	inc [hl]
 	ret
 
-.SandstormImmuneTypes:
-	db ROCK
-	db GROUND
-	db STEEL
-	db -1 ; end
+INCLUDE "data/battle/ai/sandstorm_immune_types.asm"
 
 AI_Smart_Hail:
 ; Greatly discourage this move if the player is immune to Hail damage.
