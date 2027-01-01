@@ -1,7 +1,7 @@
 ; AIDamageCalc uses BattleCommand_ConstantDamage for ConstantDamageEffects, but has unique handling for Return and Flail/Reversal.
-; AI_Aggressive does not treat WeirdDamageEffects as moves with 1 base power, since AIDamageCalc can calc their actual power.
+; AI_Aggressive does not treat SemiConstantEffects as moves with 1 base power, since AIDamageCalc can calc their actual power.
 
-WeirdDamageEffects:
+SemiConstantEffects:
 	db EFFECT_REVERSAL
 	db EFFECT_RETURN
 ConstantDamageEffects:
