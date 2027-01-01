@@ -1007,7 +1007,7 @@ AI_Juggle:
 	inc [hl]
 	jr .checkmove
 
-INCLUDE "data/batte/ai/switch_effects.asm"
+INCLUDE "data/battle/ai/switch_effects.asm"
 
 
 AI_Smart:
