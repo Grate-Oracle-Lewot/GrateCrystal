@@ -215,4 +215,4 @@ AIScoringPointers:
 	dw AI_Encourage_Useful
 	dw AI_Discourage_Stall
 	dw AI_Troll
-	dw AI_None
+	dw AI_Juggle
