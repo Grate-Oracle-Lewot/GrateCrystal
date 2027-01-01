@@ -2957,6 +2957,10 @@ HitSelfInConfusion:
 	ld [wIsConfusionDamage], a
 	ret
 
+EnemyAttackDamage_DamageCalc::
+	call EnemyAttackDamage
+	; fallthrough
+
 BattleCommand_DamageCalc:
 ; Return a damage value for move power d, user level e, target defense c and user attack b.
 
