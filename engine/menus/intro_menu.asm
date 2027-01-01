@@ -111,17 +111,7 @@ ResetWRAM:
 
 	call ResetWRAMCommon
 
-	ldh a, [rLY]
-	ldh [hUnusedBackup], a
-	call DelayFrame
-	ldh a, [hRandomSub]
-	ld [wPlayerID], a
-
-	ldh a, [rLY]
-	ldh [hUnusedBackup], a
-	call DelayFrame
-	ldh a, [hRandomAdd]
-	ld [wPlayerID + 1], a
+	call GeneratePlayerID
 
 	call Random
 	ld [wSecretID], a
@@ -1246,3 +1236,36 @@ GameInit::
 	ldh [hWY], a
 	call WaitBGMap
 	jp IntroSequence
+
+GeneratePlayerID:
+.reroll
+	ldh a, [rLY]
+	ldh [hUnusedBackup], a
+	call DelayFrame
+	ldh a, [hRandomSub]
+	ld [wPlayerID], a
+
+	ldh a, [rLY]
+	ldh [hUnusedBackup], a
+	call DelayFrame
+	ldh a, [hRandomAdd]
+	ld [wPlayerID + 1], a
+
+	ld hl, InvalidPlayerIDs
+.loop
+	ld a, [hli]
+	ld b, a
+	ld a, [hli]
+	ld c, a
+	cp b
+	ret z
+
+	ld a, [wPlayerID]
+	cp b
+	jr nz, .loop
+	ld a, [wPlayerID + 1]
+	cp c
+	jr z, .reroll
+	jr .loop
+
+INCLUDE "data/events/invalid_player_ids.asm"
