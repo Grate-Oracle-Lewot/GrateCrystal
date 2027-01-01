@@ -25,6 +25,7 @@ NUM_TRAINER_ATTRIBUTES EQU _RS
 	shift_const AI_SIMPLE      ; 4
 	shift_const AI_STUBBORN    ; 5
 	shift_const AI_TROLL       ; 6
+	shift_const AI_JUGGLE      ; 7
 NO_AI EQU 0
 
 ; TRNATTR_AI_ITEM_SWITCH bit flags
