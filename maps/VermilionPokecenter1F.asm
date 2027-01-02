@@ -1,7 +1,7 @@
 	object_const_def
 	const VERMILIONPOKECENTER1F_NURSE
 	const VERMILIONPOKECENTER1F_CHANSEY
-	const VERMILIONPOKECENTER1F_FISHING_GURU
+	const VERMILIONPOKECENTER1F_COUCH_GUY
 	const VERMILIONPOKECENTER1F_SAILOR
 	const VERMILIONPOKECENTER1F_BUG_CATCHER
 
@@ -16,18 +16,18 @@ VermilionPokecenter1FNurseScript:
 VermilionPokecenter1FChanseyScript:
 	jumpstd PokecenterChanseyScript
 
-VermilionPokecenter1FFishingGuruScript:
+VermilionPokecenter1FCouchGuyScript:
 	faceplayer
 	opentext
 	checkevent EVENT_FOUGHT_SNORLAX
 	iftrue .FoughtSnorlax
-	writetext VermilionPokecenter1FFishingGuruText
+	writetext VermilionPokecenter1FCouchGuyText
 	waitbutton
 	closetext
 	end
 
 .FoughtSnorlax:
-	writetext VermilionPokecenter1FFishingGuruText_FoughtSnorlax
+	writetext VermilionPokecenter1FCouchGuyText_FoughtSnorlax
 	waitbutton
 	closetext
 	end
@@ -38,7 +38,7 @@ VermilionPokecenter1FSailorScript:
 VermilionPokecenter1FBugCatcherScript:
 	jumptextfaceplayer VermilionPokecenter1FBugCatcherText
 
-VermilionPokecenter1FFishingGuruText:
+VermilionPokecenter1FCouchGuyText:
 	text "A sleeping #MON"
 	line "is lying in front"
 	cont "of DIGLETT'S CAVE."
@@ -50,7 +50,7 @@ VermilionPokecenter1FFishingGuruText:
 	line "wake it up?"
 	done
 
-VermilionPokecenter1FFishingGuruText_FoughtSnorlax:
+VermilionPokecenter1FCouchGuyText_FoughtSnorlax:
 	text "There used to be a"
 	line "sleeping #MON"
 
@@ -95,6 +95,6 @@ VermilionPokecenter1F_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_KANTO_NURSE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, VermilionPokecenter1FNurseScript, -1
 	object_event  4,  1, SPRITE_CHANSEY, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, VermilionPokecenter1FChanseyScript, -1
-	object_event  7,  3, SPRITE_FISHING_GURU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, VermilionPokecenter1FFishingGuruScript, -1
+	object_event  0,  4, SPRITE_COUCH_GUY, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, VermilionPokecenter1FCouchGuyScript, -1
 	object_event  5,  5, SPRITE_SAILOR, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 1, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, VermilionPokecenter1FSailorScript, -1
-	object_event  1,  5, SPRITE_BUG_CATCHER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, VermilionPokecenter1FBugCatcherScript, -1
+	object_event  7,  3, SPRITE_BUG_CATCHER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, VermilionPokecenter1FBugCatcherScript, -1
