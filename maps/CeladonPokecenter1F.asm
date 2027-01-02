@@ -1,8 +1,8 @@
 	object_const_def
 	const CELADONPOKECENTER1F_NURSE
 	const CELADONPOKECENTER1F_CHANSEY
+	const CELADONPOKECENTER1F_COUCH_GUY
 	const CELADONPOKECENTER1F_GENTLEMAN
-	const CELADONPOKECENTER1F_PHARMACIST
 	const CELADONPOKECENTER1F_COOLTRAINER_F
 	const CELADONPOKECENTER1F_EUSINE
 
@@ -17,14 +17,14 @@ CeladonPokecenter1FNurseScript:
 CeladonPokecenter1FChanseyScript:
 	jumpstd PokecenterChanseyScript
 
+CeladonPokecenter1FCouchGuyScript:
+	jumptextfaceplayer CeladonPokecenter1FCouchGuyText
+
 CeladonPokecenter1FGentlemanScript:
 	jumpstd HappinessCheckScript
 
 CeladonPokecenter1FCooltrainerFScript:
 	jumptextfaceplayer CeladonPokecenter1FCooltrainerFText
-
-CeladonPokecenter1FPharmacistScript:
-	jumptextfaceplayer CeladonPokecenter1FPharmacistText
 
 CeladonEusine:
 	faceplayer
@@ -177,7 +177,7 @@ CeladonPokecenter1F_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_KANTO_NURSE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, CeladonPokecenter1FNurseScript, -1
 	object_event  4,  1, SPRITE_CHANSEY, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, CeladonPokecenter1FChanseyScript, -1
-	object_event  1,  6, SPRITE_GENTLEMAN, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CeladonPokecenter1FGentlemanScript, -1
-	object_event  0,  3, SPRITE_PHARMACIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, CeladonPokecenter1FPharmacistScript, -1
+	object_event  0,  4, SPRITE_COUCH_GUY, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, CeladonPokecenter1FCouchGuyScript, -1
+	object_event  1,  6, SPRITE_GENTLEMAN, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, CeladonPokecenter1FGentlemanScript, -1
 	object_event  7,  5, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, CeladonPokecenter1FCooltrainerFScript, -1
 	object_event  6,  6, SPRITE_EUSINE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, CeladonEusine, EVENT_SET_WHEN_FOUGHT_HO_OH
