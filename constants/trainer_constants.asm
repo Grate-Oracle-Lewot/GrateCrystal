@@ -595,10 +595,10 @@ KRIS EQU __trainer_class__
 	const ANNANDANNE2
 	const LEAANDPIA1
 	const LEAANDPIA2
-	const JOANDZOE1
-	const JOANDZOE2
 	const MEGANDPEG1
 	const MEGANDPEG2
+	const JOANDZOE1
+	const JOANDZOE2
 
 	trainerclass BEAUTY ; 41
 	const BRENDA
