@@ -1,8 +1,8 @@
 	object_const_def
 	const FUCHSIAPOKECENTER1F_NURSE
 	const FUCHSIAPOKECENTER1F_CHANSEY
+	const FUCHSIAPOKECENTER1F_COUCH_GUY
 	const FUCHSIAPOKECENTER1F_BLACK_BELT
-	const FUCHSIAPOKECENTER1F_COOLTRAINER_F
 	const FUCHSIAPOKECENTER1F_JANINE_IMPERSONATOR
 
 FuchsiaPokecenter1F_MapScripts:
@@ -20,11 +20,11 @@ FuchsiaPokecenter1FNurseScript:
 FuchsiaPokecenter1FChanseyScript:
 	jumpstd PokecenterChanseyScript
 
+FuchsiaPokecenter1FCouchGuyScript:
+	jumptextfaceplayer FuchsiaPokecenter1FCouchGuyText
+
 FuchsiaPokecenter1FBlackBeltScript:
 	jumptextfaceplayer FuchsiaPokecenter1FBlackBeltText
-
-FuchsiaPokecenter1FCooltrainerFScript:
-	jumptextfaceplayer FuchsiaPokecenter1FCooltrainerFText
 
 FuchsiaPokecenter1FJanineImpersonatorScript:
 	faceplayer
@@ -62,19 +62,19 @@ FuchsiaPokecenter1FJanineImpersonatorSpinMovement:
 	turn_head DOWN
 	step_end
 
-FuchsiaPokecenter1FBlackBeltText:
-	text "I wish mega evo-"
-	line "lution worked here"
-	cont "in JOHTO."
-	done
-
-FuchsiaPokecenter1FCooltrainerFText:
+FuchsiaPokecenter1FCouchGuyText:
 	text "I got quite a"
 	line "shock at the GYM."
 
 	para "There were all"
 	line "these girls who"
 	cont "looked identical."
+	done
+
+FuchsiaPokecenter1FBlackBeltText:
+	text "I wish mega evo-"
+	line "lution worked here"
+	cont "in JOHTO."
 	done
 
 FuchsiaPokecenter1FJanineImpersonatorText1:
@@ -100,6 +100,6 @@ FuchsiaPokecenter1F_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_KANTO_NURSE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, FuchsiaPokecenter1FNurseScript, -1
 	object_event  4,  1, SPRITE_CHANSEY, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, FuchsiaPokecenter1FChanseyScript, -1
+	object_event  0,  4, SPRITE_COUCH_GUY, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, FuchsiaPokecenter1FCouchGuyScript, -1
 	object_event  8,  4, SPRITE_BLACK_BELT, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FuchsiaPokecenter1FBlackBeltScript, -1
-	object_event  1,  4, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, FuchsiaPokecenter1FCooltrainerFScript, -1
 	object_event  5,  3, SPRITE_JANINE_IMPERSONATOR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, FuchsiaPokecenter1FJanineImpersonatorScript, -1
