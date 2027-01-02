@@ -386,7 +386,7 @@ Prize TMs:
 
 - Many changes to AI_SMART subroutines, and new ones added. These keep the AI aware of all the other changes I've made to the game, and occasionally revise strategies for specific moves, e.g. encouraging Roar/Whirlwind if Spikes are set up.
 
-- A few more new layers: AI_TROLL encourages status moves at all times (except when they can't be used), including more obscure ones like Attract and Spite. AI_SIMPLE always encourages "useful" moves, and AI_STUBBORN always discourages "stall" moves. Lastly, AI_JUGGLE prefers moves like Roar, Baton Pass, U-Turn, etc. All of these are used sparingly.
+- A few more new layers: AI_TROLL encourages status moves at all times (except when they can't be used), including more obscure ones like Attract and Spite. AI_SIMPLE always encourages "useful" moves, and AI_STUBBORN always discourages "stall" moves. Lastly, AI_JUGGLE prefers moves like Roar, Baton Pass, U-Turn, etc. These layers are used sparingly.
 
 ## Miscellaneous
 - If you're playing with hard level caps on, Pokémon will no longer gain any experience while in the Daycare, but they will still be able to breed. Conversely, if you turn level caps off, walk around to give Daycare Pokémon experience, and turn hard caps back on, they may exceed the current cap. This is the best I could do given the cap toggle and how Daycare experience and leveling work, so please forgive me.
