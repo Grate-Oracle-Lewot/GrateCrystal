@@ -1,9 +1,9 @@
 	object_const_def
 	const SAFFRONPOKECENTER1F_NURSE
 	const SAFFRONPOKECENTER1F_CHANSEY
+	const SAFFRONPOKECENTER1F_COUCH_GUY
 	const SAFFRONPOKECENTER1F_TEACHER
 	const SAFFRONPOKECENTER1F_FISHER
-	const SAFFRONPOKECENTER1F_YOUNGSTER
 
 SaffronPokecenter1F_MapScripts:
 	def_scene_scripts
@@ -15,6 +15,9 @@ SaffronPokecenter1FNurseScript:
 
 SaffronPokecenter1FChanseyScript:
 	jumpstd PokecenterChanseyScript
+
+SaffronPokecenter1FCouchGuyScript:
+	jumptextfaceplayer SaffronPokecenter1FCouchGuyText
 
 SaffronPokecenter1FTeacherScript:
 	jumptextfaceplayer SaffronPokecenter1FTeacherText
@@ -35,8 +38,16 @@ SaffronPokecenter1FFisherScript:
 	closetext
 	end
 
-SaffronPokecenter1FYoungsterScript:
-	jumptextfaceplayer SaffronPokecenter1FYoungsterText
+SaffronPokecenter1FCouchGuyText:
+	text "SILPH CO.'s HEAD"
+	line "OFFICE and the"
+
+	para "MAGNET TRAIN STA-"
+	line "TION--they're the"
+
+	para "places to see in"
+	line "SAFFRON."
+	done
 
 SaffronPokecenter1FTeacherText:
 	text "What are JOHTO's"
@@ -64,30 +75,16 @@ SaffronPokecenter1FFisherText:
 	done
 
 SaffronPokecenter1FFisherReturnedMachinePartText:
-	text "Caves collapse"
-	line "easily."
+	text "There's a rumor"
+	line "going around about"
 
-	para "Several caves have"
-	line "disappeared in the"
+	para "a strong #MON"
+	line "living in the cave"
+	cont "outside CERULEAN."
 
-	para "past few years,"
-	line "like the one out-"
-	cont "side CERULEAN."
-
-	para "As a pro HIKER,"
-	line "that's common"
-	cont "knowledge."
-	done
-
-SaffronPokecenter1FYoungsterText:
-	text "SILPH CO.'s HEAD"
-	line "OFFICE and the"
-
-	para "MAGNET TRAIN STA-"
-	line "TION--they're the"
-
-	para "places to see in"
-	line "SAFFRON."
+	para "But I looked all"
+	line "over inside, and I"
+	cont "couldn't find it."
 	done
 
 SaffronPokecenter1F_MapEvents:
@@ -103,6 +100,6 @@ SaffronPokecenter1F_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_KANTO_NURSE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, SaffronPokecenter1FNurseScript, -1
 	object_event  4,  1, SPRITE_CHANSEY, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, SaffronPokecenter1FChanseyScript, -1
+	object_event  0,  4, SPRITE_COUCH_GUY, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, SaffronPokecenter1FCouchGuyScript, -1
 	object_event  7,  3, SPRITE_TEACHER, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, SaffronPokecenter1FTeacherScript, -1
-	object_event  7,  6, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, SaffronPokecenter1FFisherScript, -1
-	object_event  1,  4, SPRITE_YOUNGSTER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, SaffronPokecenter1FYoungsterScript, -1
+	object_event  7,  6, SPRITE_FISHER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, SaffronPokecenter1FFisherScript, -1
