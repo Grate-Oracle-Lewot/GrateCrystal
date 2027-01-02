@@ -128,6 +128,7 @@
 	const SPRITE_GRIMER_DOLL       ; 7c
 	const SPRITE_GEODUDE_DOLL      ; 7d
 	const SPRITE_MACHOP_DOLL       ; 7e
+	const SPRITE_COUCH_GUY         ; 7f
 NUM_OVERWORLD_SPRITES EQU const_value - 1
 
 ; SpriteMons indexes (see data/sprites/sprite_mons.asm)
