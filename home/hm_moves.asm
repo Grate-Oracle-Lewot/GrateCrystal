@@ -10,10 +10,10 @@ IsHM::
 	ret
 
 IsHMMove::
-	ld hl, .HMMoves
+	ld hl, HMMoves
 	jp IsInByteArray
 
-.HMMoves:
+HMMoves::
 if DEF(_HM_ITEMS_START)
 	db -1 ; end
 else
