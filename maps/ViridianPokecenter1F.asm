@@ -1,7 +1,7 @@
 	object_const_def
 	const VIRIDIANPOKECENTER1F_NURSE
 	const VIRIDIANPOKECENTER1F_CHANSEY
-	const VIRIDIANPOKECENTER1F_COOLTRAINER_M
+	const VIRIDIANPOKECENTER1F_COUCH_GUY
 	const VIRIDIANPOKECENTER1F_COOLTRAINER_F
 	const VIRIDIANPOKECENTER1F_BUG_CATCHER
 
@@ -16,18 +16,18 @@ ViridianPokecenter1FNurseScript:
 ViridianPokecenter1FChanseyScript:
 	jumpstd PokecenterChanseyScript
 
-ViridianPokecenter1FCooltrainerMScript:
+ViridianPokecenter1FCouchGuyScript:
 	faceplayer
 	opentext
 	checkevent EVENT_BLUE_IN_CINNABAR
 	iftrue .BlueReturned
-	writetext ViridianPokecenter1FCooltrainerMText
+	writetext ViridianPokecenter1FCouchGuyText
 	waitbutton
 	closetext
 	end
 
 .BlueReturned:
-	writetext ViridianPokecenter1FCooltrainerMText_BlueReturned
+	writetext ViridianPokecenter1FCouchGuyText_BlueReturned
 	waitbutton
 	closetext
 	end
@@ -38,7 +38,7 @@ ViridianPokecenter1FCooltrainerFScript:
 ViridianPokecenter1FBugCatcherScript:
 	jumptextfaceplayer ViridianPokecenter1FBugCatcherText
 
-ViridianPokecenter1FCooltrainerMText:
+ViridianPokecenter1FCouchGuyText:
 	text "Where in the world"
 	line "is VIRIDIAN's GYM"
 
@@ -46,7 +46,7 @@ ViridianPokecenter1FCooltrainerMText:
 	line "to challenge him."
 	done
 
-ViridianPokecenter1FCooltrainerMText_BlueReturned:
+ViridianPokecenter1FCouchGuyText_BlueReturned:
 	text "VIRIDIAN's GYM"
 	line "LEADER doesn't use"
 	cont "just one type."
@@ -84,6 +84,6 @@ ViridianPokecenter1F_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_KANTO_NURSE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, ViridianPokecenter1FNurseScript, -1
 	object_event  4,  1, SPRITE_CHANSEY, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, ViridianPokecenter1FChanseyScript, -1
-	object_event  7,  4, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ViridianPokecenter1FCooltrainerMScript, -1
+	object_event  0,  4, SPRITE_COUCH_GUY, SPRITEMOVEDATA_STILL, 1, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ViridianPokecenter1FCouchGuyScript, -1
 	object_event  5,  3, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, ViridianPokecenter1FCooltrainerFScript, -1
-	object_event  0,  6, SPRITE_BUG_CATCHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, ViridianPokecenter1FBugCatcherScript, -1
+	object_event  7,  4, SPRITE_BUG_CATCHER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, ViridianPokecenter1FBugCatcherScript, -1
