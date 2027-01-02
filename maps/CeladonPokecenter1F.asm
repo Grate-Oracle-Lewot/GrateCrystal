@@ -21,7 +21,7 @@ CeladonPokecenter1FCouchGuyScript:
 	jumptextfaceplayer CeladonPokecenter1FCouchGuyText
 
 CeladonPokecenter1FGentlemanScript:
-	jumpstd HappinessCheckScript
+	jumptextfaceplayer CeladonPokecenter1FGentlemanText
 
 CeladonPokecenter1FCooltrainerFScript:
 	jumptextfaceplayer CeladonPokecenter1FCooltrainerFText
@@ -73,7 +73,18 @@ CeladonEusine:
 	step DOWN
 	step_end
 
-CeladonPokecenter1FCooltrainerFText:
+CeladonPokecenter1FCouchGuyText:
+	text "<TEAM_ROCKET>'s"
+	line "hideout is in the"
+
+	para "basement of the"
+	line "GAME CORNER."
+
+	para "Oh, wait. That was"
+	line "three years ago."
+	done
+
+CeladonPokecenter1FGentlemanText:
 	text "Some say the uni-"
 	line "verse was created"
 	cont "by a #MON."
@@ -83,15 +94,15 @@ CeladonPokecenter1FCooltrainerFText:
 	cont "human."
 	done
 
-CeladonPokecenter1FPharmacistText:
-	text "<TEAM_ROCKET>'s"
-	line "hideout is in the"
+CeladonPokecenter1FCooltrainerFText:
+	text "Depending on the"
+	line "max HP of your"
 
-	para "basement of the"
-	line "GAME CORNER."
+	para "#MON, a GOLD"
+	line "BERRY might be"
 
-	para "Oh, wait. That was"
-	line "three years ago."
+	para "better than a"
+	line "BERRY JUICE."
 	done
 
 CeladonEusineText1:
