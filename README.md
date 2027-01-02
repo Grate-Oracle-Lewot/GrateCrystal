@@ -590,7 +590,7 @@ I've spent a lot of time balancing the hack with these things in mind (movepools
 
 # Why no 60 FPS?
 
-I've seen it cause at least a few minor bugs, and I refuse to be held responsible for tracking down all possible issues with it when, in my opinion, it's wholly unnecessary for a game like this. Feel free to make the edit yourself.
+I've seen it cause at least a few minor bugs, and I refuse to be held responsible for tracking down all possible issues with it when, in my opinion, it's wholly unnecessary for a largely menu-based game like this. Feel free to make the edit yourself.
 
 # Why not unique icons for every Pokémon?
 
