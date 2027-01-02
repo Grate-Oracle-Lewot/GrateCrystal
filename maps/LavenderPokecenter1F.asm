@@ -1,9 +1,9 @@
 	object_const_def
 	const LAVENDERPOKECENTER1F_NURSE
 	const LAVENDERPOKECENTER1F_CHANSEY
-	const LAVENDERPOKECENTER1F_GENTLEMAN
-	const LAVENDERPOKECENTER1F_TEACHER
+	const LAVENDERPOKECENTER1F_COUCH_GUY
 	const LAVENDERPOKECENTER1F_YOUNGSTER
+	const LAVENDERPOKECENTER1F_TEACHER
 
 LavenderPokecenter1F_MapScripts:
 	def_scene_scripts
@@ -16,29 +16,54 @@ LavenderPokecenter1FNurseScript:
 LavenderPokecenter1FChanseyScript:
 	jumpstd PokecenterChanseyScript
 
-LavenderPokecenter1FGentlemanScript:
-	jumptextfaceplayer LavenderPokecenter1FGentlemanText
-
-LavenderPokecenter1FTeacherScript:
-	jumptextfaceplayer LavenderPokecenter1FTeacherText
-
-LavenderPokecenter1FYoungsterScript:
+LavenderPokecenter1FCouchGuyScript:
 	faceplayer
 	opentext
 	checkevent EVENT_RETURNED_MACHINE_PART
 	iftrue .ReturnedMachinePart
-	writetext LavenderPokecenter1FYoungsterText
+	writetext LavenderPokecenter1FCouchGuyText
 	waitbutton
 	closetext
 	end
 
 .ReturnedMachinePart:
-	writetext LavenderPokecenter1FYoungsterText_ReturnedMachinePart
+	writetext LavenderPokecenter1FCouchGuyText_ReturnedMachinePart
 	waitbutton
 	closetext
 	end
 
-LavenderPokecenter1FGentlemanText:
+LavenderPokecenter1FYoungsterScript:
+	jumptextfaceplayer LavenderPokecenter1FYoungsterText
+
+LavenderPokecenter1FTeacherScript:
+	jumptextfaceplayer LavenderPokecenter1FTeacherText
+
+LavenderPokecenter1FCouchGuyText:
+	text "If the POWER PLANT"
+	line "isn't running, the"
+
+	para "MAGNET TRAIN won't"
+	line "run either…"
+
+	para "It also means the"
+	line "RADIO TOWER can't"
+	cont "broadcast…"
+	done
+
+LavenderPokecenter1FCouchGuyText_ReturnedMachinePart:
+	text "The DIRECTOR of"
+	line "the RADIO TOWER"
+	cont "sure was happy."
+
+	para "He said they're"
+	line "back on the air"
+
+	para "because the POWER"
+	line "PLANT is running"
+	cont "smoothly again."
+	done
+
+LavenderPokecenter1FYoungsterText:
 	text "To the north of"
 	line "LAVENDER is ROCK"
 
@@ -57,31 +82,6 @@ LavenderPokecenter1FTeacherText:
 	cont "to tune into it."
 	done
 
-LavenderPokecenter1FYoungsterText:
-	text "If the POWER PLANT"
-	line "isn't running, the"
-
-	para "MAGNET TRAIN won't"
-	line "run either…"
-
-	para "It also means the"
-	line "RADIO TOWER can't"
-	cont "broadcast…"
-	done
-
-LavenderPokecenter1FYoungsterText_ReturnedMachinePart:
-	text "The DIRECTOR of"
-	line "the RADIO TOWER"
-	cont "sure was happy."
-
-	para "He said they're"
-	line "back on the air"
-
-	para "because the POWER"
-	line "PLANT is running"
-	cont "smoothly again."
-	done
-
 LavenderPokecenter1F_MapEvents:
 	def_warp_events
 	warp_event  3,  7, LAVENDER_TOWN, 1
@@ -95,6 +95,6 @@ LavenderPokecenter1F_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_KANTO_NURSE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_SILVER, OBJECTTYPE_SCRIPT, 0, LavenderPokecenter1FNurseScript, -1
 	object_event  4,  1, SPRITE_CHANSEY, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LavenderPokecenter1FChanseyScript, -1
-	object_event  7,  5, SPRITE_GENTLEMAN, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, LavenderPokecenter1FGentlemanScript, -1
+	object_event  0,  4, SPRITE_COUCH_GUY, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LavenderPokecenter1FCouchGuyScript, -1
+	object_event  7,  5, SPRITE_YOUNGSTER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LavenderPokecenter1FYoungsterScript, -1
 	object_event  5,  3, SPRITE_TEACHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LavenderPokecenter1FTeacherScript, -1
-	object_event  1,  5, SPRITE_YOUNGSTER, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 1, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LavenderPokecenter1FYoungsterScript, -1
