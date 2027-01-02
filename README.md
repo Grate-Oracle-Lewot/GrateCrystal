@@ -362,13 +362,13 @@ Prize TMs:
 
 (Some of the following improvements are now available [in this tutorial](https://github.com/pret/pokecrystal/wiki/Improve-the-enemy-trainer-AI).)
 
-- In addition to using items on their highest-level Pokémon, trainers will now use items on their last remaining Pokémon. They also have additional item logic that considers type matchups, Fly/Dig, Perish Song, etc. Tera Orbs are a viable enemy item, with accompanying logic. Lastly, the same trainer class can use different types of Potions depending on the max HP of their active Pokémon.
+- In addition to using items on their highest-level Pokémon, trainers will now use items on their last remaining Pokémon. They also have additional item logic that considers type matchups, Fly/Dig, Perish Song, etc. Tera Orbs are a viable enemy item, with accompanying logic. Lastly, the same trainer class will use different-strength Potions depending on the max HP of their active Pokémon.
 
 - Trainers will now switch out their Pokémon... like, ever, but also intelligently, based on factors such as remaining HP, volatile status conditions, and player and AI stat increases and decreases, with variations in this behavior depending on trainer class. This code was adapted from Lunatic Crystal by GetKosiorekt.
 
 - Move lists in https://github.com/Grate-Oracle-Lewot/GrateCrystal/blob/master/data/battle/ai updated. Most notably, "useful moves" now consists only of moves with decent base power, 100% accuracy, no type that's immune to them, and no drawbacks like (re)charge turns or recoil. Spore is also on there due to being the best status move.
 
-- AIDamageCalc can now properly predict damage for moves like Dragon Rage, Seismic Toss, Return, Flail, and Super Fang. AI_AGGRESSIVE also uses an alternate version of AIDamageCalc that gives some consideration to move accuracy, while AI_RISKY still uses the normal version.
+- AIDamageCalc can now properly predict damage for moves like Dragon Rage, Seismic Toss, Return, Flail, Super Fang, and Future Sight. AI_AGGRESSIVE also uses an alternate version of AIDamageCalc that gives some consideration to move accuracy, while AI_RISKY still uses the normal version.
 
 - AI_BASIC now discourages status moves if the player has a Substitute (important since Substitute is once again a universal TM). A few similar tweaks to AI_Redundant, and lastly, if the AI is down to a Perish Count of 1, it massively favors U-Turn.
 
@@ -426,7 +426,7 @@ Prize TMs:
 - All Kanto Gym Leaders give out TMs when defeated (some of these could already be bought or found earlier, but hey, it's something)
 - No more swarm encounters
 - No more badge boosts (stat-based or type-based)
-- Changes to some overworld sprites and palettes, either for accuracy or to make important NPCs stand out more
+- Changes to some overworld sprites and palettes, either for accuracy or to make important NPCs stand out more (plus several sprites brought back from Gen I)
 - The Marshbadge and Soulbadge have their names and designs swapped
 - Female players retain their female sprites in the Link Trade and Battle rooms
 - Press B in wild battles to instantly move the cursor over the Run option (taken from Polished Crystal)
